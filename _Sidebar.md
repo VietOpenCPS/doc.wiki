@@ -1,4 +1,4 @@
-1. [[Bắt đầu OpenCPS]]
+1. [[Bắt đầu với OpenCPS]]
 1. [[Cài đặt sử dụng]]
 1. [[Thiết kế kiến trúc]]
 1. [[Phát triển phần mềm]]

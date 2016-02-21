@@ -1,2 +1,2 @@
-Sản phẩm được phát triển bởi cộng đồng theo tinh thần tự do nguồn mở  
+Sản phẩm được phát triển bởi cộng đồng [OpenCPS](http://opencps.org.vn) theo tinh thần tự do nguồn mở  
 Được bảo trợ bởi [VFOSSA](http://vfossa.vn) và một doanh nghiệp thành viên

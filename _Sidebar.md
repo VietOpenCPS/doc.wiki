@@ -1,5 +1,5 @@
-Bắt đầu OpenCPS
-Cài đặt sử dụng
-Thiết kế kiến trúc
-Phát triển phần mềm
-Lộ trình phát triển
+1. [[Bắt đầu OpenCPS]]
+1. [[Cài đặt sử dụng]]
+1. [[Thiết kế kiến trúc]]
+1. [[Phát triển phần mềm]]
+1. [[Lộ trình phát triển]]

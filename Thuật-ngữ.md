@@ -1,9 +1,9 @@
 ###Dịch vụ công
-Dịch vụ công là những hoạt động của cơ quan nhà nước trong việc thực thi chức năng quản lý hành chính nhà nước và đảm bảo cung ứng các hàng hóa công cộng phục vụ nhu cầu chung, thiết yếu của xã hội. Dịch vụ công có thể được phân thành 3 nhóm chính sau:
-
-1. *Thủ tục hành chính* là đối tượng nghiệp vụ trung tâm cần được phân tích trong hệ thống dịch vụ công. Mỗi thủ tục hành chính sẽ được giải quyết bởi cơ quan nhà nước trên cơ sở một bộ hồ sơ do đối tượng của thủ tục chuẩn bị. 
-1. *Thủ tục nội bộ* 
-1. *Dịch vụ sự nghiệp công*
+Dịch vụ công là những hoạt động của cơ quan nhà nước trong việc thực thi chức năng quản lý hành chính nhà nước và đảm bảo cung ứng các hàng hóa công cộng phục vụ nhu cầu chung, thiết yếu của xã hội. Dịch vụ công có thể được phân thành 3 nhóm chính sau: 
+ 
+1. **Thủ tục hành chính** là đối tượng nghiệp vụ trung tâm cần được phân tích trong hệ thống dịch vụ công. Mỗi thủ tục hành chính sẽ được giải quyết bởi cơ quan nhà nước trên cơ sở một bộ hồ sơ do đối tượng của thủ tục chuẩn bị. 
+1. **Thủ tục nội bộ** 
+1. **Dịch vụ sự nghiệp công**
 
 Hệ thống dịch vụ công trực tuyến là một ứng dụng CNTT cung cấp các dịch vụ công trên môi trường mạng với mục tiêu xây dựng một chính phủ điện tử. Có 2 thành phần giao diện được phân biệt trong dịch vụ công trực tuyến là cổng giao tiếp dịch vụ công (portal) dùng cho cá nhân/tổ chức (doanh nghiệp) và giao diện xử lý nghiệp vụ (backoffice) dùng cho các cán bộ trong cơ quan nhà nước.
 

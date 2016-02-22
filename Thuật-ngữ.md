@@ -5,18 +5,25 @@ Dịch vụ công là những hoạt động của cơ quan nhà nước trong v
 1. **Dịch vụ sự nghiệp công** là các hoạt động cung cấp phúc lợi xã hội thiết yếu nhằm mục đích phát triển giáo dục, văn hóa, khoa học, chăm sóc sức khỏe, thể dục thể thao, bảo hiểm, an sinh xã hội,…   
 1. **Dịch vụ công ích** là các hoạt động cung cấp các hàng hóa, dịch vụ cơ bản, thiết yếu cho người dân và cộng đồng như vệ sinh môi trường, xử lý rác thải, cấp nước sạch, vận tải công cộng đô thị, phòng chống thiên tai… 
 
-Hệ thống dịch vụ công trực tuyến là một ứng dụng CNTT cung cấp các dịch vụ công trên môi trường mạng với mục tiêu xây dựng một chính phủ điện tử. Có 2 thành phần giao diện được phân biệt trong dịch vụ công trực tuyến là cổng giao tiếp dịch vụ công (portal) dùng cho cá nhân/tổ chức (doanh nghiệp) và giao diện xử lý nghiệp vụ (backoffice) dùng cho các cán bộ trong cơ quan nhà nước.
+Hệ thống dịch vụ công trực tuyến (DVCTT) là một ứng dụng CNTT cung cấp các dịch vụ công trên môi trường mạng với mục tiêu xây dựng một chính phủ điện tử. Có 2 thành phần giao diện được phân biệt trong dịch vụ công trực tuyến là cổng giao tiếp dịch vụ công (portal) dùng cho cá nhân/tổ chức (doanh nghiệp) và giao diện xử lý nghiệp vụ (backoffice) dùng cho các cán bộ trong cơ quan nhà nước.
 
 ####Thủ tuc hành chính
 Thủ tục hành chính là cách thức giải quyết công việc của các cơ quan hành chính nhà nước có thẩm quyền trong mối quan hệ các cá nhân và tổ chức. Nó giữ vai trò đảm bảo chức năng phục vụ và quản lý của nhà nước, do các cơ quan hành chính nhà nước thực hiện để phục vụ các quyền và nghĩa vụ cơ bản của các tổ chức và công dân. Cái khái niệm liên quan đến thủ tục hành chính bao gồm:
 
-1. **Đối tượng thực hiện**
-1. **Cơ quan thực hiện**
-1. **Hồ sơ thủ tục** là
-1. **Thành phần hồ sơ** thể hiện danh mục các loại giấy tờ yêu cầu hoặc được tạo ra trong quá trình giải quyết một thủ tục hành chính. Trong DVCTT, các dạng tài liệu được dùng trong thành phần hồ sơ có thể là form khai trực tuyến, tài liệu dạng số (ảnh hoặc text) và tài liệu điện tử được sinh ra trong quá trình giải quyết thủ tục hành chính.
-1. **Biểu mẫu tài liệu** là hình thức trình bày thống nhất của một loại giấy tờ có trong thành phần hồ sơ được quy định trong các văn bản ban hành về thủ tục hành chính.
-1. **Quy trình thủ tục** mô tả các bước thực hiện giải quyết thủ tục hành chính từ lúc tiếp nhận hồ sơ đầu tiên cho đến khi trả kết quả hoàn tất thủ tục. Quy trình phải thể hiện rõ người chịu trách nhiệm xử lý và kết quả hồ sơ tạo ra tại mỗi bước.
-1. Bước xử lý thể hiện tình trạng hiện tại tương ứng với mỗi bước xử lý hồ sơ trong quy trình giải quyết thủ tục hành chính.
-1. Trạng thái hồ sơ được phân biệt giữa trạng thái đang thực hiện xử lý và trạng thái đã kết thúc xử lý. 
+1. **Hồ sơ thủ tục** là các giấy tờ do cá nhân và tổ chức chuẩn bị để yêu cầu cơ quan có thẩm quyền thực hiện giải quyết một thủ tục hành chính 
+1. **Kết quả thực hiện** là các giấy tờ do các cơ quan nhà nước có thẩm quyền hoặc được ủy quyền cấp sau khi giải quyết hồ sơ thủ tục do cá nhân và tổ chức yêu cầu
+1. **Thành phần hồ sơ** là danh mục các loại giấy tờ yêu cầu cần có để giải quyết một thủ tục hành chính. 
+1. **Mẫu tài liệu** là hình thức trình bày thống nhất của một loại giấy tờ có trong thành phần hồ sơ được quy định trong các văn bản ban hành về thủ tục hành chính (ví dụ mẫu đơn, mẫu văn bản).
+1. **Quy trình thủ tục** mô tả các bước thực hiện giải quyết thủ tục hành chính từ lúc tiếp nhận hồ sơ đầu tiên cho đến khi trả kết quả hoàn tất thủ tục
+1. **Trạng thái hồ sơ** thể hiện tình trạng xử lý của hồ sơ trong quá trình tạo mới và giải quyết. Các trạng thái chính của hồ sơ trên hệ thống DVCTT bao gồm:
+    * new: hồ sơ được tạo mới bởi cá nhân, tổ chức trên hệ thống DVCTT  
+    * receiving: hồ sơ đang chờ được tiếp nhân trên hệ thống DVCTT
+    * processing: hồ sơ đã được tiếp nhận và đang được xử lý
+    * denied: hồ sơ bị từ chối tiếp nhận
+    * waiting: hồ sơ đang được chờ bổ sung giấy tờ
+    * canceled: hồ sơ đã được rút bởi cá nhân, tổ chức 
+    * done: hồ sơ đã có kết quả (hoàn thành xử lý)
+    * archived: hồ sơ đã trả kết quả và đưa vào lưu trữ
+1. **Liên thông thủ tục hành chính** là mối quan hệ sử dụng kết quả thực hiện của một thủ hành chính để làm thành phần hồ sơ cho một thủ tục hành chính khác. Việc liên thông thủ tục hành chính có thể theo chiều dọc (trong một ngành từ địa phương đến trung ương) hoặc theo chiều ngang giữa nhiều ngành khác nhau.
 
-####Liên thông thủ tục hành chính
+OpenCPS tập trung vào thủ tục hành chính

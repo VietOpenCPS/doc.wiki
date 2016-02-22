@@ -16,14 +16,14 @@ Thủ tục hành chính là cách thức giải quyết công việc của các
 1. **Mẫu tài liệu** là hình thức trình bày thống nhất của một loại giấy tờ có trong thành phần hồ sơ được quy định trong các văn bản ban hành về thủ tục hành chính (ví dụ mẫu đơn, mẫu văn bản).
 1. **Quy trình thủ tục** mô tả các bước thực hiện giải quyết thủ tục hành chính từ lúc tiếp nhận hồ sơ đầu tiên cho đến khi trả kết quả hoàn tất thủ tục
 1. **Trạng thái hồ sơ** thể hiện tình trạng xử lý của hồ sơ trong quá trình tạo mới và giải quyết. Các trạng thái chính của hồ sơ trên hệ thống DVCTT bao gồm:
-    * new: hồ sơ được tạo mới bởi cá nhân, tổ chức trên hệ thống DVCTT  
-    * receiving: hồ sơ đang chờ được tiếp nhân trên hệ thống DVCTT
-    * processing: hồ sơ đã được tiếp nhận và đang được xử lý
-    * denied: hồ sơ bị từ chối tiếp nhận
-    * waiting: hồ sơ đang được chờ bổ sung giấy tờ
-    * canceled: hồ sơ đã được rút bởi cá nhân, tổ chức 
-    * done: hồ sơ đã có kết quả (hoàn thành xử lý)
-    * archived: hồ sơ đã trả kết quả và đưa vào lưu trữ
+    * *new*: hồ sơ được tạo mới bởi cá nhân, tổ chức trên hệ thống DVCTT  
+    * *receiving*: hồ sơ đang chờ được tiếp nhân trên hệ thống DVCTT
+    * *processing*: hồ sơ đã được tiếp nhận và đang được xử lý
+    * *denied*: hồ sơ bị từ chối tiếp nhận
+    * *waiting*: hồ sơ đang được chờ bổ sung giấy tờ
+    * *canceled*: hồ sơ đã được rút bởi cá nhân, tổ chức 
+    * *done*: hồ sơ đã có kết quả (hoàn thành xử lý)
+    * *archived*: hồ sơ đã trả kết quả và đưa vào lưu trữ
 1. **Liên thông thủ tục hành chính** là mối quan hệ sử dụng kết quả thực hiện của một thủ hành chính để làm thành phần hồ sơ cho một thủ tục hành chính khác. Việc liên thông thủ tục hành chính có thể theo chiều dọc (trong một ngành từ địa phương đến trung ương) hoặc theo chiều ngang giữa nhiều ngành khác nhau.
 
 OpenCPS tập trung vào thủ tục hành chính

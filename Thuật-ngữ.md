@@ -7,6 +7,11 @@ Dịch vụ công là những hoạt động của cơ quan nhà nước trong v
 
 Hệ thống dịch vụ công trực tuyến (DVCTT) là một ứng dụng CNTT cung cấp các dịch vụ công trên môi trường mạng với mục tiêu xây dựng một chính phủ điện tử. Có 2 thành phần giao diện được phân biệt trong dịch vụ công trực tuyến là cổng giao tiếp dịch vụ công (portal) dùng cho cá nhân/tổ chức (doanh nghiệp) và giao diện xử lý nghiệp vụ (backoffice) dùng cho các cán bộ trong cơ quan nhà nước.
 
+Dịch vụ công trực tuyến được phân theo 3 cấp độ
+* Cấp độ 2: cá nhân, tổ chức có thể tra cứu thông tin và download các biểu mẫu hồ sơ của thủ tục hành chính qua dịch vụ công
+* Cấp độ 3:
+* Cấp độ 4:
+
 ####Thủ tuc hành chính
 Thủ tục hành chính là cách thức giải quyết công việc của các cơ quan hành chính nhà nước có thẩm quyền trong mối quan hệ các cá nhân và tổ chức. Nó giữ vai trò đảm bảo chức năng phục vụ và quản lý của nhà nước, do các cơ quan hành chính nhà nước thực hiện để phục vụ các quyền và nghĩa vụ cơ bản của các tổ chức và công dân. Cái khái niệm liên quan đến thủ tục hành chính bao gồm:
 

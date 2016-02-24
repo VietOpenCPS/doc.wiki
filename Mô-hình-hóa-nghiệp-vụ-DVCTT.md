@@ -1,4 +1,8 @@
-####Thủ tục hành chính
+####Quản lý người dùng
+
+####Quản lý dữ liệu danh mục
+
+####Quản lý thủ tục hành chính
 Việc phân tích nghiệp vụ phải xác định được số lượng các thủ tục hành chính có trong hệ thống. Thông tin phân tích về các thủ tục hành chính sẽ tạo ra master data được lưu vào CSDL để phục vụ thực hiện DVC cấp độ 2 và DVC trực tuyến cấp độ 3-4. Mỗi thủ tục hành chính cần được xác định các thành phần hồ và các loại giấy tờ đi kèm với thành phần hồ sơ đó như ví dụ sau.  
 Ví dụ kết quả phân tích thủ tục hành chính
 Thủ tục hành chính (DossierProc)	Thành phần hồ sơ (DossierDoc)	Kiểu loại	Loại giấy tờ (DossierFile)	Mẫu khai trực tuyến
@@ -14,10 +18,7 @@ Chú ý:
 -	Một thành phần hồ sơ có thể tương ứng với một loại giấy tờ (hay còn gọi là biểu mẫu hồ sơ) hoặc nhiều loại giấy tờ khác nhau. Ví dụ thành phần hồ sơ giấy tờ liên quan đến cá nhân có thể là chứng minh nhân dân hoặc giấy khai sinh. Cùng một loại giấy tờ có thể dùng lại ở nhiều thủ tục khác nhau.
 -	Các loại giấy tờ tạo ra cần được đặt tên; nếu có biểu mẫu kèm theo thì phải có số hiệu và liên kết với file đính kèm của biểu mẫu đó
 
-Instance hồ sơ
-
-
-####Quy trình thủ tục
+####Quản lý quy trình thủ tục
 Mỗi thủ tục hành chính được thực hiện theo một quy trình dành cho cán bộ để giải quyết hồ sơ. Việc phân tích nghiệp vụ phải xác định được các bước xử lý trong quy trình.
 Với mỗi bước xử lý trong quy trình cần xác đinh:
 •	Số thứ tự bước trong quy trình
@@ -36,6 +37,6 @@ Tại mỗi bước quy trình cần xác đinh thêm các chuyển dịch sang 
 •	Lựa chọn chuyển dịch có tạo quy trình con với phiếu xử lý mới không? Xem thêm mô tả quy trình chính/quy trình con 
 Trong quá trình xử lý chuyển dịch bước nếu chuyển tới bước kết thúc ở tiến trình xử lý chính thì đồng nghĩa với việc phải đóng hồ sơ.
 
-Instance của quy trình thủ tục
+####Quản lý hồ sơ
 
 

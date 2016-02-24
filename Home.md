@@ -4,12 +4,17 @@ OpenCPS là phần mềm lõi phục vụ cung cấp dịch vụ công trực tu
 
 ## Nội dung
 1. [[Bắt đầu với OpenCPS]]
-1. [[Cài đặt sử dụng]]
-1. [[Mô hình hóa nghiệp vụ]]
-1. [[Kiến trúc hệ thống]]
-1. [[Phát triển phần mềm]]
-1. [[Lộ trình phát triển]]
+1. [[Cài đặt sử dụng OpenCPS]]
+1. [[Mô hình hóa nghiệp vụ DVCTT]]
+1. [[Kiến trúc ứng dụng OpenCPS]]
+1. [[Hướng dẫn phát triển phần mềm]]
+1. [[Quy trình phát triển trong dự án OpenCPS]]
+1. [[Nguyên tắc quản lý kho code OpenCPS trên Github]]
+1. [[Quy tắc viết mã OpenCPS]]
+1. [[Lộ trình phát triển OpenCPS]]
+1. [[Thuật ngữ]]
+1. [[Meetups]]
 
 ## Giấy phép sử dụng
-OpenCPS sử dụng giấy phép mã nguồn mở AGPL V3  
+OpenCPS sử dụng giấy phép mã nguồn mở AGPL V3+  
 Ngay từ lúc xuất hiện ý tưởng, OpenCPS được phát triển theo tinh thần tự do mã nguồn mở. Toàn bộ từ ý tưởng, tài liệu thiết kế cho đến mã nguồn được chia sẻ rộng rãi cho cộng đồng khai thác. 

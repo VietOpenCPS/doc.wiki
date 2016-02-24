@@ -11,12 +11,14 @@ OpenCPS được phát triển trên nền tảng Liferay. Cấu trúc ứng d�
 OpenCPS được đóng thành các gói bao gồm
 * **OpenCPS Backend**: chứa các thành phần DB Service, API Service, Restful Service và Backend UI
 * **OpenCPS Frontend**: chứa giao diện frontend cho công dân, doanh nghiệp (portal) và giao diện cho cán bộ (backoffice)
-* **OpenCPS Mobile**: giao diện frontend chạy trên mobile dùng hệ điều hành Android, IOS
+* **OpenCPS Mobile**: giao diện frontend chạy trên mobile dùng hệ điều hành Android, IOS.
 * **OpenCPS Nukeviet**: giao diện frontend chạy trên Nukeviet
 * **OpenCPS Sharepoint**: giao diện frontend chạy trên Sharepoint
 
 ####Kiến trúc triển khai
 
-OpenCPS hỗ trợ nhiều phương án triển khai khác nhau tùy thuộc vào nhu cầu của người dùng
-* **Triển khai tập trung**: 
-* **Triển khai phân tán**: 
+OpenCPS hỗ trợ 2 phương án triển khai tùy thuộc vào nhu cầu của người dùng
+* **Triển khai tập trung**:  
+Ứng dụng dành cho công dân, doanh nghiệp và cán bộ được triển khai trên cùng một CSDL tập trung. Một thành phần backend chung được sử dụng cho tất cả các loại frontend gồm giao diện cho công dân doanh nghiệp, giao diện cho cán bộ và các giao diện mobile.
+* **Triển khai phân tán**:  
+Ứng dụng dành cho công dân, doanh nghiệp được triển khai độc lập với ứng dụng dành cho cán bộ trên CSDL khác nhau. Khi đó cho phép triển khai nhiều ứng dụng nghiệp vụ (dành cho cán bộ) theo các chuyên ngành khác nhau nhưng luôn chỉ có 1 giao diện thống nhất dành cho công dân và doanh nghiệp. Khi đó sẽ có nhiều thành phần backend được triển khai phân tán tương ứng với các frontend của người dùng. Ưu điểm của phương án triển khai này là linh hoạt theo mô hình tổ chức phân cấp của cơ quan của bộ ngành và địa phương.

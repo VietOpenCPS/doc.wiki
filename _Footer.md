@@ -1,2 +1,2 @@
-Sản phẩm được phát triển bởi cộng đồng [OpenCPS](http://opencps.vn) theo đúng nguyên tắc phát triển phần mềm tự do nguồn mở với license là AGPL V3. 
+Sản phẩm được phát triển bởi cộng đồng [OpenCPS](http://opencps.vn) theo đúng nguyên tắc phát triển phần mềm tự do nguồn mở với license là AGPL v3+. 
 Được bảo trợ bởi [VFOSSA](http://vfossa.vn) và một số doanh nghiệp thành viên

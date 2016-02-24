@@ -3,6 +3,7 @@
 1. [[Mô hình hóa nghiệp vụ]]
 1. [[Kiến trúc hệ thống]]
 1. [[Phát triển phần mềm]]
+1. [[Nguyên tắc quản lý kho code OpenCPS trên Github]]
 1. [[Lộ trình phát triển]]
 1. [[Thuật ngữ]]
 1. [[Meetups]]

@@ -1,6 +1,8 @@
 ####OpenCPS v1.0
 **Ngày phát hành**: 15/05/2016
   
+
+------
 ####OpenCPS v0.5
 **Ngày phát hành**: 18/04/2016
   
@@ -9,6 +11,7 @@
 * Backend UI:
 * Frontend UI:
 
+------
 ####OpenCPS v0.1
 **Ngày phát hành**: 28/03/2016
   

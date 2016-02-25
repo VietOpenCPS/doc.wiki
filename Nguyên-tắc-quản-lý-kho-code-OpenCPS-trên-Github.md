@@ -25,11 +25,23 @@ Theo hình thức này, một cá nhân vừa có thể tham gia trực tiếp v
 
 ### Các chú ý 
   * Trong quá trình làm phải commit thường xuyên lên nhánh develop, khi xong xuôi thì merge/rebase vào nhánh master. Không nên chờ đến khi có kết quả cuối cùng mới commit lên kho code chính, vì như thế sẽ gia tăng nguy cơ xung đột code giữa các thành viên trong nhóm và giữa các nhóm với nhau.
+  * Quá trình phát triển, kho cá nhân của bạn (`fork`) trên GitHub có thể cũ so với kho gốc chính của dự án (`upstream`). Tham khảo các thủ tục bên dưới để đồng bộ kho `local` với kho `upstream` rồi push lên kho cá nhân (`fork`) trên GitHub.
+
+### Cấu hình `upstream` (để có thể đồng bộ các thay đổi với kho gốc chính của dự án)
+  * Kiểm tra các kho `remote` hiện tại: `$ git remote -v`
+  * Thêm kho gốc chính thành `upstream`: `$ git remote add upstream git@github.com:VietOpenCPS/OpenCPS.git`
+  * Kiểm tra lại lần nữa (sẽ thấy kho `upstream` vừa được thêm vào)
+
+### Đồng bộ code từ `upstream` (kho gốc chính của dự án)
+  * Lấy các thay đổi từ kho gốc về: `$ git fetch upstream` => các thay đổi trong nhánh `master` sẽ được lấy về tại `upstream/master`
+  * Chuyển sang nhánh `master` trên kho `local`: `$ git checkout master`
+  * Trộn các thay đổi trong `upstream/master` vào `master`: `$ git merge upstream/master`
+  * Đẩy các thay đổi vừa trộn lên kho cá nhân trên GitHub: `$ git push`
 
 ## Cấu trúc tổ chức kho code 
 Cấu trúc tổ chức kho code của OpenCPS tuân theo [mô hình phân nhánh Git](http://nvie.com/posts/a-successful-git-branching-model/) như hình dưới:
 
-<img src=http://nvie.com/img/git-model@2x.png width=80%>
+<img src=http://nvie.com/img/git-model@2x.png width=100%>
 
   * Hai nhánh (branch) đi suốt chiều dài phát triển code là Master và Develop. Trong đó:
 <img src=http://nvie.com/img/main-branches@2x.png width=220 align=right>

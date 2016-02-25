@@ -27,12 +27,12 @@ Theo hình thức này, một cá nhân vừa có thể tham gia trực tiếp v
   * Trong quá trình làm phải commit thường xuyên lên nhánh develop, khi xong xuôi thì merge/rebase vào nhánh master. Không nên chờ đến khi có kết quả cuối cùng mới commit lên kho code chính, vì như thế sẽ gia tăng nguy cơ xung đột code giữa các thành viên trong nhóm và giữa các nhóm với nhau.
 
 ## Cấu trúc tổ chức kho code 
-Cấu trúc tổ chức kho code của OpenCPS tuân theo [mô hình phân nhánh Git](http://nvie.com/posts/a-successful-git-branching-model/) như hình dưới.
+Cấu trúc tổ chức kho code của OpenCPS tuân theo [mô hình phân nhánh Git](http://nvie.com/posts/a-successful-git-branching-model/) như hình dưới:
 
-![](http://nvie.com/img/git-model@2x.png)
+<img src=http://nvie.com/img/git-model@2x.png width=80%>
 
   * Hai nhánh (branch) đi suốt chiều dài phát triển code là Master và Develop. Trong đó:
-![](http://nvie.com/img/main-branches@2x.png)
+<img src=http://nvie.com/img/main-branches@2x.png width=220 align=right>
     * Nhánh chính là nhánh Master, nhánh này luôn đảm bảo rằng code được lưu trữ trên đó là phiên bản chính thức mới nhất đang được phát hành.
     * Nhánh Develop là nhánh được cập nhật liên tục các đóng góp của tất cả mọi người ở mọi thời điểm. Nhánh này sẽ tiếp nhận các đóng góp của mọi người gửi đến thông qua việc tiếp nhận Pull Request cũng như tiếp nhận việc nhập các nhánh khác vào (integration branch). Khi nhánh Develop đạt độ chín mùi, nó sẽ được nhập vào nhánh Master đồng thời được dán nhãn phiên bản và quá trình phát hành phiên bản được tiến hành.
   * Ngoài 2 nhánh trên, kho code còn có các nhánh hỗ trợ phát triển, và nó chỉ tồn tại trong một giai đoạn nào đó của dự án nhằm phục vụ những mục đích nhất định, gồm có các nhánh sau:

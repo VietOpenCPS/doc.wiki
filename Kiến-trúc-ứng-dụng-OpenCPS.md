@@ -24,7 +24,7 @@ OpenCPS hỗ trợ 2 phương án triển khai tùy thuộc vào nhu cầu của
 ####Tích hợp với phần mềm quản lý dữ liệu chuyên ngành
 OpenCPS là phần mềm lõi quản lý hồ sơ và quy trình xử lý cho mọi thủ tục hành chính. Phần mềm này chỉ quản lý về mặt hồ sơ mà không quản lý được dữ liệu chuyên ngành có trong hồ sơ. Trong thực tế, khi kết thúc hoặc trong quá trình xử lý hồ sơ, các dữ liệu chuyên ngành có nhu cầu được cập nhật vào một CSDL chuyên ngành để quản. Việc cập nhật dữ liệu chuyên ngành này sẽ được xử lý bởi một ứng dụng chuyên ngành độc lập với OpenCPS.
 
-Có 2 phương án phát triển và tích hợp OpenCPS:
+Có 2 phương án phát triển và tích hợp ứng dụng chuyên ngành với OpenCPS:
 * **Phát triển trên nền tảng Liferay.** Khi đó ứng dụng chuyên ngành được triển khai trên cùng hệ thống máy chủ với thành phần backend của OpenCPS và chia sẻ dùng chung nền tảng Liferay trong đó có các tài khoản người dùng. Đây là phương án tích hợp chặt phù hợp với các ứng dụng được phát triển mới trên cùng một nền tảng thống nhất
 * **Phát triển ứng dụng chuyên ngành với nền tảng độc lập với OpenCPS.** Đây là phương án tích hợp lỏng, phần mềm ứng dụng chuyên ngành có thể được phát triển bằng ngôn ngữ hay nền tảng bất kì. Ứng dụng phải có các đặc điểm cần thiết sau để có thể tích hợp được với OpenCPS:
     * Cung cấp giao diện web

@@ -5,6 +5,7 @@
 1. [[Hướng dẫn phát triển phần mềm]]
 1. [[Quy trình phát triển trong dự án OpenCPS]]
 1. [[GitHub repository guidelines]]
+1. [[Communications]]
 1. [[Mailing list guidelines]]
 1. [[Quy tắc viết mã OpenCPS]]
 1. [[Lộ trình phát triển OpenCPS]]

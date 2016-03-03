@@ -33,9 +33,9 @@ Theo hình thức này, một cá nhân vừa có thể tham gia trực tiếp v
   * Kiểm tra lại lần nữa (sẽ thấy kho `upstream` vừa được thêm vào)
 
 ### Đồng bộ code từ `upstream` (kho gốc chính của dự án)
-  * Lấy các thay đổi từ kho gốc về: `$ git fetch upstream` => các thay đổi trong nhánh `master` sẽ được lấy về tại `upstream/master`
-  * Chuyển sang nhánh `master` trên kho `local`: `$ git checkout master`
-  * Trộn các thay đổi trong `upstream/master` vào `master`: `$ git merge upstream/master`
+  * Lấy các thay đổi từ kho gốc về: `$ git fetch upstream` => các thay đổi trong nhánh `develop` sẽ được lấy về tại `upstream/develop`
+  * Chuyển sang nhánh `develop` trên kho `local`: `$ git checkout develop`
+  * Trộn các thay đổi trong `upstream/develop` vào `master`: `$ git merge upstream/develop`
   * Đẩy các thay đổi vừa trộn lên kho cá nhân trên GitHub: `$ git push`
 
 ## Cấu trúc tổ chức kho code 

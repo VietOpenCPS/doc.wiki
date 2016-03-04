@@ -11,6 +11,7 @@ Cộng đồng phát triển OpenCPS sử dụng một số kênh liên lạc tr
 * Cài đặt IRC client:
   * For Linux: Xchat, chatzilla...
   * Web-based: http://webchat.freenode.net/
+  * Android: AndroIRC https://play.google.com/store/apps/details?id=com.androirc&hl=en
 * Kết nối vào kệnh IRC:
   * `/server chat.freenode.net`
   * `/nick <your-nick>`

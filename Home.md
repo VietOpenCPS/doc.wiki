@@ -5,7 +5,7 @@ OpenCPS là phần mềm lõi phục vụ cung cấp dịch vụ công trực tu
 ## Nội dung
 1. [[Bắt đầu với OpenCPS]]
 1. [[Cài đặt sử dụng OpenCPS]]
-1. [[Mô hình hóa nghiệp vụ DVCTT]]
+1. [[Kiến trúc nghiệp vụ OpenCPS]]
 1. [[Kiến trúc ứng dụng OpenCPS]]
 1. [[Hướng dẫn phát triển phần mềm]]
 1. [[Quy trình phát triển trong dự án OpenCPS]]

@@ -59,6 +59,8 @@
 
 **NHÓM THIẾT KẾ ĐỒ HỌA:**
 * 1. Hoàng Trung Kiên |kien.ht@netnam.vn|    | Trưởng nhóm
+* 2. Nguyễn Viên Diên
+
 
 
 

@@ -13,6 +13,9 @@ KIẾN TRÚC NGHIỆP VỤ
 - Tích hợp với các phần mềm xử lý nghiệp vụ chuyên ngành (sẵn có)
 - ...
 
+_Ngoài ra, OpenCPS cung cấp kèm theo các giải pháp về tổng đài hỗ trợ dịch vụ công và tổng đài tin nhắn dịch vụ._
+
+
 **OpenCPS về nghiệp vụ được chia thành 02 thành phần chính:** **Front Office** và **Back Office**
 - **Front Office** bao gồm các nghiệp vụ:
    + Đăng ký tài khoản công dân, doanh nghiệp, tổ chức

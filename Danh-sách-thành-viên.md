@@ -10,6 +10,18 @@
 * 9. Kiên |    | Trưởng nhóm thiết kế đồ họa
 * 10. Phạm Thị Thu Phương |phuongpt@fds.vn|phamthuphuong| Điều phối
 
+**THÀNH VIÊN LÀ DOANH NGHIỆP VÀ TỔ CHỨC:**
+* 1. Công ty Cổ phần Phát triển nguồn mở và dịch vụ FDS
+* 2. Công ty Cổ phần Netnam
+* 3. Công ty Cổ phần iWay
+* 4. Công ty TNHH Việt Nam Đan Mạch (VidaGIS)
+* 5. Công ty cổ phần phát triển nguồn mở Việt Nam (VinaDES)
+* 6. Công ty Cổ phần EcoIT
+* 7. Công ty Bisco
+* 8. Công ty Cổ phần CNTT và Viễn thông BSC (BSCSoft)
+* 9. Công ty Cổ phần Công nghệ NCS
+* 10. Trung tâm Dữ liệu Nhà nước Thành phố Hà Nội - Sở TTTT Hà Nội
+
 **NHÓM GIẢI PHÁP:**
 * 1. Lê Phú Cường |cuonglp@fds.vn| lephucuongfds| Trưởng nhóm
 * 2. Vũ Hồng Sơn |sonvh@fds.vn |vuhongson|

@@ -1,0 +1,12 @@
+# YÊU CẦU NGHIỆP VỤ
+
+I. ĐĂNG KÝ TÀI KHOẢN
+
+
+II. QUẢN TRỊ TÀI KHOẢN CÔNG DÂN, DOANH NGHIỆP, TỔ CHỨC
+
+
+III. QUẢN TRỊ TÀI KHOẢN CÁN BỘ
+
+
+

@@ -7,7 +7,7 @@
 * 6. Vũ Minh Cương |cuongvm@fds.vn| vuminhcuong| Trưởng nhóm kiểm thử
 * 7. Nguyễn Thị Thu|thunt@fds.vn|thutb| Trưởng nhóm tài liệu
 * 8. Lê Anh Tuấn |tuanla@netnam.vn|    | Trưởng nhóm hạ tầng và bảo mật
-* 9. Kiên |    | Trưởng nhóm thiết kế đồ họa
+* 9. Hoàng Trung Kiên |kien.ht@netnam.vn|   | Trưởng nhóm thiết kế đồ họa
 * 10. Phạm Thị Thu Phương |phuongpt@fds.vn|phamthuphuong| Điều phối
 
 **THÀNH VIÊN LÀ DOANH NGHIỆP VÀ TỔ CHỨC:**
@@ -58,7 +58,7 @@
 * 1. Lê Anh Tuấn |tuanla@netnam.vn|    | Trưởng nhóm
 
 **NHÓM THIẾT KẾ ĐỒ HỌA:**
-* 1. Kiên | Netnam | Trưởng nhóm
+* 1. Hoàng Trung Kiên |kien.ht@netnam.vn|    | Trưởng nhóm
 
 
 

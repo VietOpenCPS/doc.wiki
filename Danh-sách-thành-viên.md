@@ -40,7 +40,7 @@
 * 7. Mai Quốc Huy|huy.mq@fds.vn|huymq| 
 
 **NHÓM LẬP TRÌNH FRONTEND-NUKEVIET:**
-* 1. Thảo |VinaDesk|    | Trưởng nhóm
+* 1. Thảo |VinaDes|    | Trưởng nhóm
 
 **NHÓM KIỂM THỬ:**
 * 1. Vũ Minh Cương |cuongvm@fds.vn| vuminhcuong| Trưởng nhóm

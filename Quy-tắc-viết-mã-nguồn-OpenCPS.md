@@ -30,6 +30,11 @@ Interfaces: Có thế sử dụng cú pháp [Camel Case] (https://en.wikipedia.o
 
 **Đối với biến (Variables)**
 
+Đặt tên biến theo quy tắc mix case, viết thường ký hiệu đầu tiên của biến, và viết hoa ký tự tiếp theo. Ví dụ:
+
+    String firstName
+    int orderNumber
+
 **Đối với hằng (Constants)**
 
 ### 2. Quy tắt viết code Java

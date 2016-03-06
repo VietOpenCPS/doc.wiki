@@ -3,7 +3,9 @@ Dưới đây là quy tắc cho việc tham gia phát triển vào cộng đồn
 OpenCPS là một dự án được phát triển trên nền mã nguồn mở Liferay Portal. Các công cụ cần thiết cho việc phát triển bao gồm:
 - Liferay Plugin SDK - Là bộ Plugin cho phát triển Liferay. [Tải về](https://sourceforge.net/projects/lportal/files/Liferay%20Portal/6.2.5%20GA6/liferay-plugins-sdk-6.2-ce-ga6-20160112152609836.zip/download).
 - Bản Bundle with Tomcat - Là server chạy Liferay Portal tích hợp trong webserver Tomcat. [Tải về] (https://sourceforge.net/projects/lportal/files/Liferay%20Portal/6.2.5%20GA6/liferay-portal-tomcat-6.2-ce-ga6-20160112152609836.zip/download)
-- IDE Eclipse with Liferay SDK Plugin - Phiên bản eclipse tích hợp plugin SDK của Liferay. [Tải về - Linux 32 bit] (https://sourceforge.net/projects/lportal/files/Liferay%20IDE/2.2.4%20GA5/liferay-ide-eclipse-linux-x32-2.2.4-ga5-201507230603.tar.gz/download) | [Tải về - Linux 64 bit] (https://sourceforge.net/projects/lportal/files/Liferay%20IDE/2.2.4%20GA5/liferay-ide-eclipse-linux-x64-2.2.4-ga5-201507230603.tar.gz/download) | [Tải về - Window 32 bit] (https://sourceforge.net/projects/lportal/files/Liferay%20IDE/2.2.4%20GA5/liferay-ide-eclipse-windows-x32-2.2.4-ga5-201507230603.zip/download) | [Tải về - Window 64 bit] (https://sourceforge.net/projects/lportal/files/Liferay%20IDE/2.2.4%20GA5/liferay-ide-eclipse-windows-x64-2.2.4-ga5-201507230603.zip/download) | [Tải về - MacOX 64 bit] (https://sourceforge.net/projects/lportal/files/Liferay%20IDE/2.2.4%20GA5/liferay-ide-eclipse-macosx-x64-2.2.4-ga5-201507230603.tar.gz/download)
+- IDE Eclipse with Liferay SDK Plugin - Phiên bản eclipse tích hợp plugin SDK của Liferay. [Tải về - Linux 32 bit] (https://sourceforge.net/projects/lportal/files/Liferay%20IDE/2.2.4%20GA5/liferay-ide-eclipse-linux-x32-2.2.4-ga5-201507230603.tar.gz/download) | [Tải về - Linux 64 bit] (https://sourceforge.net/projects/lportal/files/Liferay%20IDE/2.2.4%20GA5/liferay-ide-eclipse-linux-x64-2.2.4-ga5-201507230603.tar.gz/download) | [Tải về - Window 32 bit] (https://sourceforge.net/projects/lportal/files/Liferay%20IDE/2.2.4%20GA5/liferay-ide-eclipse-windows-x32-2.2.4-ga5-201507230603.zip/download) | [Tải về - Window 64 bit] (https://sourceforge.net/projects/lportal/files/Liferay%20IDE/2.2.4%20GA5/liferay-ide-eclipse-windows-x64-2.2.4-ga5-201507230603.zip/download) | [Tải về - MacOX 64 bit] (https://sourceforge.net/projects/lportal/files/Liferay%20IDE/2.2.4%20GA5/liferay-ide-eclipse-macosx-x64-2.2.4-ga5-201507230603.tar.gz/download).
+- JDK 7u79 - Môi trường Java cho phát triển dự án. [Tải về - Chọn phiên bản theo máy phát triển] (http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)
+- MySQL - Hệ quản trị cơ sở dữ liệu cho dự án. [Tải về - Chọn phiên bản theo máy phát triển] (http://dev.mysql.com/downloads/mysql/)
 
 ###2. Các bước cấu hình môi trường phát triển
 2.1. Mô hình lưu trữ tổ chức code của dự án
@@ -38,5 +40,9 @@ Các bước thực hiện cấu hình phát triển với Eclipse:
 Chọn `Configure installed Liferay SDK Plugin > Add` xuất hiện hộp thoại như hình, sau đó chọn Location trỏ tới thư mục `[path-to-workspace]\workspace\opencps`
 
 ![Chọn SDK Folder](https://farm2.staticflickr.com/1580/25180838449_240b64ff28_z.jpg).
+
+* Chọn cấu hình Runtime Enviroment, trên Eclipse chọn `Window > Preferences > Liferay > Create a new Liferay runtime environment` hộp thoại xuất hiện chọn `Liferay v6.2 CE (Tomcat 7)` nhấn `next` chọn đường dẫn đến server Tomcat đã được tải về và giải nén. Thông thường đưọc đặt tại thư mục `[path-to-workspace]\workspace\`
+
+![Cấu hình Runtime environment](https://farm2.staticflickr.com/1489/25430029472_c0a403885c_b.jpg)
 
 ###3. Cách deploy sản phẩm

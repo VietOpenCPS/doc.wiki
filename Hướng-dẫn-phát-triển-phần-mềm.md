@@ -7,6 +7,6 @@ OpenCPS là một dự án được phát triển trên nền mã nguồn mở L
 
 ###2. Các bước cấu hình môi trường phát triển
 2.1. Mô hình lưu trữ tổ chức code của dự án
-
+![Mô hình tổ chức code](https://farm2.staticflickr.com/1511/25451526761_c6352214e1_o_d.png)
 
 ###3. Cách deploy sản phẩm

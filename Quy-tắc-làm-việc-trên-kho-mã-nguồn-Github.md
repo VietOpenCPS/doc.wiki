@@ -1,5 +1,3 @@
-# Nguyên tắc quản lý kho code OpenCPS trên Github 
-
 ## Tài khoản quản lý 
   * Kho code chính của OpenCPS (OpenCPS Repository) được quản lý thông qua tài khoản của tổ chức [VietOpenCPS Organization](https://github.com/VietOpenCPS). 
   * Tài khoản của tổ chức OpenCPS được quản lý bởi Ban quản trị OpenCPS và đội ngũ phát triển code chính.

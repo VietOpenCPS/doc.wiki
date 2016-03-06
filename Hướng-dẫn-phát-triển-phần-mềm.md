@@ -37,7 +37,7 @@ Các bước thực hiện cấu hình phát triển với Eclipse:
 
 ![Cấu hình Liferay SDK Plugin] (https://farm2.staticflickr.com/1453/24921531983_12af89f54e_b.jpg).
 
-Chọn `Configure installed Liferay SDK Plugin > Add` xuất hiện hộp thoại như hình, sau đó chọn Location trỏ tới thư mục `[path-to-workspace]\workspace\opencps`
+Chọn `Configure installed Liferay SDK Plugin > Add` xuất hiện hộp thoại như hình, sau đó chọn Location trỏ tới thư mục `[path-to-workspace]\workspace\opencps`.
 
 ![Chọn SDK Folder](https://farm2.staticflickr.com/1580/25180838449_240b64ff28_z.jpg).
 

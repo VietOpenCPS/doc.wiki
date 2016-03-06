@@ -19,4 +19,16 @@ Code của dự án được lưu trữ tập trung tại kho Github [VietOpenCP
 
 **(4)** Trên kho cá nhân sau khi hoàn thiện các chức năng và muốn đóng góp vào cho dự án sẽ thực hiện việc 'pull request' đến kho trung tâm. Tại đây code sẽ được kiểm duyệt trước khi đưa vào kho code chung của cộng đồng.
 
+2.2. Cấu hình môi trường phát triển trên kho local của thành viên
+
+Như trên ta có thể thấy sau kho `clone` source code về máy cá nhân phát triển ta sẽ cần phải cấu hình cho việc phát triển sản phẩm.
+
+Đứng tại thư mục `[path-to-workspace]\workspace\` ta thực hiện việc clone mã nguồn từ kho cá nhân về kho local với lệnh `git clone`. Sau khi thực hiện lệnh ta đã đồng bộ về được mã nguồn từ kho cá nhân về kho local và được lưu trữ tại thư mục có đường dẫn `[path-to-workspace]\workspace\opencps`. 
+
+Trên Eclipse ta trỏ workspace vào thư mục `[path-to-workspace]\workspace\`. 
+
+Giải nén tệp Liferay Plugin SDK đã tải về và copy toàn bộ nội dung thư mục và tệp bên trong vào thư mục `[path-to-workspace]\workspace\opencps`.
+
+Trên Eclipse 
+
 ###3. Cách deploy sản phẩm

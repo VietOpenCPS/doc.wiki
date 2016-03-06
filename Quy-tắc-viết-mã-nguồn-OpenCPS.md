@@ -2,7 +2,7 @@
 
 ### 1. Quy tắc đặt tên của dự án
 
-**Đối với package**
+**Đối với gói (package)**
 
 Cách đặt tên gói cho một thành phần có tên `module`
 Tiền tố: `org.opencps.module`  
@@ -13,13 +13,24 @@ Tất cả các ký tự tên của packet phải đưọc viết thường.
 
 Ví dụ:
 
-    org.opencps.usermgt.dao Đúng
-    org.opencps.user_mgt.dao  Sai
-    org.opencps.usermgt.Dao Sai 
+    org.opencps.usermgt.dao -> Đúng
+    org.opencps.user_mgt.dao -> Sai
+    org.opencps.usermgt.Dao -> Sai 
 
-**Đối với class**
+**Đối với lớp (class)**
 
-Tên của class đặt sử dụng theo cú pháp [Camel Case] (https://en.wikipedia.org/wiki/CamelCase)
+Tên của class đặt sử dụng theo cú pháp [Camel Case] (https://en.wikipedia.org/wiki/CamelCase). Sử dụng danh từ để đặt tên cho các class. Ví dụ:
+
+    class Customer
+    class Account
+
+Interfaces: Có thế sử dụng cú pháp [Camel Case] (https://en.wikipedia.org/wiki/CamelCase).
+
+    Class = UserImpl, Interface = User
+
+**Đối với biến (Variables)**
+
+**Đối với hằng (Constants)**
 
 ### 2. Quy tắt viết code Java
 

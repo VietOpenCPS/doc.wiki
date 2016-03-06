@@ -46,3 +46,20 @@ Interfaces: Có thế sử dụng cú pháp [Camel Case] (https://en.wikipedia.o
 ### 5. Quy tắc quy cách trình bày code của dự án
 
 ### 6. Quy tắc sử dụng copyright
+
+Ở đầu mỗi file mã nguồn, cần đưa thông tin mô tả giấy phép như sau:
+
+`OpenCPS is the open source Core Public Services software`  
+`Copyright (C) 2016 OpenCPS community`
+
+`This program is free software: you can redistribute it and/or modify`  
+`it under the terms of the GNU Affero General Public License as published by`  
+`the Free Software Foundation, either version 3 of the License, or`  
+`any later version.`
+
+`This program is distributed in the hope that it will be useful,`  
+`but WITHOUT ANY WARRANTY; without even the implied warranty of`  
+`MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the`  
+`GNU Affero General Public License for more details.`  
+`You should have received a copy of the GNU Affero General Public License`  
+`along with this program.  If not, see <http://www.gnu.org/licenses/>.`

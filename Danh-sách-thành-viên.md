@@ -19,8 +19,7 @@
 * 6. Công ty Cổ phần EcoIT
 * 7. Công ty Bisco
 * 8. Công ty Cổ phần CNTT và Viễn thông BSC (BSCSoft)
-* 9. Công ty Cổ phần Công nghệ NCS
-* 10. Trung tâm Dữ liệu Nhà nước Thành phố Hà Nội - Sở TTTT Hà Nội
+* 9. Trung tâm Dữ liệu Nhà nước Thành phố Hà Nội - Sở TTTT Hà Nội
 
 **NHÓM GIẢI PHÁP:**
 * 1. Lê Phú Cường |cuonglp@fds.vn| lephucuongfds| Trưởng nhóm

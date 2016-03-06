@@ -2,7 +2,7 @@
 
 **ĐƠN VỊ BẢO TRỢ:**
 * 1. Câu lạc bộ Phần mềm tự do nguồn mở Việt Nam (VFOSSA)
-  - Đại diện: ông Nguyễn Hồng Quang - Chủ tịch
+  - Đại diện: ông Nguyễn Hồng Quang - Chủ tịch - nguyen.hong.quang@ifi.edu.vn
 
 **THÀNH VIÊN LÀ DOANH NGHIỆP VÀ TỔ CHỨC:**
 * 1. Công ty Cổ phần Phát triển nguồn mở và dịch vụ FDS
@@ -13,7 +13,6 @@
 * 6. Công ty Cổ phần EcoIT
 * 7. Công ty Cổ phần Bisco
 * 8. Công ty Cổ phần CNTT và Viễn thông BSC (BSCSoft)
-* 9. Trung tâm Dữ liệu Nhà nước Thành phố Hà Nội - Sở TTTT Hà Nội
 
 **NHÓM LÕI:**
 * 1. Trần Kiêm Dũng | dungtk@fds.vn | dungtkfds | Sáng lập
@@ -42,7 +41,7 @@
 * 4. Tạ Hữu Bình |binhth@fds.vn|binhth|
 * 5. Lê Tiến Dũng |dunglt@fds.vn| 
 * 6. Nguyễn Thế Nghĩa |nghiant@fds.vn| 
-* 7. Mai Quốc Huy|huy.mq@fds.vn|huymq| 
+* 7. Mai Quốc Huy|huymq@fds.vn|huymq| 
 
 **NHÓM LẬP TRÌNH FRONTEND-NUKEVIET:**
 * 1. Thảo |VinaDes|    | Trưởng nhóm

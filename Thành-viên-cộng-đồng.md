@@ -21,7 +21,7 @@
 * 4. Lê Phú Cường |cuonglp@fds.vn| lephucuongfds| Trưởng nhóm giải pháp
 * 5. Vũ Đăng Khoa |khoavd@fds.vn |khoahp| Trưởng nhóm lập trình
 * 6. Vũ Minh Cương |cuongvm@fds.vn| vuminhcuong| Trưởng nhóm kiểm thử
-* 7. Nguyễn Thị Thu|thunt@fds.vn|thutb| Trưởng nhóm tài liệu
+* 7. Nguyễn Thị Thu |thunt@fds.vn|thutb| Trưởng nhóm tài liệu
 * 8. Lê Anh Tuấn |tuan.la@netnam.vn|    | Trưởng nhóm hạ tầng và bảo mật
 * 9. Hoàng Trung Kiên |kien.ht@netnam.vn|   | Trưởng nhóm thiết kế đồ họa
 * 10. Phạm Thị Thu Phương |phuongpt@fds.vn|phamthuphuong| Điều phối
@@ -30,30 +30,30 @@
 * 1. Lê Phú Cường |cuonglp@fds.vn| lephucuongfds| Trưởng nhóm
 * 2. Vũ Hồng Sơn |sonvh@fds.vn |vuhongson|
 * 3. Vũ Minh Cương |cuongvm@fds.vn| vuminhcuong|
-* 4. Nguyễn Thị Thu|thunt@fds.vn|thutb|
+* 4. Nguyễn Thị Thu |thunt@fds.vn|thutb|
 * 5. Trần Thị Hoa |hoatt@fds.vn|hoanb| 
 * 6. Đặng Thị Trà Giang |giangdt@fds.vn|
 
 **NHÓM LẬP TRÌNH BACKEND VÀ FRONTEND-LIFERAY:**
 * 1. Vũ Đăng Khoa |khoavd@fds.vn |khoahp| Trưởng nhóm
-* 2. Nguyễn Thành Trung|trungnt@fds.vn|Trungnt-ksnb|
-* 3. Đặng Khánh Trung|trungdk@fds.vn|dangkhanhtrung|
+* 2. Nguyễn Thành Trung |trungnt@fds.vn|Trungnt-ksnb|
+* 3. Đặng Khánh Trung |trungdk@fds.vn|dangkhanhtrung|
 * 4. Tạ Hữu Bình |binhth@fds.vn|binhth|
 * 5. Lê Tiến Dũng |dunglt@fds.vn| 
 * 6. Nguyễn Thế Nghĩa |nghiant@fds.vn| 
-* 7. Mai Quốc Huy|huymq@fds.vn|huymq| 
+* 7. Mai Quốc Huy |huymq@fds.vn|huymq| 
 
 **NHÓM LẬP TRÌNH FRONTEND-NUKEVIET:**
 * 1. Thảo |VinaDes|    | Trưởng nhóm
 
 **NHÓM KIỂM THỬ:**
 * 1. Vũ Minh Cương |cuongvm@fds.vn| vuminhcuong| Trưởng nhóm
-* 2. Nguyễn Thị Thu|thunt@fds.vn|thutb|
+* 2. Nguyễn Thị Thu |thunt@fds.vn|thutb|
 * 3. Trần Thị Hoa |hoatt@fds.vn|hoanb|
 * 4. Đặng Thị Trà Giang |giangdt@fds.vn|
 
 **NHÓM TÀI LIỆU:**
-* 1. Nguyễn Thị Thu|thunt@fds.vn|thutb| Trưởng nhóm
+* 1. Nguyễn Thị Thu |thunt@fds.vn|thutb| Trưởng nhóm
 * 2. Vũ Minh Cương |cuongvm@fds.vn| vuminhcuong| Trưởng nhóm
 * 3. Trần Thị Hoa |hoatt@fds.vn|hoanb|
 * 4. Đặng Thị Trà Giang |giangdt@fds.vn|

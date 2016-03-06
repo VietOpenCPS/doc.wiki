@@ -1,14 +1,8 @@
-**NHÓM LÕI:**
-* 1. Trần Kiêm Dũng | dungtk@fds.vn | dungtkfds | Sáng lập
-* 2. Tạ Tuấn Anh | anhtt@fds.vn | tanhtanhvn | Trưởng dự án
-* 3. Trương Anh Tuấn |tuanta@iwayvietnam.com| Chuyên gia nguồn mở (FOSS Advisor)
-* 4. Lê Phú Cường |cuonglp@fds.vn| lephucuongfds| Trưởng nhóm giải pháp
-* 5. Vũ Đăng Khoa |khoavd@fds.vn |khoahp| Trưởng nhóm lập trình
-* 6. Vũ Minh Cương |cuongvm@fds.vn| vuminhcuong| Trưởng nhóm kiểm thử
-* 7. Nguyễn Thị Thu|thunt@fds.vn|thutb| Trưởng nhóm tài liệu
-* 8. Lê Anh Tuấn |tuan.la@netnam.vn|    | Trưởng nhóm hạ tầng và bảo mật
-* 9. Hoàng Trung Kiên |kien.ht@netnam.vn|   | Trưởng nhóm thiết kế đồ họa
-* 10. Phạm Thị Thu Phương |phuongpt@fds.vn|phamthuphuong| Điều phối
+# DANH SÁCH THÀNH VIÊN CỘNG ĐỒNG OPENCPS
+
+**ĐƠN VỊ BẢO TRỢ:**
+* 1. Câu lạc bộ Phần mềm tự do nguồn mở Việt Nam (VFOSSA)
+  - Đại diện: ông Nguyễn Hồng Quang - Chủ tịch
 
 **THÀNH VIÊN LÀ DOANH NGHIỆP VÀ TỔ CHỨC:**
 * 1. Công ty Cổ phần Phát triển nguồn mở và dịch vụ FDS
@@ -20,6 +14,18 @@
 * 7. Công ty Bisco
 * 8. Công ty Cổ phần CNTT và Viễn thông BSC (BSCSoft)
 * 9. Trung tâm Dữ liệu Nhà nước Thành phố Hà Nội - Sở TTTT Hà Nội
+
+**NHÓM LÕI:**
+* 1. Trần Kiêm Dũng | dungtk@fds.vn | dungtkfds | Sáng lập
+* 2. Tạ Tuấn Anh | anhtt@fds.vn | tanhtanhvn | Trưởng dự án
+* 3. Trương Anh Tuấn |tuanta@iwayvietnam.com| Chuyên gia nguồn mở (FOSS Advisor)
+* 4. Lê Phú Cường |cuonglp@fds.vn| lephucuongfds| Trưởng nhóm giải pháp
+* 5. Vũ Đăng Khoa |khoavd@fds.vn |khoahp| Trưởng nhóm lập trình
+* 6. Vũ Minh Cương |cuongvm@fds.vn| vuminhcuong| Trưởng nhóm kiểm thử
+* 7. Nguyễn Thị Thu|thunt@fds.vn|thutb| Trưởng nhóm tài liệu
+* 8. Lê Anh Tuấn |tuan.la@netnam.vn|    | Trưởng nhóm hạ tầng và bảo mật
+* 9. Hoàng Trung Kiên |kien.ht@netnam.vn|   | Trưởng nhóm thiết kế đồ họa
+* 10. Phạm Thị Thu Phương |phuongpt@fds.vn|phamthuphuong| Điều phối
 
 **NHÓM GIẢI PHÁP:**
 * 1. Lê Phú Cường |cuonglp@fds.vn| lephucuongfds| Trưởng nhóm

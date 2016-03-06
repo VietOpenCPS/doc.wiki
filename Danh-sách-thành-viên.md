@@ -9,9 +9,9 @@
 * 2. Công ty Cổ phần Netnam
 * 3. Công ty Cổ phần iWay
 * 4. Công ty TNHH Việt Nam Đan Mạch (VidaGIS)
-* 5. Công ty cổ phần phát triển nguồn mở Việt Nam (VinaDES)
+* 5. Công ty Cổ phần phát triển nguồn mở Việt Nam (VinaDES)
 * 6. Công ty Cổ phần EcoIT
-* 7. Công ty Bisco
+* 7. Công ty Cổ phần Bisco
 * 8. Công ty Cổ phần CNTT và Viễn thông BSC (BSCSoft)
 * 9. Trung tâm Dữ liệu Nhà nước Thành phố Hà Nội - Sở TTTT Hà Nội
 

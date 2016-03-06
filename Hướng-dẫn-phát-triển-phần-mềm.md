@@ -29,6 +29,9 @@ Trên Eclipse ta trỏ workspace vào thư mục `[path-to-workspace]\workspace\
 
 Giải nén tệp Liferay Plugin SDK đã tải về và copy toàn bộ nội dung thư mục và tệp bên trong vào thư mục `[path-to-workspace]\workspace\opencps`.
 
-Trên Eclipse 
+Trên Eclipse chọn `Window > Preferences > Liferay` sẽ xuất hiện hộp thoại như hình dưới
+
+![Cấu hình Liferay SDK Plugin] (https://farm2.staticflickr.com/1453/24921531983_12af89f54e_b.jpg).
+
 
 ###3. Cách deploy sản phẩm

@@ -17,7 +17,7 @@ Code của dự án được lưu trữ tập trung tại kho Github [VietOpenCP
 
 **(3)** Tại kho local các thành viên phát triển thực hiện việc `push` lên kho cá nhân trên GitHub. 
 
-**(4)** Trên kho cá nhân sau khi hoàn thiện các chức năng và muốn đóng góp vào cho dự án sẽ thực hiện việc 'pull request' đến kho trung tâm. Tại đây code sẽ được kiểm duyệt trước khi đưa vào kho code chung của cộng đồng.
+**(4)** Trên kho cá nhân sau khi hoàn thiện các chức năng và muốn đóng góp vào cho dự án sẽ thực hiện việc `pull request` đến kho trung tâm. Tại đây code sẽ được kiểm duyệt trước khi đưa vào kho code chung của cộng đồng.
 
 2.2. Cấu hình môi trường phát triển trên kho local của thành viên
 
@@ -25,13 +25,18 @@ Như trên ta có thể thấy sau kho `clone` source code về máy cá nhân p
 
 Đứng tại thư mục `[path-to-workspace]\workspace\` ta thực hiện việc clone mã nguồn từ kho cá nhân về kho local với lệnh `git clone`. Sau khi thực hiện lệnh ta đã đồng bộ về được mã nguồn từ kho cá nhân về kho local và được lưu trữ tại thư mục có đường dẫn `[path-to-workspace]\workspace\opencps`. 
 
-Trên Eclipse ta trỏ workspace vào thư mục `[path-to-workspace]\workspace\`. 
+Các bước thực hiện cấu hình phát triển với Eclipse:
 
-Giải nén tệp Liferay Plugin SDK đã tải về và copy toàn bộ nội dung thư mục và tệp bên trong vào thư mục `[path-to-workspace]\workspace\opencps`.
+* Trên Eclipse ta trỏ workspace vào thư mục `[path-to-workspace]\workspace\`. 
 
-Trên Eclipse chọn `Window > Preferences > Liferay` sẽ xuất hiện hộp thoại như hình dưới
+* Giải nén tệp Liferay Plugin SDK đã tải về và copy toàn bộ nội dung thư mục và tệp bên trong vào thư mục `[path-to-workspace]\workspace\opencps`.
+
+* Trên Eclipse chọn `Window > Preferences > Liferay` sẽ xuất hiện hộp thoại như hình dưới
 
 ![Cấu hình Liferay SDK Plugin] (https://farm2.staticflickr.com/1453/24921531983_12af89f54e_b.jpg).
 
+Chọn `Configure installed Liferay SDK Plugin > Add` xuất hiện hộp thoại như hình, sau đó chọn Location trỏ tới thư mục `[path-to-workspace]\workspace\opencps`
+
+![Chọn SDK Folder](https://farm2.staticflickr.com/1580/25180838449_240b64ff28_z.jpg).
 
 ###3. Cách deploy sản phẩm

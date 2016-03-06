@@ -16,8 +16,8 @@ KIẾN TRÚC NGHIỆP VỤ
 _Ngoài ra, OpenCPS cung cấp kèm theo các giải pháp về tổng đài hỗ trợ dịch vụ công và tổng đài tin nhắn dịch vụ._
 
 
-**OpenCPS về nghiệp vụ được chia thành 02 thành phần chính:** **Front Office** và **Back Office**
-- **Front Office** bao gồm các nghiệp vụ:
+**OpenCPS về nghiệp vụ được chia thành 02 thành phần chính:** **Phục vụ người làm thủ tục (Front Office)** và **Phục vụ cơ quan quản lý nhà nước (Back Office)**
+- **Phục vụ người làm thủ tục (Front Office)** bao gồm các nghiệp vụ:
    + Đăng ký tài khoản công dân, doanh nghiệp, tổ chức
    + Quản lý thông tin công dân, doanh nghiệp, tổ chức đối với các hồ sơ riêng và giao dịch với Cơ quan quản lý nhà nước
    + Công bố thủ tục hành chính (dvc mức độ 2)
@@ -26,7 +26,7 @@ _Ngoài ra, OpenCPS cung cấp kèm theo các giải pháp về tổng đài h�
    + Tích hợp với các CSDL quốc gia và chuyên ngành: CSDL Dân cư, CSDL Doanh nghiệp, ...
    + ...
 
-- **Back Office** bao gồm các nghiệp vụ: 
+- **Phục vụ cơ quan quản lý nhà nước (Back Office)** bao gồm các nghiệp vụ: 
    + Quản lý tài khoản công dân, doanh nghiệp, tổ chức, cán bộ
    + Quản lý thủ tục hành chính (dvc mức độ 2)
    + Một cửa điện tử và Một cửa điện tử liên thông 

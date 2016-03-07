@@ -21,4 +21,14 @@ Giai đoạn này được phát triển liên tục theo mô hình vòng lặp 
 Xem thêm mô tả chi tiết về [[hướng dẫn phát triển phần mềm]]    
 
 ####Giai đoạn triển khai
+Giai đoạn này liên quan đến triển khai sử dụng phần mềm bao gồm các công việc: 
+* Xây dựng các hướng dẫn về chuẩn bị hạ tầng và tạo dựng các kịch bản để tự động hóa quá trình cài đặt OpenCPS kèm theo một số mẫu ứng dụng được dựng sẵn tại kho [deploy](https://github.com/VietOpenCPS/deploy)
+* Xây dựng các tài liệu hướng dẫn dành cho các đối tượng người sử dụng OpenCPS
+* Thực hiện hotfix phần mềm đối với các phiên bản đã được triển đến tay người dùng trên một nhánh riêng hotfix tại kho github. Sau khi kiểm thử khắc phục hết lỗi hotfix thì thực hiện phát hành phiên bản mới vào nhánh master và đồng thời merge lại các sửa đổi lỗi hotfix vào nhánh develop.  
 
+Quy định đánh nhãn version OpenCPS với 3 số a.b.c trong đó:
+* a đánh số dòng sản phẩm của OpenCPS, a chỉ được tăng khi có sự thay đổi lớn về kiến trúc hoặc cải tiến lớn về chức năng sản phẩm 
+* b tăng tuần tự theo từng vòng phát triển (spin) của sản phẩm OpenCPS
+* c được tăng cho mỗi lần phát hành bản hotfix cho một bản đã phát hành trong lộ trình
+
+Ví dụ các nhãn 1.0.0, 1.1.0, ...  được dùng cho các phiên bản phát hành trong lộ trình, 1.0.1, 1.0.2, 1.1.1,... là nhãn được dùng cho các phiên bản hotfix.

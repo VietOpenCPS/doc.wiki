@@ -9,7 +9,7 @@
 * 2. Công ty Cổ phần Netnam
 * 3. Công ty Cổ phần iWay
 * 4. Công ty TNHH Việt Nam Đan Mạch (VidaGIS)
-* 5. Công ty Cổ phần phát triển nguồn mở Việt Nam (VinaDES)
+* 5. Công ty Cổ phần phát triển nguồn mở Việt Nam (VINADES)
 * 6. Công ty Cổ phần EcoIT
 * 7. Công ty Cổ phần Bisco
 * 8. Công ty Cổ phần CNTT và Viễn thông BSC (BSCSoft)

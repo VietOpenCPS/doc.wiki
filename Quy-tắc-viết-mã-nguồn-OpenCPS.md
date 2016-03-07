@@ -50,7 +50,7 @@ Interfaces: Có thế sử dụng cú pháp [Camel Case] (https://en.wikipedia.o
 Ở đầu mỗi file mã nguồn, cần đưa thông tin mô tả giấy phép như sau:
 
 `OpenCPS is the open source Core Public Services software`  
-`Copyright (C) 2016 OpenCPS community`
+`Copyright (C) 2016-present OpenCPS community`
 
 `This program is free software: you can redistribute it and/or modify`  
 `it under the terms of the GNU Affero General Public License as published by`  

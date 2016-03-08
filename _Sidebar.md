@@ -4,6 +4,7 @@
 1. [[Kiến trúc ứng dụng OpenCPS]]
 1. [[Quy trình phát triển trong dự án OpenCPS]]
 1. [[Lộ trình phát triển OpenCPS]]
+1. [[Đặc tả yêu cầu phần mềm]]
 1. [[Hướng dẫn phát triển phần mềm]]
 1. [[Quy tắc làm việc trên kho mã nguồn Github]]
 1. [[Quy tắc viết mã nguồn OpenCPS]]

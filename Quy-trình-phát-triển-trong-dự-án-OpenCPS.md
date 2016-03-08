@@ -7,7 +7,7 @@ Hình thành ý tưởng, định hướng chiến lược xây dựng hệ th�
  
 ####Giai đoạn phát triển phần mềm
 Giai đoạn này được phát triển liên tục theo mô hình vòng lặp các bước như sau:
-* Phân tích nhu cầu người dùng và xây dựng [[đặc tả yêu cầu phần mềm]] cùng với các tài liệu mô tả chi tiết dưới dạng [URS](https://github.com/VietOpenCPS/doc/tree/master/URS) hoặc [SRS](https://github.com/VietOpenCPS/doc/tree/master/SRS)
+* Phân tích nhu cầu người dùng và xây dựng [[Đặc tả yêu cầu phần mềm]] cùng với các tài liệu mô tả chi tiết dưới dạng [URS](https://github.com/VietOpenCPS/doc/tree/master/URS) hoặc [SRS](https://github.com/VietOpenCPS/doc/tree/master/SRS)
 * Xác định [[lộ trình phát triển OpenCPS]] với các tính năng cần hoàn thành cho phiên bản kế tiếp
 * Thực hiện thiết kế chi tiết phần mềm, mô tả dữ liệu và API dưới dạng tài liệu [SDD](https://github.com/VietOpenCPS/doc/tree/master/SDD)
 * Lập trình, kiểm thử đơn vị phần mềm và cập nhật mã nguồn vào nhánh develop theo đúng [[quy tắc làm việc trên kho mã nguồn Github]]

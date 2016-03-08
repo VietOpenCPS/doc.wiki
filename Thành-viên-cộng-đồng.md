@@ -11,7 +11,7 @@
 * 4. Công ty TNHH Việt Nam Đan Mạch (VidaGIS)
 * 5. Công ty Cổ phần phát triển nguồn mở Việt Nam (VINADES)
 * 6. Công ty Cổ phần EcoIT
-* 7. Công ty Cổ phần Bisco
+* 7. Công ty Cổ phần Bitsco
 * 8. Công ty Cổ phần CNTT và Viễn thông BSC (BSCSoft)
 
 **NHÓM LÕI:**
@@ -44,7 +44,7 @@
 * 7. Mai Quốc Huy |huymq@fds.vn|huymq| 
 
 **NHÓM LẬP TRÌNH FRONTEND-NUKEVIET:**
-* 1. Thảo |VinaDes|    | Trưởng nhóm
+* 1. Vũ Thảo | thao@vinades.vn | vuthao | Trưởng nhóm
 
 **NHÓM KIỂM THỬ:**
 * 1. Vũ Minh Cương |cuongvm@fds.vn| vuminhcuong| Trưởng nhóm

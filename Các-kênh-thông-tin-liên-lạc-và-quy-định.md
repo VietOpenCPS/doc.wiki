@@ -17,7 +17,8 @@ Cộng đồng phát triển OpenCPS sử dụng một số kênh liên lạc tr
   * For Linux: Xchat, chatzilla...
   * Web-based: http://webchat.freenode.net/
   * Android: AndroIRC https://play.google.com/store/apps/details?id=com.androirc&hl=en
-* Kết nối vào kệnh IRC:
+  * iOS: [IRCCloud](https://itunes.apple.com/us/app/irccloud/id672699103?mt=8)
+* Kết nối vào kênh IRC:
   * `/server chat.freenode.net`
   * `/nick <your-nick>`
   * `/msg NickServ register <password> (optional)`

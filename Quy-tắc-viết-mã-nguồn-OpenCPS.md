@@ -4,10 +4,17 @@
 
 **Đối với gói (package)**
 
-Cách đặt tên gói cho một thành phần có tên `module`
-Tiền tố: `org.opencps.module`  
-Trong các mô đun ngoài các thành phần API được sinh theo chuẩn Liferay, các lớp UI được đặt vào 2 nhánh tương ứng Frontend < `org.opencps.module.frontend` và Backend `org.opencps.module.backend`   
-Cách đặt tên portlet sử dụng tiền tố `opencps_module`
+Cách đặt tên gói cho một thành phần có tên `module`  
+Tiền tố: `org.opencps.module`    
+Thành phần backend:
+* `org.opencps.module.dao` chứa file `service.xml`
+* `org.opencps.module.model` chứa các đối tượng Entity
+* `org.opencps.module.service` chứa các API service
+* `org.opencps.module.util` chứa các lớp tiện ích
+Thành phần Frontend:
+* `org.opencps.module.ui` chứa các action xử lý giao diện frontend
+* `org.opencps.module.admin` chứa các action giao diện quản trị nằm trong control panel của Liferay
+* `org.opencps.module.samples` chứa giao diện phục vụ test các API của mô đun
 
 Tất cả các ký tự tên của packet phải đưọc viết thường.
 

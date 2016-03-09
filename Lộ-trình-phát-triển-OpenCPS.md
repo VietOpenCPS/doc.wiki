@@ -1,31 +1,12 @@
 ####OpenCPS v1.0
-**Ngày phát hành**: 15/05/2016
-  
+**Ngày phát hành dự kiến**: 15/05/2016
 
-------
-####OpenCPS v0.5
-**Ngày phát hành**: 18/04/2016
-  
-**Mô đun quản lý quy trình thủ tục (processmgt)**
-* Đối tượng dữ liệu: dữ liệu danh mục (xem mô tả)
-* Backend UI:
-* Frontend UI:
+**Các tính năng yêu cầu**  
+* Quản lý dữ liệu danh mục
+* Quản lý người dùng: đăng kí tài khoản cán bộ, công dân, doanh nghiệp
+* Quản lý danh mục thủ tục hành chính cấp độ 2, cấu hình khai báo, tra cứu thủ tục hành chính
+* Quản lý dịch vụ công cấp độ 3
+  * Doanh nghiệp khai báo nộp hồ sơ trên mạng, xem nội dung hồ sơ, trạng thái xử lý
+  * Cán bộ tiếp nhận xử lý và trả kết quả
 
-------
-####OpenCPS v0.1
-**Ngày phát hành**: 28/03/2016
-  
-**Mô đun quản lý CSDL người dùng (usermgt)**
-* Đối tượng dữ liệu: cán bộ, doanh nghiệp, nhân viên doanh nghiệp (xem mô tả)
-* Backend UI:
-* Frontend UI:
-
-**Mô đun quản lý danh mục dữ liệu (datamgt)**
-* Đối tượng dữ liệu: dữ liệu danh mục (xem mô tả)
-* Backend UI:
-* Frontend UI:
-
-**Mô đun quản lý thủ tục hành chính (dossiermgt)**
-* Đối tượng dữ liệu: dữ liệu danh mục (xem mô tả)
-* Backend UI:
-* Frontend UI:
+_Xem kế hoạch chi tiết [[tại đây|Kế hoạch phát triển chi tiết OpenCPS 1.0]]_

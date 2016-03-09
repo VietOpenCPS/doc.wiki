@@ -25,6 +25,7 @@
 * 8. Lê Anh Tuấn |tuan.la@netnam.vn|    | Trưởng nhóm hạ tầng và bảo mật
 * 9. Hoàng Trung Kiên |kien.ht@netnam.vn|   | Trưởng nhóm thiết kế đồ họa
 * 10. Phạm Thị Thu Phương |phuongpt@fds.vn|phamthuphuong| Điều phối
+* 11. Đinh Hồng Khánh |khanhdh@ecoit.asia|
 
 **NHÓM GIẢI PHÁP:**
 * 1. Lê Phú Cường |cuonglp@fds.vn| lephucuongfds| Trưởng nhóm
@@ -33,6 +34,7 @@
 * 4. Nguyễn Thị Thu |thunt@fds.vn|thutb|
 * 5. Trần Thị Hoa |hoatt@fds.vn|hoanb| 
 * 6. Đặng Thị Trà Giang |giangdt@fds.vn|
+* 7. Đinh Hồng Khánh |khanhdh@ecoit.asia|
 
 **NHÓM LẬP TRÌNH BACKEND VÀ FRONTEND-LIFERAY:**
 * 1. Vũ Đăng Khoa |khoavd@fds.vn |khoahp| Trưởng nhóm
@@ -42,6 +44,7 @@
 * 5. Lê Tiến Dũng |dunglt@fds.vn| 
 * 6. Nguyễn Thế Nghĩa |nghiant@fds.vn| 
 * 7. Mai Quốc Huy |huymq@fds.vn|huymq| 
+* 8. Đinh Hồng Khánh |khanhdh@ecoit.asia|
 
 **NHÓM LẬP TRÌNH FRONTEND-NUKEVIET:**
 * 1. Vũ Thảo | thao@vinades.vn | vuthao | Trưởng nhóm
@@ -60,6 +63,7 @@
 
 **NHÓM HẠ TẦNG VÀ BẢO MẬT:**
 * 1. Lê Anh Tuấn |tuan.la@netnam.vn| latuannetnam | Trưởng nhóm
+* 2. Đinh Hồng Khánh |khanhdh@ecoit.asia|
 
 **NHÓM THIẾT KẾ ĐỒ HỌA:**
 * 1. Hoàng Trung Kiên |kien.ht@netnam.vn|    | Trưởng nhóm

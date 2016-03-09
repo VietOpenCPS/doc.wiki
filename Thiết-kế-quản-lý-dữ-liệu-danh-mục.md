@@ -1,12 +1,12 @@
-**Thiết kế các hàm lấy và trao đổi dữ liêu**
+####Thiết kế các hàm lấy và trao đổi dữ liêu
 
-Với chức năng quản lý nhóm danh danh mục dữ liệu `dictcollection`
+**Chức năng quản lý nhóm danh danh mục dữ liệu** `dictcollection`
 
-Thêm mới một collection
+Thêm mới một collection [`RESTful`]
 
     DictCollection updateCollection()
 
-Lây bản ghi theo code collection 
+Lây bản ghi theo code collection [`RESTful`]
 
     DictCollection getCollectionByCode()
 
@@ -22,8 +22,23 @@ Kiểm tra xem name của collection đã tồn tại chưa
 
     boolean checkName()
 
+**Chức năng quản lý phiên bản của nhóm danh mục** `dictversion`
 
+Thêm mới version
 
+    DictCollection updateVersion()
+
+Lấy danh sách các version bởi trạng thái [`RESTful`]
+
+    List<DictCollection> getVersionByStatus()
+
+Lấy danh sách các version bởi collection id [`RESTful`]
+
+    DictCollection getVersionByCollectionId()
+
+Kiểm tra xem version của một collection đã tồn tại hay chưa   
+
+    boolean checkContain()
 
 
 **Cấu trúc file** `service.xml`

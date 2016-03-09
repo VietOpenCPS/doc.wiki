@@ -59,13 +59,12 @@
 * 4. Đặng Thị Trà Giang |giangdt@fds.vn|
 
 **NHÓM HẠ TẦNG VÀ BẢO MẬT:**
-* 1. Lê Anh Tuấn |tuan.la@netnam.vn|    | Trưởng nhóm
+* 1. Lê Anh Tuấn |tuan.la@netnam.vn| latuannetnam | Trưởng nhóm
 
 **NHÓM THIẾT KẾ ĐỒ HỌA:**
 * 1. Hoàng Trung Kiên |kien.ht@netnam.vn|    | Trưởng nhóm
 
-
-
-
+###Yêu cầu vị trí công việc
+_Xem thêm yêu cầu [[tại đây|Vị trí công việc tham gia cộng đồng OpenCPS]]_ 
 
 

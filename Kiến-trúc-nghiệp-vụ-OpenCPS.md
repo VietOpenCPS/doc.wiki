@@ -50,5 +50,4 @@ _Ngoài ra, OpenCPS cung cấp kèm theo các giải pháp về tổng đài h�
 
 Với việc phân chia thành các thành phần (miền nghiệp vụ) rõ ràng, OpenCPS cho phép khách hàng (các đơn vị cung cấp phần mềm) tùy ý lựa chọn và triển khai các thành phần để đáp ứng nhanh chóng đúng nhu cầu của Cơ quan quản lý nhà nước. Đồng thời dễ dàng triển khai bổ sung thêm các thành phần khác để đáp ứng các nhu cầu cao hơn của Cơ quan nhà nước mà không ảnh hưởng tới các thành phần trước đó.
 
-* [[YÊU CẦU NGHIỆP VỤ]]
 * [[CÁC VĂN BẢN PHÁP QUY CÓ LIÊN QUAN]]

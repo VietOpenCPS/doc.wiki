@@ -41,6 +41,29 @@ Kiểm tra xem version của một collection đã tồn tại hay chưa
     boolean checkContain()
 
 
+**Chức năng quản lý DataItem** `dictitem`
+
+Thêm mới [`RESTful`]
+
+    DictDataItem updateDataItem()
+
+Lấy DataItem theo Id [`RESTful`]
+    
+    DictDataItem getDataItemById()
+
+Lấy danh sách Item. Phục vụ chức năng tìm kiếm [`RESTful`]
+
+    List<DictDataItem> getListItem(String name, String collectionName, String node, int validator, int dataLevel, int start, int end, OderByComperator order)
+
+Đếm danh sách các Item dùng cho hiển thị danh sách chức năng tìm kiếm [`RESTful`]
+
+    int countItem(String name, String collectionName, String node, int validator, int dataLevel)
+
+Kiểm tra xem item đã tồn tại chưa? 
+    
+    boolean checkContain()
+
+
 **Cấu trúc file** `service.xml`
 
     <?xml version="1.0" encoding="UTF-8"?>

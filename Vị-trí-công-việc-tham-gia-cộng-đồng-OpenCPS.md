@@ -1,6 +1,6 @@
 ####Vị trí nhóm nghiệp vụ
 
-####Vị trí nhóm phát triển lõi OpenCPS
+####NHÓM LẬP TRÌNH BACKEND VÀ FRONTEND-LIFERAY:
 
 **Mô Tả Công Việc**
 

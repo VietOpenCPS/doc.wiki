@@ -48,4 +48,34 @@
 - Có kinh nghiệm về quản trị hệ điều hành Linux/Unix;
 
 ####NHÓM HẠ TẦNG BẢO MẬT
+**Mô Tả Công Việc**
 
+Xây dựng qui trình triển khai hệ thống OpenCPS:
+* Qui trình cài đặt cho hệ thống single-server
+* Qui trình cài đặt cho hệ thống multi-server
+* Giải pháp scale hệ thống: cluster, load balancing, database, caching vv..
+* Deployment tool: script, docker file, vagrant, image, cloud-based (public cloud, private cloud), database (MySQL, MariaDB, PostgreSQL, NoSQL, Oracle) 
+
+Xây dựng giải pháp đảm bảo an ninh, an toàn, bảo mật cho OpenCPS:
+* Pen test & kiểm thử về an toàn, an ninh
+* Hardening hệ thống
+* Firewall
+
+Xây dựng giải pháp đảm bảo sẵn sàng hệ thống:
+* High avaibility
+* Backup/Restore
+* Load balancing
+
+Xây dựng giải pháp monitor hệ thống:
+* Tool
+* Qui trình
+
+CI & CD:
+* Tích hợp thành phần phần mềm
+* Test tự động 
+
+**Yêu Cầu Công Việc**
+
+* Có kiến thức/kinh nghiệm về Networking
+* Có kiến thức/kinh nghiệm về Linux/Unix, ảo hóa, automation, database
+* Có kiến thức/kinh nghiệm về an toàn, an ninh, bảo mật

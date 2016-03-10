@@ -1,6 +1,6 @@
-####Thiết kế các hàm lấy và trao đổi dữ liêu
+###DictCollection - Quản lý dữ liệu danh mục
 
-**Cấu trúc Entity
+####Cấu trúc Entity
 
     <?xml version="1.0" encoding="UTF-8"?>
     <!DOCTYPE service-builder PUBLIC "-//Liferay//DTD Service Builder 6.2.0//EN" "http://www.liferay.com/dtd/liferay-service-builder_6_2_0.dtd">
@@ -130,7 +130,7 @@
     </service-builder>
 
 
-**Các hàm API** `dictcollection`
+####Các hàm API
 
 Thêm mới một collection [`RESTful`]
 

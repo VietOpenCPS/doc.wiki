@@ -64,7 +64,6 @@
 		<column name="validatedFrom" type="Date"/>
 		<column name="validatedTo" type="Date"/>
 		<column name="issueStatus" type="int"/>
-		<column name="dictItems" type="Collection" entity="DictItem" mapping-table="opencps_dictitem2version"/>
 
 		<!-- Order -->
 
@@ -99,7 +98,7 @@
 		<column name="treeIndex" type="String"/>
 		<column name="dataLevel" type="int"/>
 		<column name="issueStatus" type="int"/>
-		<column name="dictVersions" type="Collection" entity="DictVersion" mapping-table="opencps_dictitem2version"/>
+		<column name="dictVersionId" type="long"/>
 
 		<!-- Order -->
 		<order by="asc">
@@ -107,9 +106,15 @@
 		</order>
 
 		<!-- Finder methods -->
-		<finder name="CollectionId_ItemCode" return-type="Collection">
+		<finder name="CollectionId_ItemCode" return-type="DictItem" where="issueStatus = 1">
 		   <finder-column name="dictCollectionId" />
 		   <finder-column name="itemCode" />
+		</finder>
+		<finder name="DictVersionId" return-type="Collection">
+		   <finder-column name="dictVersionId" />
+		</finder>
+		<finder name="DictCollectionId" return-type="Collection">
+		   <finder-column name="dictCollectionId" />
 		</finder>
 		<finder name="ParentItemId" return-type="Collection">
 		   <finder-column name="parentItemId" />
@@ -129,6 +134,7 @@
 		<exception>OutOfLengthVesionDescription</exception>
 		<exception>OutOfLengthItemDescription</exception>
 	</exceptions>
+
     </service-builder>
 
 

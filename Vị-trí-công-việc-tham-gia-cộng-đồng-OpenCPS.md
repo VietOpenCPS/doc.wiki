@@ -1,29 +1,51 @@
-####Vị trí nhóm nghiệp vụ
+####NHÓM GIẢI PHÁP
+
+**Mô Tả Công Việc**
+
+- Tham gia cộng đồng phát triển dự án OpenCPS – Phần mềm lõi dịch vụ công trực tuyến mã nguồn mở trên nền công nghệ Java.
+- Tham gia vào các hoạt động xây dựng giải pháp: Phân tích, thiết kế chức năng, thiết kế giao diện mẫu, thiết kế thực thể và quan hệ dữ liệu.
+- Thiết lập và duy trì mối quan hệ hợp tác, chia sẻ và hiệu quả làm việc với những người trong team.
+- Chịu sự điều phối công việc và cam kết chất lượng hoàn thiện sản phẩm đầu ra với Trưởng nhóm Giải pháp.
+- Có trách nhiệm chia sẻ hiểu biết kinh nghiệm của cá nhân với cộng đồng để cùng nhau phát triển.
+
+**Yêu Cầu Công Việc**
+
+- BA có kinh nghiệm phân tích yêu cầu nghiệp vụ, sử dụng ngôn ngữ đặc tả UML,...
+- Có kinh nghiệm làm việc cộng đồng, sử dụng Git vào việc quản lý code của dự án (là một lợi thế)
+
+####NHÓM KIỂM THỬ
+
+**Mô Tả Công Việc**
+
+- Tham gia cộng đồng phát triển dự án OpenCPS – Phần mềm lõi dịch vụ công trực tuyến mã nguồn mở trên nền công nghệ Java.
+- Tham gia vào các hoạt động kiểm thử phần mềm: Viết kế hoạch kiểm thử, luồng nghiệp vụ kiểm thử, trưòng hợp kiểm thử (testcase), kiểm thử, ...
+- Thiết lập và duy trì mối quan hệ hợp tác, chia sẻ và hiệu quả làm việc với những người trong team.
+- Chịu sự điều phối công việc và cam kết chất lượng hoàn thiện sản phẩm đầu ra với Trưởng nhóm Kiểm thử.
+- Có trách nhiệm chia sẻ hiểu biết kinh nghiệm của cá nhân với cộng đồng để cùng nhau phát triển.
+
+**Yêu Cầu Công Việc**
+
+- Tester có kinh nghiệm phân tích yêu cầu nghiệp vụ và kiểm thử phần mềm
+- Có kinh nghiệm làm việc cộng đồng, sử dụng Git vào việc quản lý code của dự án (là một lợi thế)
+
 
 ####NHÓM LẬP TRÌNH BACKEND VÀ FRONTEND-LIFERAY:
 
 **Mô Tả Công Việc**
 
 - Tham gia cộng đồng phát triển dự án OpenCPS – Phần mềm lõi dịch vụ công trực tuyến mã nguồn mở trên nền công nghệ Java.
-
-- Các developer sẽ tham gia vào các hoạt động phát triển phần mềm: Phân tích, thiết kế, lập trình và unit test.
-
-- Các developer thiết lập và duy trì mối quan hệ hợp tác, chia sẻ và hiệu quả làm việc với những người trong team.
-
+- Tham gia vào các hoạt động phát triển phần mềm: Phân tích, thiết kế, lập trình và unit test.
+- Thiết lập và duy trì mối quan hệ hợp tác, chia sẻ và hiệu quả làm việc với những người trong team.
 - Các nhóm sẽ chịu sự điều phối công việc và cam kết chất lượng hoàn thiện sản phẩm đầu ra vơi Dev Lead của dự án, các thành viên trong nhóm sẽ chịu trách nhiệm với Lerder Team của nhóm mình.
-Các thành viên trong cộng đồng có trách nhiệm chia sẻ hiểu biết kinh nghiệm của cá nhân với cộng đồng để cùng nhau phát triển.
+- Các thành viên trong cộng đồng có trách nhiệm chia sẻ hiểu biết kinh nghiệm của cá nhân với cộng đồng để cùng nhau phát triển.
 
 **Yêu Cầu Công Việc**
 
 - Developer có kinh nghiệm phát triển ứng dụng trên Liferay Portal 6.2, và các framework như JSP, Servlet …
-
 - Có kinh nghiệm làm việc cộng đồng, sử dụng Git vào việc quản lý code của dự án.
-
 - Có kiến thức về cơ sở dữ liệu, hệ quản trị cơ sở dữ liệu (MySQL, PostgreSQL..)
-
 - Có kinh nghiệm về sử dụng các công cụ lập trình Eclipse, Egit, Ant..
-
 - Có kinh nghiệm về quản trị hệ điều hành Linux/Unix;
 
-####Vị trí nhóm hạ tầng bảo mật
+####NHÓM HẠ TẦNG BẢO MẬT
 

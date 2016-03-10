@@ -17,53 +17,51 @@
 **NHÓM LÕI:**
 * 1. Trần Kiêm Dũng | dungtk@fds.vn | dungtkfds | Sáng lập
 * 2. Tạ Tuấn Anh | anhtt@fds.vn | tanhtanhvn | Trưởng dự án
-* 3. Trương Anh Tuấn |tuanta@iwayvietnam.com| Chuyên gia nguồn mở (FOSS Advisor)
-* 4. Lê Phú Cường |cuonglp@fds.vn| lephucuongfds| Trưởng nhóm giải pháp
-* 5. Vũ Đăng Khoa |khoavd@fds.vn |khoahp| Trưởng nhóm lập trình
-* 6. Vũ Minh Cương |cuongvm@fds.vn| vuminhcuong| Trưởng nhóm kiểm thử
-* 7. Nguyễn Thị Thu |thunt@fds.vn|thutb| Trưởng nhóm tài liệu
-* 8. Lê Anh Tuấn |tuan.la@netnam.vn|    | Trưởng nhóm hạ tầng và bảo mật
-* 9. Hoàng Trung Kiên |kien.ht@netnam.vn|   | Trưởng nhóm thiết kế đồ họa
-* 10. Phạm Thị Thu Phương |phuongpt@fds.vn|phamthuphuong| Điều phối
+* 3. Trương Anh Tuấn | tuanta@iwayvietnam.com | tuanta | Chuyên gia nguồn mở (FOSS Advisor)
+* 4. Lê Phú Cường | cuonglp@fds.vn | lephucuongfds | Trưởng nhóm giải pháp
+* 5. Vũ Đăng Khoa | khoavd@fds.vn | khoahp | Trưởng nhóm lập trình
+* 6. Vũ Minh Cương | cuongvm@fds.vn | vuminhcuong | Trưởng nhóm kiểm thử
+* 7. Nguyễn Thị Thu | thunt@fds.vn | thutb | Trưởng nhóm tài liệu
+* 8. Lê Anh Tuấn | tuan.la@netnam.vn | latuannetnam | Trưởng nhóm hạ tầng và bảo mật
+* 9. Hoàng Trung Kiên | kien.ht@netnam.vn |   | Trưởng nhóm thiết kế đồ họa
+* 10. Phạm Thị Thu Phương | phuongpt@fds.vn | phamthuphuong | Điều phối viên
 
 **NHÓM GIẢI PHÁP:**
-* 1. Lê Phú Cường |cuonglp@fds.vn| lephucuongfds| Trưởng nhóm
-* 2. Vũ Hồng Sơn |sonvh@fds.vn |vuhongson|
-* 3. Vũ Minh Cương |cuongvm@fds.vn| vuminhcuong|
-* 4. Nguyễn Thị Thu |thunt@fds.vn|thutb|
-* 5. Trần Thị Hoa |hoatt@fds.vn|hoanb| 
-* 6. Đặng Thị Trà Giang |giangdt@fds.vn|
-* 7. Đinh Hồng Khánh |khanhdh@ecoit.asia|
+* 1. Lê Phú Cường |cuonglp@fds.vn| lephucuongfds | Trưởng nhóm
+* 2. Vũ Hồng Sơn | sonvh@fds.vn | vuhongson |
+* 3. Vũ Minh Cương | cuongvm@fds.vn | vuminhcuong |
+* 4. Nguyễn Thị Thu | thunt@fds.vn | thutb |
+* 5. Đinh Hồng Khánh | khanhdh@ecoit.asia |
 
 **NHÓM LẬP TRÌNH BACKEND VÀ FRONTEND-LIFERAY:**
 * 1. Vũ Đăng Khoa |khoavd@fds.vn |khoahp| Trưởng nhóm
 * 2. Nguyễn Thành Trung |trungnt@fds.vn|Trungnt-ksnb|
-* 3. Đặng Khánh Trung |trungdk@fds.vn|dangkhanhtrung|
-* 4. Tạ Hữu Bình |binhth@fds.vn|binhth|
-* 5. Lê Tiến Dũng |dunglt@fds.vn| 
-* 6. Nguyễn Thế Nghĩa |nghiant@fds.vn| 
-* 7. Mai Quốc Huy |huymq@fds.vn|huymq| 
+* 3. Lê Tiến Dũng |dunglt@fds.vn| 
 
 **NHÓM LẬP TRÌNH FRONTEND-NUKEVIET:**
 * 1. Vũ Thảo | thao@vinades.vn | vuthao | Trưởng nhóm
 
 **NHÓM KIỂM THỬ:**
-* 1. Vũ Minh Cương |cuongvm@fds.vn| vuminhcuong| Trưởng nhóm
-* 2. Nguyễn Thị Thu |thunt@fds.vn|thutb|
-* 3. Trần Thị Hoa |hoatt@fds.vn|hoanb|
-* 4. Đặng Thị Trà Giang |giangdt@fds.vn|
+* 1. Vũ Minh Cương | cuongvm@fds.vn | vuminhcuong | Trưởng nhóm
+* 2. Nguyễn Thị Thu | thunt@fds.vn | thutb |
 
 **NHÓM TÀI LIỆU:**
 * 1. Nguyễn Thị Thu |thunt@fds.vn|thutb| Trưởng nhóm
 * 2. Vũ Minh Cương |cuongvm@fds.vn| vuminhcuong| Trưởng nhóm
-* 3. Trần Thị Hoa |hoatt@fds.vn|hoanb|
-* 4. Đặng Thị Trà Giang |giangdt@fds.vn|
 
 **NHÓM HẠ TẦNG VÀ BẢO MẬT:**
 * 1. Lê Anh Tuấn |tuan.la@netnam.vn| latuannetnam | Trưởng nhóm
 
 **NHÓM THIẾT KẾ ĐỒ HỌA:**
 * 1. Hoàng Trung Kiên |kien.ht@netnam.vn|    | Trưởng nhóm
+
+**TƯ VẤN - HỖ TRỢ**
+* 1. Đặng Khánh Trung |trungdk@fds.vn|dangkhanhtrung|
+* 2. Tạ Hữu Bình |binhth@fds.vn|binhth|
+* 3. Nguyễn Thế Nghĩa |nghiant@fds.vn| 
+* 4. Mai Quốc Huy |huymq@fds.vn|huymq| 
+* 5. Trần Thị Hoa |hoatt@fds.vn|hoanb|
+* 6. Đặng Thị Trà Giang |giangdt@fds.vn|
 
 ###Yêu cầu vị trí công việc
 _Xem thêm yêu cầu [[tại đây|Vị trí công việc tham gia cộng đồng OpenCPS]]_ 

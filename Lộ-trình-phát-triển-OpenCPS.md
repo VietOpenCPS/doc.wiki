@@ -3,7 +3,8 @@
 
 **Các tính năng yêu cầu**  
 * Quản lý dữ liệu danh mục
-* Quản lý người dùng: đăng kí tài khoản cán bộ, công dân, doanh nghiệp
+* Quản lý người dùng cán bộ
+* Quản lý đăng kí tài khoản công dân, doanh nghiệp và tổ chức
 * Quản lý danh mục thủ tục hành chính cấp độ 2, cấu hình khai báo, tra cứu thủ tục hành chính
 * Quản lý dịch vụ công cấp độ 3
   * Doanh nghiệp khai báo nộp hồ sơ trên mạng, xem nội dung hồ sơ, trạng thái xử lý

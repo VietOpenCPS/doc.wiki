@@ -2,7 +2,9 @@
 * [[Mô tả SRS|Mô đun quản lý dữ liệu danh mục]]
 * [[Mô tả SDD|Thiết kế quản lý dữ liệu danh mục]] 
 
-####Mô đun quản lý người dùng
+####Mô đun quản lý người dùng cán bộ
+
+####Mô đun quản lý đăng kí tài khoản công dân, doanh nghiệp, tổ chức
 
 ####Mô đun quản lý thủ tục hành chính
 

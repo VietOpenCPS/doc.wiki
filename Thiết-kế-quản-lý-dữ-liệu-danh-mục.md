@@ -96,7 +96,6 @@
 		<column name="itemName" type="String"/>
 		<column name="parentItemId" type="long"/>
 		<column name="treeIndex" type="String"/>
-		<column name="dataLevel" type="int"/>
 		<column name="issueStatus" type="int"/>
 		<column name="dictVersionId" type="long"/>
 
@@ -118,6 +117,9 @@
 		</finder>
 		<finder name="ParentItemId" return-type="Collection">
 		   <finder-column name="parentItemId" />
+		</finder>
+		<finder name="TreeIndex" return-type="Collection">
+		   <finder-column name="parentItemId" comparator="LIKE" />
 		</finder>
 
 	</entity>

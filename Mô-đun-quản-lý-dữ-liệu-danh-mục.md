@@ -21,17 +21,12 @@ Entity: dictversion – quản lý các phiên bản phát hành của bộ danh
 - issueStatus: Trạng thái phát hành: 0: drafting (đang biên tập); 1: inuse (đang được sử dụng chính thức); 2: exprired (đã hết hạn sử dụng);
 
 Entity: dictitem – quản lý các mục dữ liệu trong bộ danh mục
-- collectionCode: tham chiếu mã bộ danh mục dữ liệu
+- dictCollectionId: tham chiếu bộ danh mục dữ liệu
+- dictVersionId: tham chiếu version của bộ danh mục
 - itemCode:  mã của mục dữ liệu
 - itemName: tên mục dữ liệu (có thể đa ngôn ngữ)
-- node_1: mã phân cấp 1
-- node_2: mã phân cấp 2 (nếu có)
-- node_3: mã phân cấp 3 (nếu có)
-- node_4: mã phân cấp 4 (nếu có)
-- node_5: mã phân cấp 5 (nếu có)
-- dataLevel: cấp trong cây phân cấp (từ 1-5)
-- validatedFrom: Ngày hiệu lực bắt đầu: null nếu như không bị hạn chế
-- validatedTo: Ngày hiệu lực kết thúc: null nếu như không bị hạn chế
+- parentItemId: mã của mục dữ liệu cha
+- treeIndex: chuỗi sắp xếp cây thư mục: 1; 1.1; 1.2; 1.2.1; 1.2.2; 2; 2.1; 2.2;...
 - issueStatus: Trạng thái phát hành: 0: drafting (đang biên tập); 1: inuse (đang được sử dụng chính thức); 2: exprired (đã hết hạn sử dụng);
 
 API:

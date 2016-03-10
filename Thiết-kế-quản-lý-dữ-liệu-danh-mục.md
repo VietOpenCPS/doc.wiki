@@ -140,6 +140,72 @@
     </service-builder>
 
 
+####File portlet-model-hints.xml
+    <?xml version="1.0"?>
+
+    <model-hints>
+	<hint-collection name="TEXTAREA">
+		<hint name="display-height">105</hint>
+		<hint name="display-width">500</hint>
+		<hint name="max-length">4000</hint>
+	</hint-collection>
+	<model name="org.opencps.datamgt.model.DictCollection">
+		<default-hints>
+			<hint name="display-width">150</hint>
+		</default-hints>
+		<field name="dictCollectionId" type="long" />
+		<field name="companyId" type="long" />
+		<field name="groupId" type="long" />
+		<field name="userId" type="long" />
+		<field name="createDate" type="Date" />
+		<field name="modifiedDate" type="Date" />
+		<field name="collectionCode" type="String">
+			<hint name="max-length">100</hint>
+		</field>
+		<field name="collectionName" type="String" localized="true">
+			<hint name="max-length">255</hint>
+		</field>
+		<field name="description" type="String">
+			<hint-collection name="TEXTAREA" />
+		</field>
+	</model>
+	<model name="org.opencps.datamgt.model.DictItem">
+		<field name="dictItemId" type="long" />
+		<field name="companyId" type="long" />
+		<field name="groupId" type="long" />
+		<field name="userId" type="long" />
+		<field name="createDate" type="Date" />
+		<field name="modifiedDate" type="Date" />
+		<field name="dictCollectionId" type="long" />
+		<field name="itemCode" type="String">
+			<hint name="max-length">100</hint>
+		</field>
+		<field name="itemName" type="String" localized="true">
+			<hint name="max-length">255</hint>
+		</field>
+		<field name="parentItemId" type="long" />
+		<field name="treeIndex" type="String" />
+		<field name="issueStatus" type="int" />
+		<field name="dictVersionId" type="long" />
+	</model>
+	<model name="org.opencps.datamgt.model.DictVersion">
+		<field name="dictVersionId" type="long" />
+		<field name="companyId" type="long" />
+		<field name="groupId" type="long" />
+		<field name="userId" type="long" />
+		<field name="createDate" type="Date" />
+		<field name="modifiedDate" type="Date" />
+		<field name="dictCollectionId" type="long" />
+		<field name="version" type="String" />
+		<field name="description" type="String">
+			<hint-collection name="TEXTAREA" />
+		</field>
+		<field name="validatedFrom" type="Date" />
+		<field name="validatedTo" type="Date" />
+		<field name="issueStatus" type="int" />
+	</model>
+    </model-hints>
+
 ####Các hàm API
 
 Thêm mới một collection [`RESTful`]

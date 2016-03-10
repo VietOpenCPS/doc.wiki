@@ -15,15 +15,11 @@
 
 		<column name="dictCollectionId" type="long" primary="true" />
 
-		<!-- Group instance -->
-
-		<column name="groupId" type="long" />
-
 		<!-- Audit fields -->
 
 		<column name="companyId" type="long" />
+		<column name="groupId" type="long" />
 		<column name="userId" type="long" />
-		<column name="userName" type="String" />
 		<column name="createDate" type="Date" />
 		<column name="modifiedDate" type="Date" />
 
@@ -34,8 +30,14 @@
 		<column name="description" type="String"/>
 
 		<!-- Order -->
+		<order by="asc">
+                    <order-column name="collectionName" />
+		</order>
 
 		<!-- Finder methods -->
+		<finder name="CollectionCode" return-type="DictCollection" unique="true">
+		   <finder-column name="collectionCode" />
+		</finder>
 
 	</entity>
 
@@ -46,15 +48,11 @@
 
 		<column name="dictVersionId" type="long" primary="true" />
 
-		<!-- Group instance -->
-
-		<column name="groupId" type="long" />
-
 		<!-- Audit fields -->
 
 		<column name="companyId" type="long" />
+		<column name="groupId" type="long" />
 		<column name="userId" type="long" />
-		<column name="userName" type="String" />
 		<column name="createDate" type="Date" />
 		<column name="modifiedDate" type="Date" />
 
@@ -71,6 +69,9 @@
 		<!-- Order -->
 
 		<!-- Finder methods -->
+		<finder name="DictCollectionId" return-type="Collection">
+		   <finder-column name="dictCollectionId" />
+		</finder>
 
 	</entity>
 
@@ -81,15 +82,11 @@
 
 		<column name="dictItemId" type="long" primary="true" />
 
-		<!-- Group instance -->
-
-		<column name="groupId" type="long" />
-
 		<!-- Audit fields -->
 
 		<column name="companyId" type="long" />
+		<column name="groupId" type="long" />
 		<column name="userId" type="long" />
-		<column name="userName" type="String" />
 		<column name="createDate" type="Date" />
 		<column name="modifiedDate" type="Date" />
 
@@ -98,20 +95,25 @@
 		<column name="dictCollectionId" type="long"/>
 		<column name="itemCode" type="String"/>
 		<column name="itemName" type="String"/>
-		<column name="node_1" type="String"/>
-		<column name="node_2" type="String"/>
-		<column name="node_3" type="String"/>
-		<column name="node_4" type="String"/>
-		<column name="node_5" type="String"/>
+		<column name="parentItemId" type="long"/>
+		<column name="treeIndex" type="String"/>
 		<column name="dataLevel" type="int"/>
-		<column name="validatedFrom" type="Date"/>
-		<column name="validatedTo" type="Date"/>
 		<column name="issueStatus" type="int"/>
 		<column name="dictVersions" type="Collection" entity="DictVersion" mapping-table="opencps_dictitem2version"/>
 
 		<!-- Order -->
+		<order by="asc">
+                    <order-column name="treeIndex" />
+		</order>
 
 		<!-- Finder methods -->
+		<finder name="CollectionId_ItemCode" return-type="Collection">
+		   <finder-column name="dictCollectionId" />
+		   <finder-column name="itemCode" />
+		</finder>
+		<finder name="ParentItemId" return-type="Collection">
+		   <finder-column name="parentItemId" />
+		</finder>
 
 	</entity>
 
@@ -192,4 +194,3 @@ Lấy danh sách Item. Phục vụ chức năng tìm kiếm [`RESTful`]
 Kiểm tra xem item đã tồn tại chưa? 
     
     boolean checkContain()
-

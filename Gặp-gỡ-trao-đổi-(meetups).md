@@ -1,3 +1,11 @@
+**10/03/2016**
+Họp nhóm Giải pháp trình bày lấy ý kiến yêu cầu nghiệp vụ "Đăng ký và quản lý tài khoản". 
+Trong buổi họp:
++ Anh Vũ Minh Cương (FDS) trình bày quy trình, danh sách chức năng, giao diện mẫu đối với nghiệp vụ Đăng ký và quản lý tài khoản của người làm thủ tục (công dân, doanh nghiệp và tổ chức)
++ Anh Lê Phú Cường (FDS) giải thích thêm về phương pháp xác thực tài khoản
++ Anh Tạ Tuấn Anh (FDS) đề nghị làm rõ các văn bản quy định về danh mục dữ liệu được sử dụng làm căn cứ
++ Anh Đinh Hồng Khánh (EcoIT) đề nghị bổ sung phạm vi (bối cảnh) khi đăng ký tài khoản
+
 **04/03/2016**  
 Họp nhóm cộng đồng với sự tham gia của các thành viên đến từ các công ty FDS, Netnam, Iway, Vidagis, Vinades, Bitsco. Trình bày ý tưởng, nghiệp vụ, kiến trúc. Thống nhất cách thức tham gia của cộng đồng, hình thức đóng góp của các thành viên. Mọi đóng góp đều phải thể hiện được trên github. Các thành viên đều phải tham gia 2 kênh giao tiếp chính thống của dự án qua mail và IRC ( [xem chi tiết tại đây](https://github.com/VietOpenCPS/doc/wiki/Communications) )
 

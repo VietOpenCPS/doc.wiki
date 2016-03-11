@@ -55,7 +55,7 @@ Câu lạc bộ Phần mềm tự do nguồn mở Việt Nam (VFOSSA)
 1. Lê Anh Tuấn |tuan.la@netnam.vn| latuannetnam | Trưởng nhóm
 2. Nguyễn Thanh Hải |hai.nt@netnam.vn| GitHub account | Chuyên gia hệ thống
 3. Nguyễn Văn Tân |tan.nv@netnam.vn| bachkhoabk47 | Chuyên gia hệ thống
-4. Trần Anh Dũng |dung.ta@netnam.vn| GitHub account | Chuyên gia hệ thống và an toàn mạng
+4. Trần Anh Dũng |dung.ta@netnam.vn| dzungtad | Chuyên gia hệ thống và an toàn mạng
 
 **NHÓM THIẾT KẾ ĐỒ HỌA:**
 

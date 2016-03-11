@@ -71,7 +71,9 @@
 		<finder name="DictCollectionId" return-type="Collection">
 		   <finder-column name="dictCollectionId" />
 		</finder>
-
+		<finder name="DictCollectionId_InUse" return-type="DictVersion" where="issueStatus = 1">
+		   <finder-column name="dictCollectionId" />
+		</finder>
 	</entity>
 
 	<entity name="DictItem" local-service="true" remote-service="true" 
@@ -208,63 +210,110 @@
 
 ####Các hàm API
 
-Thêm mới một collection [`RESTful`]
+**Chức năng quản lý `DictCollection`**
 
-    DictCollection updateCollection()
+Thêm mới một collection - có kiểm tra quyền
 
-Lây bản ghi theo code collection [`RESTful`]
+    DictCollection addDictCollection(long userId, long groupId, String code, String name, String description, ServiceContext)
 
-    DictCollection getCollectionByCode()
+Xóa một collection – Có kiểm tra phân quyền theo Role
 
-Xóa – Có kiểm tra phân quyền theo Role
+    void deleteCollection(DictCollection, ServiceContext)
 
-    void deleteCollection()
+Cập nhật nội dung của một collection - có kiểm tra phân quyền
 
-Kiểm tra xem code đã tồn tại hay chưa
+    DictCollection updateDictCollection(DictCollection, String code, String name, String description, ServiceContext)
 
-    boolean checkCode()
+Lấy collection theo id
 
-Kiểm tra xem name của collection đã tồn tại chưa
+    DictCollection getDictCollection(DictCollection)
 
-    boolean checkName()
+Lấy collection theo một một mã collection theo một mã
 
-**Chức năng quản lý phiên bản của nhóm danh mục** `dictversion`
+    DictCollection getDictCollection(long groupId, String collectionCode)
 
-Thêm mới version
+Lấy danh sách tất cả các collection hiện diện trong hệ thống
 
-    DictCollection updateVersion()
+    List<DictCollection> getDictCollections()
 
-Lấy danh sách các version bởi trạng thái [`RESTful`]
+Lấy danh sách các collection trong một group
 
-    List<DictCollection> getVersionByStatus()
+    List<DictCollection> getDictCollections(long groupId)
 
-Lấy danh sách các version bởi collection id [`RESTful`]
+**Chức năng quản lý `DictVersion`**
 
-    DictCollection getVersionByCollectionId()
+Thêm mới version, ở trạng thái drafting, với mỗi collection chỉ có duy nhất 1 version ở trạng thái drafting
 
-Kiểm tra xem version của một collection đã tồn tại hay chưa   
+    DictVersion addDictVersion(long userId, long groupId, DictCollection dictCollection, String version, String description, Date validatedFrom, Date validatedTo, ServiceContext)
 
-    boolean checkContain()
+Xóa một version - có kiểm tra quyền
+
+    void deleteDictVersion(DictVersion, ServiceContext)
+
+Cập nhật thông tin mô tả một version
+
+    DictVersion updateDictVersion(DictVersion, String version, String description, Date validatedFrom, Date validatedTo, ServiceContext)
+
+Chuyển trạng thái version từ drafting sang inuse, khi đó phiên bản đang sử dụng sẽ tự động được chuyển thành hết hạn
+
+    void makeDictVersionInUse(DictVersion, ServiceContext)
+
+Lấy version theo id quản lý 
+
+    DictVersion getDictVersion(long dictVersionId)
+
+Lấy danh sách các versions của một bộ collection 
+
+    List<DictVersion> getDictVersions(DictCollection)
+
+Lấy version đang sử dụng của một collection, mỗi collection chỉ có tối đa 1 version đang sử dụng
+
+    DictVersion getDictVersionInUse(DictCollection)
+
+Lấy version đang biên tập của một collection, mỗi collection chỉ có tối đa 1 version đang biên tập
+
+    DictVersion getDictVersionDrafting(DictCollection)
 
 
-**Chức năng quản lý DataItem** `dictitem`
+**Chức năng quản lý `DictItem`**
 
-Thêm mới [`RESTful`]
+Thêm mới mục dữ liệu vào từ điển không có version có kiểm tra phân quyền, trạng thái mục dữ liệu tạo ra là inuse 
 
-    DictDataItem updateDataItem()
+    DictItem addDictItem(long userId, long groupId, DictCollection, String code, String name, DictItem parent, ServiceContext)
 
-Lấy DataItem theo Id [`RESTful`]
+Thêm mới mục dữ liệu vào version đang drafting, trạng thái mục dữ liệu tạo ra là drafting 
+
+    DictItem addDictItem(long userId, long groupId, DictVersion, String code, String name, DictItem parent, ServiceContext)
+
+Xóa mục dữ liệu, chú ý chỉ cho phép xóa mục dữ liệu mà không có con 
+ 
+    void deleteDictItem(DictItem, ServiceContext)
+
+Cập nhật mục dữ liệu 
+ 
+    void updateDictItem(DictItem, String code, String name, DictItem parent, ServiceContext)
+
+Lấy mục dữ liệu
     
-    DictDataItem getDataItemById()
+    DictItem getDictItem(long dictItemId)
 
-Lấy danh sách Item. Phục vụ chức năng tìm kiếm [`RESTful`]
-
-    List<DictDataItem> getListItem(String name, String collectionName, String node, int validator, int dataLevel, int start, int end, OderByComperator order)
-
-Đếm danh sách các Item dùng cho hiển thị danh sách chức năng tìm kiếm [`RESTful`]
-
-    int countItem(String name, String collectionName, String node, int validator, int dataLevel)
-
-Kiểm tra xem item đã tồn tại chưa? 
+Lấy danh sách tất cả mục dữ liệu trong một collection
     
-    boolean checkContain()
+    List<DictItem> getDictItems(DictCollection)
+
+Lấy danh sách mục dữ liệu trong một collection và đang được sử dụng
+    
+    List<DictItem> getDictItemsInUse(DictCollection)
+
+Lấy danh sách mục dữ liệu trong một version
+    
+    List<DictItem> getDictItems(DictVersion)
+
+Tìm mục dữ liệu trong một collection theo mã và ở trạng thái đang sử dụng
+    
+    DictItem getDictItem(DictCollection, String itemCode)
+
+Tìm các mục dữ liệu trong một collection theo tên và ở trạng thái đang được sử dụng
+    
+    List<DictItem> getDictItem(DictCollection, String itemName)
+

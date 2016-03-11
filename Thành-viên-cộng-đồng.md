@@ -32,6 +32,7 @@
 * 3. Vũ Minh Cương | cuongvm@fds.vn | vuminhcuong |
 * 4. Nguyễn Thị Thu | thunt@fds.vn | thutb |
 * 5. Đinh Hồng Khánh | khanhdh@ecoit.asia |
+* 6. Vũ Thảo | thao@vinades.vn | vuthao
 
 **NHÓM LẬP TRÌNH BACKEND VÀ FRONTEND-LIFERAY:**
 * 1. Vũ Đăng Khoa |khoavd@fds.vn |khoahp| Trưởng nhóm
@@ -54,6 +55,7 @@
 * 2. Nguyễn Thanh Hải |hai.nt@netnam.vn| GitHub account | Chuyên gia hệ thống
 * 3. Nguyễn Văn Tân |tan.nv@netnam.vn| bachkhoabk47 | Chuyên gia hệ thống
 * 4. Trần Anh Dũng |dung.ta@netnam.vn| GitHub account | Chuyên gia hệ thống và an toàn mạng
+* 5. Vũ Thảo | thao@vinades.vn | vuthao
 
 **NHÓM THIẾT KẾ ĐỒ HỌA:**
 * 1. Hoàng Trung Kiên |kien.ht@netnam.vn|    | Trưởng nhóm

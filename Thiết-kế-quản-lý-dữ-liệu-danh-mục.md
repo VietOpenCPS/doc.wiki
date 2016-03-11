@@ -212,15 +212,15 @@
 
 **Chức năng quản lý `DictCollection`**
 
-Thêm mới một collection - có kiểm tra quyền
+Thêm mới một collection
 
-    DictCollection addDictCollection(long userId, long groupId, String code, String name, String description, ServiceContext)
+    DictCollection addDictCollection(long userId, String code, String name, String description, ServiceContext)
 
-Xóa một collection – Có kiểm tra phân quyền theo Role
+Xóa một collection
 
-    void deleteCollection(DictCollection, ServiceContext)
+    void deleteCollection(DictCollection)
 
-Cập nhật nội dung của một collection - có kiểm tra phân quyền
+Cập nhật nội dung của một collection
 
     DictCollection updateDictCollection(DictCollection, String code, String name, String description, ServiceContext)
 
@@ -244,19 +244,19 @@ Lấy danh sách các collection trong một group
 
 Thêm mới version, ở trạng thái drafting, với mỗi collection chỉ có duy nhất 1 version ở trạng thái drafting
 
-    DictVersion addDictVersion(long userId, long groupId, DictCollection dictCollection, String version, String description, Date validatedFrom, Date validatedTo, ServiceContext)
+    DictVersion addDictVersion(long userId, DictCollection dictCollection, String version, String description, Date validatedFrom, Date validatedTo)
 
-Xóa một version - có kiểm tra quyền
+Xóa một version
 
-    void deleteDictVersion(DictVersion, ServiceContext)
+    void deleteDictVersion(DictVersion)
 
 Cập nhật thông tin mô tả một version
 
-    DictVersion updateDictVersion(DictVersion, String version, String description, Date validatedFrom, Date validatedTo, ServiceContext)
+    DictVersion updateDictVersion(DictVersion, String version, String description, Date validatedFrom, Date validatedTo)
 
 Chuyển trạng thái version từ drafting sang inuse, khi đó phiên bản đang sử dụng sẽ tự động được chuyển thành hết hạn
 
-    void makeDictVersionInUse(DictVersion, ServiceContext)
+    DictVersion makeDictVersionInUse(DictVersion)
 
 Lấy version theo id quản lý 
 
@@ -279,19 +279,19 @@ Lấy version đang biên tập của một collection, mỗi collection chỉ c
 
 Thêm mới mục dữ liệu vào từ điển không có version có kiểm tra phân quyền, trạng thái mục dữ liệu tạo ra là inuse 
 
-    DictItem addDictItem(long userId, long groupId, DictCollection, String code, String name, DictItem parent, ServiceContext)
+    DictItem addDictItem(long userId, DictCollection, String code, String name, DictItem parent, ServiceContext)
 
 Thêm mới mục dữ liệu vào version đang drafting, trạng thái mục dữ liệu tạo ra là drafting 
 
-    DictItem addDictItem(long userId, long groupId, DictVersion, String code, String name, DictItem parent, ServiceContext)
+    DictItem addDictItem(long userId, DictVersion, String code, String name, DictItem parent, ServiceContext)
 
 Xóa mục dữ liệu, chú ý chỉ cho phép xóa mục dữ liệu mà không có con 
  
-    void deleteDictItem(DictItem, ServiceContext)
+    void deleteDictItem(DictItem)
 
 Cập nhật mục dữ liệu 
  
-    void updateDictItem(DictItem, String code, String name, DictItem parent, ServiceContext)
+    DictItem updateDictItem(DictItem, String code, String name, DictItem parent)
 
 Lấy mục dữ liệu
     

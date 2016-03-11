@@ -36,6 +36,7 @@ Câu lạc bộ Phần mềm tự do nguồn mở Việt Nam (VFOSSA)
 5. Đinh Hồng Khánh | khanhdh@ecoit.asia | Thành viên
 6. Nguyễn Hoàng Tuấn | tuannh@vidagis.com| Thành viên
 7. Nguyễn Hồng Phương |phuongnh@vidagis.com| Thành viên
+8. Vũ Thảo | thao@vinades.vn | vuthao | Thành viên
 
 **NHÓM LẬP TRÌNH BACKEND VÀ FRONTEND-LIFERAY:**
 
@@ -59,6 +60,7 @@ Câu lạc bộ Phần mềm tự do nguồn mở Việt Nam (VFOSSA)
 2. Nguyễn Thanh Hải |hai.nt@netnam.vn| GitHub account | Chuyên gia hệ thống
 3. Nguyễn Văn Tân |tan.nv@netnam.vn| bachkhoabk47 | Chuyên gia hệ thống
 4. Trần Anh Dũng |dung.ta@netnam.vn| dzungtad | Chuyên gia hệ thống và an toàn mạng
+5. Vũ Thảo | thao@vinades.vn | vuthao | Thành viên
 
 **NHÓM THIẾT KẾ ĐỒ HỌA:**
 

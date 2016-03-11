@@ -315,5 +315,5 @@ Tìm mục dữ liệu trong một collection theo mã và ở trạng thái đa
 
 Tìm các mục dữ liệu trong một collection theo tên và ở trạng thái đang được sử dụng
     
-    List<DictItem> getDictItem(DictCollection, String itemName)
+    List<DictItem> getDictItems(DictCollection, String itemName)
 

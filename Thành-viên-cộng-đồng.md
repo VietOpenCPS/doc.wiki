@@ -17,7 +17,7 @@ Câu lạc bộ Phần mềm tự do nguồn mở Việt Nam (VFOSSA)
 1. Công ty Cổ phần Bitsco
 1. Công ty Cổ phần CNTT và Viễn thông BSC (BSCSoft)
 
-**BAN ĐIỀU HÀNH**
+**BAN ĐIỀU HÀNH LÂM THỜI**
 
 1. Trần Kiêm Dũng | dungtk@fds.vn | dungtkfds | Sáng lập viên - Trưởng ban
 2. Tạ Tuấn Anh | anhtt@fds.vn | tanhtanhvn | Trưởng dự án

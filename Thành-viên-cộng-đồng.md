@@ -34,6 +34,8 @@ Câu lạc bộ Phần mềm tự do nguồn mở Việt Nam (VFOSSA)
 3. Vũ Minh Cương | cuongvm@fds.vn | vuminhcuong | Thành viên
 4. Nguyễn Thị Thu | thunt@fds.vn | thutb | Thành viên
 5. Đinh Hồng Khánh | khanhdh@ecoit.asia | Thành viên
+6. Nguyễn Hoàng Tuấn | tuannh@vidagis.com| Thành viên
+7. Nguyễn Hồng Phương |phuongnh@vidagis.com| Thành viên
 
 **NHÓM LẬP TRÌNH BACKEND VÀ FRONTEND-LIFERAY:**
 
@@ -49,6 +51,7 @@ Câu lạc bộ Phần mềm tự do nguồn mở Việt Nam (VFOSSA)
 
 1. Vũ Minh Cương | cuongvm@fds.vn | vuminhcuong | Thành viên
 2. Nguyễn Thị Thu | thunt@fds.vn | thutb | Thành viên
+3. Lê Thị Ánh Quỳnh |quynhlta92@gmail.com | Thành viên
 
 **NHÓM HẠ TẦNG VÀ BẢO MẬT:**
 

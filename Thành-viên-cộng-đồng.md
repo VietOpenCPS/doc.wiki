@@ -15,7 +15,7 @@
 * 8. Công ty Cổ phần CNTT và Viễn thông BSC (BSCSoft)
 
 **BAN ĐIỀU HÀNH**
-* 1. Trần Kiêm Dũng | dungtk@fds.vn | dungtkfds | Sáng lập
+* 1. Trần Kiêm Dũng | dungtk@fds.vn | dungtkfds | Sáng lập viên - Trưởng ban
 * 2. Tạ Tuấn Anh | anhtt@fds.vn | tanhtanhvn | Trưởng dự án
 * 3. Trương Anh Tuấn | tuanta@iwayvietnam.com | tuanta | Chuyên gia nguồn mở (FOSS Advisor)
 * 4. Lê Phú Cường | cuonglp@fds.vn | lephucuongfds | Trưởng nhóm giải pháp

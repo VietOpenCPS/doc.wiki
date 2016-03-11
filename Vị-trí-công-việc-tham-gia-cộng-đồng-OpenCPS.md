@@ -13,19 +13,26 @@
 - BA có kinh nghiệm phân tích yêu cầu nghiệp vụ, sử dụng ngôn ngữ đặc tả UML,...
 - Có kinh nghiệm làm việc cộng đồng, sử dụng Git vào việc quản lý code của dự án (là một lợi thế)
 
-####NHÓM KIỂM THỬ
+####NHÓM KIỂM THỬ & TRIỂN KHAI SẢN PHẨM
 
 **Mô Tả Công Việc**
 
 - Tham gia cộng đồng phát triển dự án OpenCPS – Phần mềm lõi dịch vụ công trực tuyến mã nguồn mở trên nền công nghệ Java.
 - Tham gia vào các hoạt động kiểm thử phần mềm: Viết kế hoạch kiểm thử, luồng nghiệp vụ kiểm thử, trưòng hợp kiểm thử (testcase), kiểm thử, ...
+- Tham gia quản lý các issues, phối hợp với đội DEV để fix bug
+- Tham gia lập kế hoạch và thực hiện đóng gói sản phẩm
+- Phối hợp với đội hạ tầng để xây dựng kịch bản hỗ trợ deploy tự động opencps từ github
+- Tham gia quản lý hệ thống deploy demo trên trang opencps.vn
+- Đóng góp ý kiến xây dựng dựng giao diện và tạo mẫu dữ liệu phục vụ cho ứng dụng demo
+- Tham gia xây dựng các tài liệu liên quan đến hướng dẫn cài đặt và sử dụng OpenCPS
 - Thiết lập và duy trì mối quan hệ hợp tác, chia sẻ và hiệu quả làm việc với những người trong team.
-- Chịu sự điều phối công việc và cam kết chất lượng hoàn thiện sản phẩm đầu ra với Trưởng nhóm Kiểm thử.
+- Chịu sự điều phối công việc và cam kết chất lượng hoàn thiện sản phẩm đầu ra với Trưởng nhóm.
 - Có trách nhiệm chia sẻ hiểu biết kinh nghiệm của cá nhân với cộng đồng để cùng nhau phát triển.
 
 **Yêu Cầu Công Việc**
 
 - Tester có kinh nghiệm phân tích yêu cầu nghiệp vụ và kiểm thử phần mềm
+- Có hiểu biết về triển khai một ứng dụng trên nền tảng Liferay
 - Có kinh nghiệm làm việc cộng đồng, sử dụng Git vào việc quản lý code của dự án (là một lợi thế)
 
 

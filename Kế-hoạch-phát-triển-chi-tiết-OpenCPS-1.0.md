@@ -11,8 +11,20 @@ Mọi cập nhật phân tích thiết kế phải đưa lên trang wiki [[ở �
 Liên tục phát triển và release bản kiểm thử sau mỗi tuần. Đến ngày 15/05/2016 chốt một bản để release chính thức thành v1.0. Sau đây là tính năng lập kế hoạch cho các release
 
 **Release 20160314**
-* Tính năng 1
-* Tính năng 2 
+
+Backend
+- Định nghĩa service.xml cho phần backend của chức năng quản lý danh mục dữ liệu
+- Hoàn thiện các hàm local cho chức năng thêm/sửa/xóa dữ liệu của DictCollection, DictItem
+
+Fontend Admin
+- Chức năng quản lý DictCollection: thêm, sửa, xóa.
+- Chức năng quản lý DictItem: thêm, sửa, xóa.
+- Chức năng tìm kiếm DictItem theo tên và Collection
+
+Fontend View 
+- Chức năng hiển thị DictItem theo phân cấp. Ví dụ combo box cho hiển thị DictItem của địa bàn hành chính Tỉnh, Huyện, Xã.
+- Tính năng hiển thị tìm kiếm AutoField cho DictItem
+- Tính năng hiển thị tree view cho DictItem phân cấp.
 
 **Release 20160321**
 * Tính năng 1

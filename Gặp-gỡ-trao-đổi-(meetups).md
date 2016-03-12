@@ -1,4 +1,5 @@
 **10/03/2016**
+
 Họp nhóm Giải pháp trình bày lấy ý kiến yêu cầu nghiệp vụ "Đăng ký và quản lý tài khoản". 
 Trong buổi họp:
 + Anh Vũ Minh Cương (FDS) trình bày quy trình, danh sách chức năng, giao diện mẫu đối với nghiệp vụ Đăng ký và quản lý tài khoản của người làm thủ tục (công dân, doanh nghiệp và tổ chức)

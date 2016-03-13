@@ -52,12 +52,12 @@ Phần Backend của OpenCPS được viết bằng cách sử dụng bộ công
     <!DOCTYPE service-builder PUBLIC "-//Liferay//DTD Service Builder 6.2.0//EN" "http://www.liferay.com/dtd/liferay-service-builder_6_2_0.dtd">
     <service-builder package-path="org.opencps.module">
 
-	<entity name="EntityClass" local-service="true" remote-service="true" 
+	<entity name="EntityName" local-service="true" remote-service="true" 
 		data-source="opencpsdatasource"	table="opencps_entityname">
 		
 		<!-- PK fields -->
 
-		<column name="entityId" type="long" primary="true" />
+		<column name="entityNameId" type="long" primary="true" />
 
 		<!-- Audit fields -->
 
@@ -113,7 +113,7 @@ Khai báo các ràng buộc dữ liệu cần thiết vào têp `portlet-model-h
 Với mỗi entity dữ liệu, cần phải tạo các hàm truy xuất dữ liệu CRUD theo nguyên tắc đặt tên hàm như sau
 * C: `EntityName addEntityName(...)`
 * U: `EntityName updateEntityName(...)`
-* D: `void delete EntityName(...)`
+* D: `void deleteEntityName(...)`
 * R: `EntityName getEntityName(...)`
 * R: `List<EntityName> getEntityNames(...)`
 

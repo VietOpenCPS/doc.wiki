@@ -1,6 +1,6 @@
 Chào mừng đến với trang wiki của OpenCPS (Open Core Public Services)
 
-OpenCPS là phần mềm lõi phục vụ cung cấp dịch vụ công trực tuyến ở các cấp độ 2,3,4 phù hợp với quy định của Nhà nước Việt Nam về thủ tục hành chính và các quy định của Bộ Thông tin truyền thông về dịch vụ công trực tuyến các cấp độ. Đây là sản phẩm nguồn mở đầu tiên được phát triển nhằm mục tiêu hiện thực hóa nghị quyết 36a của Chính phủ về phát triển chính phủ điện tử tại Việt Nam. 
+OpenCPS là phần mềm lõi phục vụ cung cấp dịch vụ công trực tuyến ở các cấp độ 2,3,4 phù hợp với quy định của Nhà nước Việt Nam về thủ tục hành chính và các quy định của Bộ Thông tin truyền thông về dịch vụ công trực tuyến các cấp độ. Đây là sản phẩm nguồn mở đầu tiên được phát triển nhằm mục tiêu hiện thực hóa [Nghị quyết 36a](http://thuvienphapluat.vn/van-ban/Cong-nghe-thong-tin/Nghi-quyet-36a-NQ-CP-Chinh-phu-dien-tu-292787.aspx) của Chính phủ về phát triển chính phủ điện tử tại Việt Nam. 
 
 ## Trang web
 * Trang cộng đồng: [opencps.org.vn](http://opencps.org.vn)

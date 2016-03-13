@@ -27,7 +27,7 @@ Giai đoạn này liên quan đến triển khai sử dụng phần mềm bao g�
 
 Quy định đánh nhãn version OpenCPS với 3 số a.b.c trong đó:
 * a đánh số dòng sản phẩm của OpenCPS, a chỉ được tăng khi có sự thay đổi lớn về kiến trúc hoặc cải tiến lớn về chức năng sản phẩm 
-* b tăng tuần tự theo từng vòng phát triển (spin) của sản phẩm OpenCPS
-* c được tăng cho mỗi lần phát hành bản hotfix cho một bản đã phát hành trong lộ trình
+* b tăng tuần tự theo từng vòng phát triển (sprint) của sản phẩm OpenCPS
+* c được tăng cho mỗi lần phát hành bản hotfix của một bản đã phát hành trong nhánh master
 
 Ví dụ các nhãn 1.0.0, 1.1.0, ...  được dùng cho các phiên bản phát hành trong lộ trình, 1.0.1, 1.0.2, 1.1.1,... là nhãn được dùng cho các phiên bản hotfix.

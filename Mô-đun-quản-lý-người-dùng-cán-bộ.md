@@ -53,3 +53,4 @@ Portlet: Quản lý danh bạ người dùng cán bộ (ứng dụng back-office
 * Xem/thêm/sửa/xóa danh sách vị trí việc làm trong một cơ quan
 * Xem/thêm/sửa/xóa thông tin cán bộ trong một cơ quan
 * Cấp tài khoản, thay đổi mật khẩu truy cập cho một cán 
+* Thay đổi phân quyền cho các vị trí việc làm

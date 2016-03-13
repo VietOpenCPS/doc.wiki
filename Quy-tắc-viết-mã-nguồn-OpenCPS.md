@@ -46,6 +46,77 @@ Interfaces: Có thế sử dụng cú pháp [Camel Case] (https://en.wikipedia.o
 
 ### 2. Quy tắt viết code Java
 
+Phần Backend của OpenCPS được viết bằng cách sử dụng bộ công cụ Service Builder của Liferay. Các entity dữ liệu phải được khai báo trong `service.xml`. Một entity dữ liệu sẽ cần được khai báo với đầy đủ các thành phần như ví dụ sau
+
+    <?xml version="1.0" encoding="UTF-8"?>
+    <!DOCTYPE service-builder PUBLIC "-//Liferay//DTD Service Builder 6.2.0//EN" "http://www.liferay.com/dtd/liferay-service-builder_6_2_0.dtd">
+    <service-builder package-path="org.opencps.module">
+
+	<entity name="EntityClass" local-service="true" remote-service="true" 
+		data-source="opencpsdatasource"	table="opencps_entityname">
+		
+		<!-- PK fields -->
+
+		<column name="entityId" type="long" primary="true" />
+
+		<!-- Audit fields -->
+
+		<column name="companyId" type="long" />
+		<column name="groupId" type="long" />
+		<column name="userId" type="long" />
+		<column name="createDate" type="Date" />
+		<column name="modifiedDate" type="Date" />
+
+		<!-- Attribute fields: attribute of entity -->
+		
+		<!-- Relationships: attribute of entity -->
+
+		<!-- Order: sorting by columns -->
+
+		<!-- Finder methods: row filters -->
+
+	</entity>
+
+    </service-builder>
+ 
+Khai báo các ràng buộc dữ liệu cần thiết vào têp `portlet-model-hints.xml` như ví dụ sau
+
+    <?xml version="1.0"?>
+    <model-hints>
+	<hint-collection name="TEXTAREA">
+		<hint name="display-height">105</hint>
+		<hint name="display-width">500</hint>
+		<hint name="max-length">4000</hint>
+	</hint-collection>
+	<model name="org.opencps.datamgt.model.DictCollection">
+		<default-hints>
+			<hint name="display-width">150</hint>
+		</default-hints>
+		<field name="dictCollectionId" type="long" />
+		<field name="companyId" type="long" />
+		<field name="groupId" type="long" />
+		<field name="userId" type="long" />
+		<field name="createDate" type="Date" />
+		<field name="modifiedDate" type="Date" />
+		<field name="collectionCode" type="String">
+			<hint name="max-length">100</hint>
+		</field>
+		<field name="collectionName" type="String" localized="true">
+			<hint name="max-length">255</hint>
+		</field>
+		<field name="description" type="String">
+			<hint-collection name="TEXTAREA" />
+		</field>
+	</model>
+    </model-hints>
+
+Với mỗi entity dữ liệu, cần phải tạo các hàm truy xuất dữ liệu CRUD theo nguyên tắc đặt tên hàm như sau
+* C: `EntityName addEntityName(...)`
+* U: `EntityName updateEntityName(...)`
+* D: `void delete EntityName(...)`
+* R: `EntityName getEntityName(...)`
+* R: `List<EntityName> getEntityNames(...)`
+
 ### 3. Quy tắt viết code JSP
 
 ### 4. Quy tắc khai báo Import

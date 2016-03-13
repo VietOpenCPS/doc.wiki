@@ -19,7 +19,7 @@ Entity - workingunit quản lý các cơ quan và đơn vị trực thuôc
 * faxNo: số fax liên hệ
 * email: email cơ quan
 * website: địa chỉ trang web cơ quan
-* hasEmployee: là cơ quan ủy quyền quản lý các cán bộ
+* isEmployer: là cấp cơ quan có ủy quyền quản lý các cán bộ
 * mappingOrganisationId: ánh xạ 1-1 với tổ chức trong Liferay 
 
 Entity - jobpos quản lý các vị trí việc làm trong cơ quan có quản lý cán bộ

@@ -24,13 +24,13 @@ Câu lạc bộ Phần mềm tự do nguồn mở Việt Nam (VFOSSA)
 3. Trương Anh Tuấn | tuanta@iwayvietnam.com | tuanta | Chuyên gia nguồn mở (FOSS Advisor)
 4. Lê Phú Cường | cuonglp@fds.vn | lephucuongfds | Trưởng nhóm giải pháp
 5. Vũ Đăng Khoa | khoavd@fds.vn | khoahp | Trưởng nhóm lập trình
+2. Vũ Hồng Sơn | sonvh@fds.vn | vuhongson | Trưởng nhóm kiểm thử và triển khai
 5. Lê Anh Tuấn | tuan.la@netnam.vn | latuannetnam | Trưởng nhóm hạ tầng và bảo mật
 7. Phạm Thị Thu Phương | phuongpt@fds.vn | phamthuphuong | Điều phối viên
 
 **NHÓM GIẢI PHÁP:**
 
 1. Lê Phú Cường |cuonglp@fds.vn| lephucuongfds | Trưởng nhóm
-2. Vũ Hồng Sơn | sonvh@fds.vn | vuhongson | Thành viên
 3. Vũ Minh Cương | cuongvm@fds.vn | vuminhcuong | Thành viên
 4. Nguyễn Thị Thu | thunt@fds.vn | thutb | Thành viên
 5. Đinh Hồng Khánh | khanhdh@ecoit.asia | Thành viên
@@ -50,9 +50,11 @@ Câu lạc bộ Phần mềm tự do nguồn mở Việt Nam (VFOSSA)
 
 **NHÓM KIỂM THỬ VÀ TRIỂN KHAI:**
 
+1. Vũ Hồng Sơn | sonvh@fds.vn | vuhongson | Trưởng nhóm kiểm thử và triển khai
+1. Trần Thị Hoa | hoatt@fds.vn | hoanb | Thành viên
 1. Vũ Minh Cương | cuongvm@fds.vn | vuminhcuong | Thành viên
-2. Nguyễn Thị Thu | thunt@fds.vn | thutb | Thành viên
-3. Lê Thị Ánh Quỳnh |quynhlta92@gmail.com | Thành viên
+1. Nguyễn Thị Thu | thunt@fds.vn | thutb | Thành viên
+1. Lê Thị Ánh Quỳnh |quynhlta92@gmail.com | Thành viên
 
 **NHÓM HẠ TẦNG VÀ BẢO MẬT:**
 
@@ -61,6 +63,7 @@ Câu lạc bộ Phần mềm tự do nguồn mở Việt Nam (VFOSSA)
 3. Nguyễn Văn Tân |tan.nv@netnam.vn| bachkhoabk47 | Chuyên gia hệ thống
 4. Trần Anh Dũng |dung.ta@netnam.vn| dzungtad | Chuyên gia hệ thống và an toàn mạng
 5. Vũ Thảo | thao@vinades.vn | vuthao | Thành viên
+3. Nguyễn Thế Nghĩa | nghiant@fds.vn | | Chuyên gia quản trị CSDL 
 
 **NHÓM THIẾT KẾ ĐỒ HỌA:**
 
@@ -70,9 +73,7 @@ Câu lạc bộ Phần mềm tự do nguồn mở Việt Nam (VFOSSA)
 
 1. Đặng Khánh Trung | trungdk@fds.vn | dangkhanhtrung | Lập trình viên Liferay
 2. Tạ Hữu Bình | binhth@fds.vn | binhth | Lập trình viên Liferay
-3. Nguyễn Thế Nghĩa | nghiant@fds.vn | | Quản trị CSDL 
 4. Mai Quốc Huy | huymq@fds.vn | huymq | Lập trình viên Liferay
-5. Trần Thị Hoa | hoatt@fds.vn | hoanb | Triển khai ứng dụng Liferay
 6. Đặng Thị Trà Giang | giangdt@fds.vn | | Kiểm thử phần mềm
 
 ###Yêu cầu vị trí công việc

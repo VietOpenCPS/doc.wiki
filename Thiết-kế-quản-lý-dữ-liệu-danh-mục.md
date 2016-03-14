@@ -1,4 +1,4 @@
-###DictCollection - Quản lý dữ liệu danh mục
+###DataMgt - Quản lý dữ liệu danh mục
 
 ####Cấu trúc Entity
 

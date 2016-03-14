@@ -37,12 +37,17 @@ Câu lạc bộ Phần mềm tự do nguồn mở Việt Nam (VFOSSA)
 6. Nguyễn Hoàng Tuấn | tuannh@vidagis.com| Thành viên
 7. Nguyễn Hồng Phương |phuongnh@vidagis.com| Thành viên
 8. Vũ Thảo | thao@vinades.vn | vuthao | Thành viên
+9. Hứa Đức Lâm|hdl1702@gmail.com| Thành viên
+10. Nguyễn Bá Phú |mr.nguyenbaphu@gmail.com| Thành viên
+11. Nguyễn Thu Thủy| thuy.mmt@gmail.com| Thành viên
 
 **NHÓM LẬP TRÌNH BACKEND VÀ FRONTEND-LIFERAY:**
 
 1. Vũ Đăng Khoa | khoavd@fds.vn | khoahp | Trưởng nhóm
 2. Nguyễn Thành Trung | trungnt@fds.vn | Trungnt-ksnb | Thành viên
 3. Lê Tiến Dũng | dunglt@fds.vn | dunglt91 | Thành viên
+4. Đinh Văn Quang |dinhquang1310@gmail.com| Thành viên
+5. Nguyễn Xuân Trường|truongnx060405@gmail.com| Thành viên
 
 **NHÓM LẬP TRÌNH FRONTEND-NUKEVIET:**
 
@@ -51,10 +56,11 @@ Câu lạc bộ Phần mềm tự do nguồn mở Việt Nam (VFOSSA)
 **NHÓM KIỂM THỬ VÀ TRIỂN KHAI:**
 
 1. Vũ Hồng Sơn | sonvh@fds.vn | vuhongson | Trưởng nhóm kiểm thử và triển khai
-1. Trần Thị Hoa | hoatt@fds.vn | hoanb | Thành viên
-1. Vũ Minh Cương | cuongvm@fds.vn | vuminhcuong | Thành viên
-1. Nguyễn Thị Thu | thunt@fds.vn | thutb | Thành viên
-1. Lê Thị Ánh Quỳnh |quynhlta92@gmail.com | Thành viên
+2. Trần Thị Hoa | hoatt@fds.vn | hoanb | Thành viên
+3. Vũ Minh Cương | cuongvm@fds.vn | vuminhcuong | Thành viên
+4. Nguyễn Thị Thu | thunt@fds.vn | thutb | Thành viên
+5. Lê Thị Ánh Quỳnh |quynhlta92@gmail.com | Thành viên
+6. Trần Thị Mến|tranmentb@gmail.com| Thành viên
 
 **NHÓM HẠ TẦNG VÀ BẢO MẬT:**
 
@@ -68,6 +74,7 @@ Câu lạc bộ Phần mềm tự do nguồn mở Việt Nam (VFOSSA)
 **NHÓM THIẾT KẾ ĐỒ HỌA:**
 
 1. Hoàng Trung Kiên | kien.ht@netnam.vn |  | Thành viên
+2. Nguyễn Thùy Linh|nguyenthuylinh25111991@gmail.com| Thành viên
 
 **TƯ VẤN - HỖ TRỢ CỘNG ĐỒNG**
 

@@ -1,6 +1,19 @@
 **15/03/2016**
 
-Họp nhóm Giải pháp trình bày lấy ý kiến yêu cầu nghiệp vụ "Dịch vụ công trực tuyến mức 3&4". 
+**Họp nhóm phát triển core**
+
+Thành phần tham gia:
+* FDS:
+  - Vũ Đăng Khoa: khoavd@fds.vn
+* Bitsco
+  - Đinh Văn Quang: dinhquang1310@gmail.com
+
+Nội dung:
++ Anh Vũ Đăng Khoa (FDS) trình bày về mô hình và cách thức phát triển các module ứng dụng của OpenCPS.
++ Gửi tài liệ, công cụ phát triển portlet.
++ Hướng dẫn cấu hình môi trường phát triển trên Liferay. 
+
+**Họp nhóm Giải pháp** trình bày lấy ý kiến yêu cầu nghiệp vụ "Dịch vụ công trực tuyến mức 3&4". 
 Thành phần tham gia:
 * FDS:
   - Lê Phú Cường: cuonglp@fds.vn
@@ -21,8 +34,24 @@ Nội dung:
 
 
 **10/03/2016**
+**Họp nhóm phát triển core**
+Thành phần tham gia:
+* FDS:
+  - Vũ Đăng Khoa: khoavd@fds.vn
+  - Nguyễn Thành Trung: trungnt@fds.vn
+  - Lê Tiến Dũng: dunglt@fds.vn
+* EcoIT
+  - Đinh Hồng Khánh: khanhdh@ecoit.asia 
 
-Họp nhóm Giải pháp trình bày lấy ý kiến yêu cầu nghiệp vụ "Đăng ký và quản lý tài khoản". 
+Nội dung:
+- Anh Vũ Đăng Khoa (FDS) trình bày về mô hình phát triển, các mốc thời gian release các module chức năng của dự án.
+- Toàn đội trao đổi về các vấn đề kỹ thuật của dự án, thảo luận sâu về hai mảng kỹ thụât chính:
+  + Form động: cần phải xây dựng được bộ tool box xây dựng form động, chú ý 02 vấn đề. Một là: các control trong tool box cần phải tương tác được với các dữ liệu trong hệ thống. Ví dụ: tool box về danh mục tỉnh huyện xã, khi kéo ra cần phải truy cập được dữ liệu của DataItem. Hai là cần cung cấp các hàm truy xuất được dữ liệu khi truyền được tham số đầu vào cần lấy ra được giá trị của trường trong form động. 
+  + Quy trình động: anh Khánh góp ý cần xây dựng quy trình động dựa trên Kaleo của Liferay, tuy nhiên cần đánh giá kỹ lại các trường hợp sảy ra trong thực tế. 
+- Anh Đinh Hồng Khánh(EcoIT) đánh giá cần chỉ ra cái ưu điểm của hệ thống OpenCPS cho những trường hợp cụ thể. Ví dụ: nếu dùng OpenCPS thì khi xây dựng hệ thống có 100 DVC mất bao nhiêu thời gian và cũng với DVC đó khi xây dựng trên mô hình cũ mất bao nhiêu thời gian.
+
+
+**Họp nhóm Giải pháp** trình bày lấy ý kiến yêu cầu nghiệp vụ "Đăng ký và quản lý tài khoản". 
 Trong buổi họp:
 + Anh Vũ Minh Cương (FDS) trình bày quy trình, danh sách chức năng, giao diện mẫu đối với nghiệp vụ Đăng ký và quản lý tài khoản của người làm thủ tục (công dân, doanh nghiệp và tổ chức)
 + Anh Lê Phú Cường (FDS) giải thích thêm về phương pháp xác thực tài khoản

@@ -1,4 +1,5 @@
 Entity - Citizen quản lý danh sách công dân làm thủ tục
+* uuid: số định danh duy nhất dùng để xác nhận qua email
 * fullName: Họ và tên đầy đủ
 * personalId: Số chứng minh thư
 * gender: Giới tính
@@ -11,9 +12,11 @@ Entity - Citizen quản lý danh sách công dân làm thủ tục
 * email: Email cá nhân
 * attachFile: File chứng minh thư đính kèm
 * mappingUserId: ánh xạ 1-1 với tài khoản người dùng Liferay
+* confirmStatus: 0: new; 1: confirmed; 2: approved
 Quy trình kích hoạt, thay đổi mật khẩu tài khoản cá nhân dùng theo chuẩn quản lý tài khoản của Liferay. Tất cả tài khoản công dân phải được xác nhận bởi người quản trị trước khi được kích hoạt sử dụng.
 
 Entity - Business quản lý thông tin các tổ chức/doanh nghiệp
+* uuid: số định danh duy nhất dùng để xác nhận qua email
 * name: Tên tổ chức/doanh nghiệp 
 * enName: Tên tiếng Anh của tổ chức/doanh nghiệp
 * shortName: Tên viết tắt của tổ chức/doanh nghiệp
@@ -30,6 +33,7 @@ Entity - Business quản lý thông tin các tổ chức/doanh nghiệp
 * attachFile: File đăng kí đính kèm
 * mappingOrganizationId: Ánh xạ 1-1 với tổ chức trong Liferay
 * mappingUserId: Ánh xạ 1-1 với tài khoản người dùng trong Liferay
+* confirmStatus: 0: new; 1: confirmed; 2: approved
 Quy trình kích hoạt, thay đổi mật khẩu tài khoản tổ chức dùng theo chuẩn quản lý tài khoản của Liferay. Tất cả tài khoản tổ chức phải được xác nhận bởi người quản trị trước khi được kích hoạt sử dụng.
 
 Entity - businessAccount quản lý các tài khoản phụ cấp cho nhân viên trong một doanh nghiệp
@@ -42,8 +46,37 @@ Entity - businessAccount quản lý các tài khoản phụ cấp cho nhân viê
 * hasPermissions: Các quyền đặc biệt được cấp cho tài khoản phụ
 Quy trình kích hoạt, thay đổi mật khẩu tài khoản tổ chức dùng theo chuẩn quản lý tài khoản của Liferay. Tài khoản phụ được kích hoạt tự động mà không cần xác thực của người quản trị.
 
-Portlet - Đăng kí tài khoản công dân
+Portlet - Đăng kí tài khoản
+* Nhập các thông tin đăng kí tài khoản công dân
+* Nhập các thông tin đăng kí tài khoản tổ chức/doanh nghiệp
+* Báo lỗi nếu thông tin không đủ, không phù hợp, trùng tài khoản
+* Gửi email và thông báo thực hiện xác nhận qua địa chỉ email đăng kí
+* Xác nhận tài khoản thông qua địa chỉ url, tạo tài khoản mới
+* Gửi email thông báo tài khoản được tạo với mật khẩu ban đầu và thông báo chờ xác thực
+* Cấu hình các trường thông tin template để gửi trong email 
 
-Portlet - Đăng kí tài khoản tổ chức
+Portlet - Xem profile công dân/doanh nghiệp
+* Xem profile của công dân/doanh nghiệp
+* Cập nhật thông tin liên hệ công dân và doanh nghiệp
+* Thay đổi mật khẩu
+* Cập nhật/thay đổi thông tin các tài khoản phụ của doanh nghiệp
 
-Portlet -  
+Portlet - Đăng nhập hệ thống
+* Kiểm tra đăng nhập lần đầu yêu cầu đổi mật khẩu
+* Redirect trang web về đúng đối tượng người dùng (4 nhóm đối tượng: Employee, Citizen, Business, Other)
+* Cấu hình địa chỉ trang web để redirect cho 4 nhóm đối tượng
+* Thông báo lỗi nếu tài khoản công dân, doanh nghiệp chưa được xác nhận (approved)
+* Yêu cầu gửi email để thực hiện reset lại mật khẩu (do bị quên)
+
+Portlet - Quản lý tài khoản - dùng trên ứng dụng backoffice
+* Dashboard tổng quát về tài khoản: số tài khoản công dân, doanh nghiệp, số
+* Xem danh sách tài khoản công dân: lọc theo trạng thái, tìm kiếm theo email, tên công dân
+* Xem thông tin chi tiết tài khoản công dân
+* Xem danh sách tài khoản doanh nghiệp: lọc theo trạng thái, tìm kiếm theo email, tên công dân
+* Xem thông tin chi tiết tài khoản doanh nghiệp
+* Xác nhận tài khoản đã được confirmed và gửi email thông báo kết quả xác thực
+* Reset lại password của một tài khoản và gửi email
+* Dọn dẹp các tài khoản đăng kí mới mà không được xác thực hoặc không được confirm quá lâu ngày
+* Khóa/mở tài khoản đang được sử dụng (trạng thái active hoặc deactive của tài khoản Liferay)
+* Cấu hình các trường thông tin template để gửi trong email 
+ 

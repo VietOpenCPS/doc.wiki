@@ -48,7 +48,7 @@ Portlet 1: Quản lý danh bạ người dùng cán bộ (trang backoffice)
 * Xem/thêm/sửa/xóa cơ quan. Một cơ quan là workingunit có giá trị isEmployer = 1
 * Xem thêm/sửa/xóa phòng ban trong trong một cơ quan
 * Xem thêm/sửa/xóa chức vụ (vị trí việc làm) trong một cơ quan, thay đổi phân quyền cho một chức vụ
-* Xem thêm/sửa/xóa cán bộ
+* Xem thêm/sửa/xóa cán bộ, thay đổi cơ quan quan lý của cán bộ
 * Gắn vị trí chức danh việc làm cho cán bộ
 * Cấp tài khoản, reset mật khẩu truy cập cho cán bộ
 * Gửi email thông báo tài khoản được mở, người dùng cần phải confirm để kích hoạt nó 

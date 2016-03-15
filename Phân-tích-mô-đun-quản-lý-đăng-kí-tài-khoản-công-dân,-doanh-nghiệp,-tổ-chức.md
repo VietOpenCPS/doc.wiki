@@ -46,9 +46,9 @@ Entity - businessAccount quản lý các tài khoản phụ cấp cho nhân viê
 * hasPermissions: Các quyền đặc biệt được cấp cho tài khoản phụ
 Quy trình kích hoạt, thay đổi mật khẩu tài khoản tổ chức dùng theo chuẩn quản lý tài khoản của Liferay. Tài khoản phụ được kích hoạt tự động mà không cần xác thực của người quản trị.
 
-Portlet - Đăng kí tài khoản
-* Nhập các thông tin đăng kí tài khoản công dân
-* Nhập các thông tin đăng kí tài khoản tổ chức/doanh nghiệp
+Portlet - Đăng kí tài khoản mới
+* Nhập các thông tin đăng kí tài khoản cho công dân
+* Nhập các thông tin đăng kí tài khoản cho tổ chức/doanh nghiệp
 * Báo lỗi nếu thông tin không đủ, không phù hợp, trùng tài khoản
 * Gửi email và thông báo thực hiện xác nhận qua địa chỉ email đăng kí
 * Xác nhận tài khoản thông qua địa chỉ url, tạo tài khoản mới

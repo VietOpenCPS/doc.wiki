@@ -51,7 +51,7 @@ Portlet - Đăng kí tài khoản mới
 * Nhập các thông tin đăng kí tài khoản cho tổ chức/doanh nghiệp
 * Báo lỗi nếu thông tin không đủ, không phù hợp, trùng tài khoản
 * Gửi email và thông báo thực hiện xác nhận qua địa chỉ email đăng kí
-* Xác nhận tài khoản thông qua địa chỉ url, tạo tài khoản mới
+* Xác nhận tài khoản thông qua địa chỉ url, tạo tài khoản Liferay mới
 * Gửi email thông báo tài khoản được tạo với mật khẩu ban đầu và thông báo chờ xác thực
 * Cấu hình các trường thông tin template để gửi trong email 
 

@@ -55,7 +55,7 @@ Portlet 1: Quản lý danh bạ người dùng cán bộ (trang frontoffice và 
 * Cấp tài khoản, reset mật khẩu truy cập cho cán bộ
 * Gửi email thông báo tài khoản được mở, người dùng cần phải confirm để kích hoạt nó 
 
-Portlet 2: Xem profile cán bộ
+Portlet 2: Xem profile cán bộ (trang frontoffice)
 * Xem thông tin đăng kí của cán bộ
 * Cập nhật thông tin liên lạc của cán bộ
 * Thay đổi mật khẩu cá nhân

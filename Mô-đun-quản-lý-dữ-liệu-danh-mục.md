@@ -36,13 +36,10 @@ API:
 - Tìm kiếm các mục con và cháu chắt của một mục dữ liệu
 - Tìm kiếm các mục dữ liệu theo tên trong một bộ danh mục
 
-Portlet admin dạng đơn giản (không quản lý version của danh mục)
-- Xem/thêm/sửa/xóa một bộ danh mục
-- Xem/thêm/sửa/xóa mục dữ liệu trong một bộ danh mục. Dữ liệu được xem dưới dạng hình cây
-
-Portlet admin dạng nâng cao (có quản lý danh mục theo version)
+Portlet 1 - Quản lý danh mục có version (trang control pannel)
 - Xem/thêm/sửa/xóa một bộ danh mục
 - Tạo một bản dự thảo cho danh mục
 - Biên tập dữ liệu dự thảo, thêm/sửa/xóa các mục dữ liệu cho bộ danh mục dự thảo
 - Ban hành để sử dụng một bộ danh mục đang dự thảo
 - Xem các version bộ danh mục
+- Import dữ liệu từ excel

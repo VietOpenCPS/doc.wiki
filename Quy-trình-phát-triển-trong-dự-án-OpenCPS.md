@@ -9,14 +9,24 @@ Hình thành ý tưởng, định hướng chiến lược xây dựng hệ th�
 Giai đoạn này được phát triển liên tục theo mô hình vòng lặp các bước như sau:
 * Xác định lộ trình và xây dựng kế hoạch cho phiên bản ban hành kế tiếp [[tại đây|Lộ trình phát triển OpenCPS]]
 * Thực hiện [[Phân tích thiết kế phần mềm OpenCPS]], tham khảo các tài liệu trong kho [URS](https://github.com/VietOpenCPS/doc/tree/master/URS); [SRS](https://github.com/VietOpenCPS/doc/tree/master/SRS) và [SDD](https://github.com/VietOpenCPS/doc/tree/master/SDD)
-* Lập trình, kiểm thử đơn vị phần mềm và cập nhật mã nguồn vào nhánh develop theo đúng [[quy tắc làm việc trên kho mã nguồn Github]]. Nhóm lập trình sử dụng server để kiểm thử đơn vị phần mềm phát triển tại địa chỉ [dev.opencps.vn](http://dev.opencps.vn)
-* Release các phiên bản tạm thời vào nhánh releases để đội kiểm thử làm việc. Các bản releases để kiểm thử phải được đánh tag theo ngày tạo ra.
-* Tester thực hiện kiểm thử trên release tạm thời mới nhất và phản hồi các lỗi tìm được lên hệ thống github. Nhóm kiểm thử sử dụng server để kiểm thử phần mềm phát triển tại địa chỉ [qa.opencps.vn](http://qa.opencps.vn)
-* Sửa lỗi phần mềm và cập nhật các bản release tạm thời để thực hiện kiểm thử độc lập 
-* Tới một thời điểm mốc được hạn định, thực hiện release phiên bản mới vào nhánh master với tag theo đúng kế hoạch trong lộ trình
-* Thực hiện các bước trên với một vòng phát triển mới  
+* Lập trình, kiểm thử đơn vị phần mềm và cập nhật mã nguồn vào các nhánh (bao gồm nhánh develop và các nhánh chia theo features) theo đúng [[quy tắc làm việc trên kho mã nguồn Github]].
+* Đến ngày release trong một sprint, trưởng nhóm DEV thực hiện merge kết quả từ tất cả các nhánh phát triển vào chung một một bản gọi là alpha. Thực hiện deploy sản phẩm alpha lên server [qa.opencps.vn](http://qa.opencps.vn). Chú ý khi deploy nhớ đánh dấu footer trang web phiên bản ngày deploy cuối cùng.
+* Nhóm kiểm thử thực hiện kiểm thử trên server [qa.opencps.vn](http://qa.opencps.vn) và phản hồi các lỗi tìm được lên hệ thống github.  
+* Nhóm phát triển sửa lỗi phần mềm theo các issues và cập nhật lại vào các nhánh phát triển như ở trên
+* Thực hiện các bước trên với một vòng phát triển mới, các bug được phát hiện ở vòng trước sẽ được khắc phục và kiểm thử lại ở lần sau.  
 
-Xem thêm mô tả chi tiết về [[hướng dẫn phát triển phần mềm]]    
+_Xem thêm mô tả chi tiết về [[hướng dẫn phát triển phần mềm]]_
+_Các nhánh phát triển gồm có: develop (nhánh core), datamgt, usermgt, accountmgt, dossiermgt, processmgt_
+_Nhánh alpha dùng để chứa các bản test_
+
+####Giai đoạn chuẩn bị release chính thức
+* Trước ngày dự định release chính thức khoảng 2 tuần, trưởng nhóm DEV cần lập một nhánh mới với tên version dự kiến ra mắt.
+* Thực hiện merge tất cả chức năng dự kiến ra mắt vào nhánh RC này.
+* Triển khai lên kết quả lên server [beta.opencps.vn](http://beta.opencps.vn). Chú ý footer trang web phải đánh dấu version dự kiến release
+* Nhóm test kiểm tra và đưa issues lên github
+* Nhóm dev sửa lỗi trên nhánh RC cho hết các lỗi phát hiện ra trên [beta.opencps.vn](http://beta.opencps.vn)
+* Đến ngày release chính thức, trưởng nhóm DEV merge kết quả nhánh RC vào nhánh master và tạo tag sản phẩm
+* Các kết quả của nhánh RC cũng được merge ngược lại vào nhánh develop và sau đó vào các nhánh phát triển khác của dự án 
 
 ####Giai đoạn triển khai
 Giai đoạn này liên quan đến triển khai sử dụng phần mềm bao gồm các công việc: 

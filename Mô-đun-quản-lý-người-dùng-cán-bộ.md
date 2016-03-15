@@ -44,13 +44,18 @@ Entity - employee quản lý danh sách cán bộ công tác trong một cơ qua
 * hasJobPos: quan hệ n-n với vị trí việc làm trong cơ quan
 * mainJobPosId: vị trí công việc đảm nhiệm chính
 
-Portlet: Tra cứu danh bạ tổ chức/cán bộ
-* Xem danh sách cơ quan (sắp xếp theo phân cấp đơn vị)
-* Xem danh sách cán bộ (có lọc theo cơ quan quản lý)
-
-Portlet: Quản lý danh bạ người dùng cán bộ (ứng dụng back-office)
-* Xem/thêm/sửa/xóa cơ quan, đơn vị trong cơ quan 
-* Xem/thêm/sửa/xóa danh sách vị trí việc làm trong một cơ quan
-* Xem/thêm/sửa/xóa thông tin cán bộ trong một cơ quan
-* Cấp tài khoản, thay đổi mật khẩu truy cập cho một cán 
+Portlet 1: Quản lý danh bạ người dùng cán bộ (trang frontoffice và backoffice)
+* Xem danh sách cơ quan có sắp xếp theo phân cấp đơn vị và lọc theo cơ quan
+* Thêm/sửa/xóa cơ quan, đơn vị trong cơ quan (phải kiểm tra phân quyền cho người dùng quản trị)
+* Xem/thêm/sửa/xóa danh sách vị trí việc làm trong một cơ quan (người dùng quản trị mới được xem vị trí việc làm)
 * Thay đổi phân quyền cho các vị trí việc làm
+* Xem danh sách cán bộ sắp xếp theo tên và lọc theo cơ quan, tìm kiếm theo tên
+* Thêm/sửa/xóa thông tin cán bộ trong một cơ quan
+* Gắn vị trí chức danh việc làm cho cán bộ
+* Cấp tài khoản, reset mật khẩu truy cập cho cán bộ
+* Gửi email thông báo tài khoản được mở, người dùng cần phải confirm để kích hoạt nó 
+
+Portlet 2: Xem profile cán bộ
+* Xem thông tin đăng kí của cán bộ
+* Cập nhật thông tin liên lạc của cán bộ
+* Thay đổi mật khẩu cá nhân

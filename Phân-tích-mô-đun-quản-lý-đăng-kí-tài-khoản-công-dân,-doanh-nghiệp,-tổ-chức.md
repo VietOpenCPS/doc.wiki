@@ -69,7 +69,7 @@ Portlet - Đăng nhập hệ thống
 * Yêu cầu gửi email để thực hiện reset lại mật khẩu (do bị quên)
 
 Portlet - Quản lý tài khoản - dùng trên ứng dụng backoffice
-* Dashboard tổng quát về tài khoản: số tài khoản công dân, doanh nghiệp, số
+* Dashboard tổng quát về tài khoản: số tài khoản công dân/doanh nghiệp đã đăng kí, số tài khoản đang chờ xác nhận,...
 * Xem danh sách tài khoản công dân: lọc theo trạng thái, tìm kiếm theo email, tên công dân
 * Xem thông tin chi tiết tài khoản công dân
 * Xem danh sách tài khoản doanh nghiệp: lọc theo trạng thái, tìm kiếm theo email, tên công dân

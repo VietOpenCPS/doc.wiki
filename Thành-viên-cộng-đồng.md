@@ -46,7 +46,7 @@ Câu lạc bộ Phần mềm tự do nguồn mở Việt Nam (VFOSSA)
 1. Vũ Đăng Khoa | khoavd@fds.vn | khoahp | Trưởng nhóm
 2. Nguyễn Thành Trung | trungnt@fds.vn | Trungnt-ksnb | Thành viên
 3. Lê Tiến Dũng | dunglt@fds.vn | dunglt91 | Thành viên
-4. Đinh Văn Quang |dinhquang1310@gmail.com| Thành viên
+4. Đinh Văn Quang |dinhquang1310@gmail.com| dinhquang1310| Thành viên
 5. Nguyễn Xuân Trường|truongnx060405@gmail.com| Thành viên
 
 **NHÓM LẬP TRÌNH FRONTEND-NUKEVIET:**

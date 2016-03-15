@@ -15,8 +15,8 @@ Giai đoạn này được phát triển liên tục theo mô hình vòng lặp 
 * Nhóm phát triển sửa lỗi phần mềm theo các issues và cập nhật lại vào các nhánh phát triển như ở trên
 * Thực hiện các bước trên với một vòng phát triển mới, các bug được phát hiện ở vòng trước sẽ được khắc phục và kiểm thử lại ở lần sau.  
 
-_Xem thêm mô tả chi tiết về [[hướng dẫn phát triển phần mềm]]_
-_Các nhánh phát triển gồm có: develop (nhánh core), datamgt, usermgt, accountmgt, dossiermgt, processmgt_
+_Xem thêm mô tả chi tiết về [[hướng dẫn phát triển phần mềm]]_  
+_Các nhánh phát triển gồm có: develop (nhánh core), datamgt, usermgt, accountmgt, dossiermgt, processmgt_  
 _Nhánh alpha dùng để chứa các bản test_
 
 ####Giai đoạn chuẩn bị release chính thức

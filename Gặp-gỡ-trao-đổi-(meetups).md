@@ -1,3 +1,25 @@
+**15/03/2016**
+
+Họp nhóm Giải pháp trình bày lấy ý kiến yêu cầu nghiệp vụ "Dịch vụ công trực tuyến mức 3&4". 
+Thành phần tham gia:
+* FDS:
+  - Lê Phú Cường: cuonglp@fds.vn
+* BISCO:
+  - Hứa Đức Lâm: hdl1702@gmail.com
+  - Nguyễn Thu Thủy: thuy.mmt@gmail.com
+  - Nguyễn Bá Phú: mr.phu@gmail.com
+* VIDAGIS:
+  - Nguyễn Hồng Phương: phuonglh@vidagis.com
+  - Nguyễn Hoàng Tuấn: tuanlh@vidagis.com
+  - Tạ Duy Mạnh: manhtd@vidagis.com
+
+Nội dung:
++ Anh Lê Phú Cường (FDS) trình bày các tình huống về hồ sơ cần khái quát hóa; các khái niệm về DVC
++ Trao đổi thảo luận ví dụ có liên quan đến các tình huống về hồ sơ
++ Thống nhất các thành viên của nhóm đọc tài liệu đến 17/3/2016, sau đó có phân công công việc cụ thể
+
+
+
 **10/03/2016**
 
 Họp nhóm Giải pháp trình bày lấy ý kiến yêu cầu nghiệp vụ "Đăng ký và quản lý tài khoản". 

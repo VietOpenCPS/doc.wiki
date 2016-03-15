@@ -9,24 +9,12 @@ Quá trình phân tích thiết kế theo các bước lập URS -> SRS -> SDD t
 Mọi cập nhật phân tích thiết kế phải đưa lên trang wiki [[ở đây|Phân tích thiết kế phần mềm OpenCPS]]
 
 ####Phát triển phần mềm
-Liên tục phát triển và release bản kiểm thử sau mỗi tuần. Đến ngày 15/05/2016 chốt một bản để release chính thức thành v1.0. Sau đây là tính năng lập kế hoạch cho các release
+Liên tục phát triển trên 5 nhánh của sản phẩm. Hàng tuần nhóm dev thực hiện merge lại các nhánh thành một phiên bản test trên nhánh qa để deploy trên server qa.opencps.vn. Mốc tính năng ra đời cho các mô đun được liệt kê sau đây 
 
 **Release 20160314**
-
-Backend
-- Định nghĩa service.xml cho phần backend của chức năng quản lý danh mục dữ liệu
-- Hoàn thiện các hàm local cho chức năng thêm/sửa/xóa dữ liệu của DictCollection, DictItem
-
-Frontend Admin
-- Chức năng quản lý DictCollection: thêm, sửa, xóa.
-- Chức năng quản lý DictItem: thêm, sửa, xóa.
-- Chức năng tìm kiếm DictItem theo tên và Collection
-
-Frontend View 
-- Chức năng hiển thị DictItem theo phân cấp. Ví dụ combo box cho hiển thị DictItem của địa bàn hành chính Tỉnh, Huyện, Xã.
-- Tính năng hiển thị tìm kiếm AutoField cho DictItem
-- Tính năng hiển thị tree view cho DictItem phân cấp.
-
+* datamgt: API backend
+* datamgt: portlet quản trị với tính năng cơ bản thêm sửa xóa dữ liệu, chưa quản lý theo version
+ 
 **Release 20160321**
 * Tính năng 1
 * Tính năng 2 

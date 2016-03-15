@@ -40,6 +40,7 @@ Entity - employee quản lý danh sách cán bộ công tác trong một cơ qua
 * telNo: số điện thoại cố đinh
 * mobile: số di động
 * email: địa chỉ email
+* workingStatus: 0: đang làm việc, 1: thôi làm việc
 * mappingUserId: ánh xạ 1-1 với tài khoản được cấp trong Liferay
 * hasJobPos: quan hệ n-n với vị trí việc làm trong cơ quan
 * mainJobPosId: vị trí công việc đảm nhiệm chính
@@ -60,6 +61,5 @@ Portlet 2: Xem profile cán bộ (trang frontoffice)
 
 Portlet 3: Tra cứu danh bạ
 * Xem danh bạ cơ quan/phòng ban (danh sách sắp xếp theo cấu trúc phân cấp)
-* Xem danh bạ cán bộ sắp xếp theo tên, tìm kiếm nhanh và nâng cao
+* Xem danh bạ cán bộ sắp xếp theo tên, tìm kiếm nhanh và nâng cao. Chỉ hiện thị danh bạ đối với những người đang còn làm việc
 * Cấu hình lựa chọn phạm vi hiển thị danh bạ (trong một cơ quan)
-

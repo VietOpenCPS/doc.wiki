@@ -13,6 +13,7 @@ Entity - Citizen quản lý danh sách công dân làm thủ tục
 * attachFile: File chứng minh thư đính kèm
 * mappingUserId: ánh xạ 1-1 với tài khoản người dùng Liferay
 * confirmStatus: 0: new; 1: confirmed; 2: approved
+
 Quy trình kích hoạt, thay đổi mật khẩu tài khoản cá nhân dùng theo chuẩn quản lý tài khoản của Liferay. Tất cả tài khoản công dân phải được xác nhận bởi người quản trị trước khi được kích hoạt sử dụng.
 
 Entity - Business quản lý thông tin các tổ chức/doanh nghiệp
@@ -34,6 +35,7 @@ Entity - Business quản lý thông tin các tổ chức/doanh nghiệp
 * mappingOrganizationId: Ánh xạ 1-1 với tổ chức trong Liferay
 * mappingUserId: Ánh xạ 1-1 với tài khoản người dùng trong Liferay
 * confirmStatus: 0: new; 1: confirmed; 2: approved
+
 Quy trình kích hoạt, thay đổi mật khẩu tài khoản tổ chức dùng theo chuẩn quản lý tài khoản của Liferay. Tất cả tài khoản tổ chức phải được xác nhận bởi người quản trị trước khi được kích hoạt sử dụng.
 
 Entity - businessAccount quản lý các tài khoản phụ cấp cho nhân viên trong một doanh nghiệp
@@ -44,6 +46,7 @@ Entity - businessAccount quản lý các tài khoản phụ cấp cho nhân viê
 * email: Địa chỉ email công tác
 * mappingUserId: ánh xạ 1-1 với tài khoản người dùng trong Liferay
 * hasPermissions: Các quyền đặc biệt được cấp cho tài khoản phụ
+
 Quy trình kích hoạt, thay đổi mật khẩu tài khoản tổ chức dùng theo chuẩn quản lý tài khoản của Liferay. Tài khoản phụ được kích hoạt tự động mà không cần xác thực của người quản trị.
 
 Portlet - Đăng kí tài khoản mới

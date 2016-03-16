@@ -379,5 +379,5 @@ Portlet 3: Tra cứu danh bạ
 ![Màn hình danh sách chức danh](https://farm2.staticflickr.com/1711/25729093971_a00374ecc7_b.jpg)
 
 **Thêm danh sách cơ quan**
-![Màn hình danh sách chức danh](https://farm2.staticflickr.com/1669/25798138146_c2824a7497_b.jpg)
+![Màn hình danh sách chức danh](https://farm2.staticflickr.com/1617/25199460993_38b929f993_b.jpg)
 

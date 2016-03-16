@@ -28,6 +28,10 @@
 - Thiết lập và duy trì mối quan hệ hợp tác, chia sẻ và hiệu quả làm việc với những người trong team.
 - Chịu sự điều phối công việc và cam kết chất lượng hoàn thiện sản phẩm đầu ra với Trưởng nhóm.
 - Có trách nhiệm chia sẻ hiểu biết kinh nghiệm của cá nhân với cộng đồng để cùng nhau phát triển.
+- CI & CD:
+  * Tích hợp thành phần phần mềm
+  * Test tự động 
+
 
 **Yêu Cầu Công Việc**
 
@@ -77,9 +81,7 @@ Xây dựng giải pháp monitor hệ thống:
 * Tool
 * Qui trình
 
-CI & CD:
-* Tích hợp thành phần phần mềm
-* Test tự động 
+
 
 **Yêu Cầu Công Việc**
 

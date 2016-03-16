@@ -63,3 +63,15 @@ Portlet 3: Tra cứu danh bạ
 * Xem danh bạ cơ quan/phòng ban (danh sách sắp xếp theo cấu trúc phân cấp)
 * Xem danh bạ cán bộ sắp xếp theo tên, tìm kiếm nhanh và nâng cao. Chỉ hiện thị danh bạ đối với những người đang còn làm việc
 * Cấu hình lựa chọn phạm vi hiển thị danh bạ (trong một cơ quan)
+
+**Màn hình chức năng đề xuất:**
+
+![Màn hình danh sách cán bộ](https://farm2.staticflickr.com/1626/25729094131_2981483f08_b.jpg)
+
+![Màn hình thêm cán bộ](https://farm2.staticflickr.com/1702/25197589793_60cb0dbd62_b.jpg)
+
+![Màn hình danh sách chức danh](https://farm2.staticflickr.com/1711/25729093971_a00374ecc7_b.jpg)
+
+**Thêm danh sách cơ quan**
+![Màn hình danh sách chức danh](https://farm2.staticflickr.com/1669/25798138146_c2824a7497_b.jpg)
+

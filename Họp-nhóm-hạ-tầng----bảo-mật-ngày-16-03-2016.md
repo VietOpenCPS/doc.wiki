@@ -18,15 +18,23 @@
 * Một số vấn đề khác 
 
 <h2>Thảo luận: </h2>  
-**1. CI & CD:** Hiện tại đang thuộc công việc của nhóm hạ tầng & bảo mật, bao gồm:  
- * Tích hợp thành phần phần mềm  
- * Test tự động  
+**1. CI & CD** 
+ * Hiện tại đang thuộc công việc của nhóm hạ tầng & bảo mật, bao gồm:  
+   * Tích hợp thành phần phần mềm  
+   * Test tự động  
+ * Sau khi trao đổi sẽ chuyển công việc CI & CD cho đội kiểm thử và triển khai sản phẩm để đảm bảo đúng vai trò của nhóm.
 
-Sau khi trao đổi sẽ chuyển công việc CI & CD cho đội kiểm thử và triển khai sản phẩm để đảm bảo đúng vai trò của nhóm.
-
-**2. Kế hoạch giai đoạn 1 **  
+**2. Kế hoạch giai đoạn 1**  
 * 2.1 Xây dựng bộ cài đặt Liferay dùng Docker phiên bản v0.01
-  * Mục đích: Tạo bộ cài đặt cho Liferay để chạy trên 01 máy tính, dùng công cụ Docker    
+  * Mục đích: Tạo bộ cài đặt cho Liferay để chạy trên 01 máy tính, dùng công cụ Docker
+  * Công việc:
+    * Tạo dockerfile cho Liferay all-in-one      
+    * Tạo docker image
+    * Upload docker image lên DockerHub
+  * Qui định đặt tên trên DockerHub:
+    * repository: opencps
+    * image name: liferay-all-in-one
+    * tag:   
   * Tân.NV: Xây dựng dockerfile cho Liferay all-in-one: Thứ 4 tuần sau 23/3/2016 sẽ có demo  
 
 

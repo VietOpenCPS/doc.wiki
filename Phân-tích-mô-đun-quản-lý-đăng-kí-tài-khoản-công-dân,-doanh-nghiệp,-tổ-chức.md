@@ -26,6 +26,7 @@ Entity - Business quản lý thông tin các tổ chức/doanh nghiệp
 * businessType: Tham chiếu loại hình tổ chức/doanh nghiệp theo danh mục BUSINESS_TYPE
 * idNumber: Mã số tổ chức/doanh nghiệp
 * businessDomains: Lĩnh vực hoạt động của tổ chức/doanh nghiệp, tham chiếu danh mục BUSINESS_DOMAIN
+* address: Địa chỉ cơ quan
 * cityCode: Mã tỉnh thành, tham chiếu danh mục ADMINISTRATIVE_REGION
 * districtCode: Mã quận huyện, tham chiếu danh mục ADMINISTRATIVE_REGION
 * wardCode: Mã quận huyện, tham chiếu danh mục ADMINISTRATIVE_REGION

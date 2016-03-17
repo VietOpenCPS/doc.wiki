@@ -10,6 +10,7 @@ Entity - workingunit quản lý các cơ quan và đơn vị trực thuôc
 * enName: tên tiếng Anh của đơn vị (optional)
 * govAgencyCode: mã số quản lý nhà nước của cơ quan, tham chiếu danh mục GOVERNMENT_AGENCY
 * parentWorkingUnitId: tham chiếu đơn vị cha
+* sibling: số thứ tự nút trong cây cùng cấp
 * treeIndex: chuỗi index cây thư mục 1, 1.1, 1.1.1,... 
 * address: địa chỉ cơ quan
 * cityCode: mã tỉnh thành, tham chiếu danh mục ADMINISTRATIVE_REGION

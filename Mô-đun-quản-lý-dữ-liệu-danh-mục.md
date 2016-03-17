@@ -11,6 +11,7 @@ Entity: dictcollection – quản lý tên các bộ danh mục dữ liệu
 Các trường
 - collectionCode: Mã duy nhất để phân biệt các bộ dữ liệu được sử dụng, ví dụ: ADMINISTRATIVE_REGION, GOVERNMENT_AGENCY
 - collectionName: Tên bộ dữ liệu
+- description: Mô tả bộ dữ liệu
 
 Entity: dictversion – quản lý các phiên bản phát hành của bộ danh mục 
 - dictCollectionId: mã vật lý của bộ danh mục
@@ -26,7 +27,8 @@ Entity: dictitem – quản lý các mục dữ liệu trong bộ danh mục
 - itemCode:  mã của mục dữ liệu
 - itemName: tên mục dữ liệu (có thể đa ngôn ngữ)
 - parentItemId: mã của mục dữ liệu cha
-- treeIndex: chuỗi sắp xếp cây thư mục: 1; 1.1; 1.2; 1.2.1; 1.2.2; 2; 2.1; 2.2;...
+- sibling: số thứ tự nút trong cây cùng cấp
+- treeIndex: chuỗi sắp xếp cây thư mục: 1; 1.1; 1.2; 1.2.1; 1.2.2; 2; 2.1; 2.2;... (được cập nhật tự động)
 - issueStatus: Trạng thái phát hành: 0: drafting (đang biên tập); 1: inuse (đang được sử dụng chính thức); 2: exprired (đã hết hạn sử dụng);
 
 API:

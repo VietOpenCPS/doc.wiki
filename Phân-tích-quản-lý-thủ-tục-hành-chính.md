@@ -1,28 +1,28 @@
 ####Các entity dữ liệu
 
-Entity - procinfo quản lý danh sách các thủ tục hành chính (dịch vụ công cấp độ 2)
-* procNo: Số hiệu thủ tục
-* procName: Tên đầy đủ thủ tục
+Entity - serviceinfo quản lý danh sách các thủ tục hành chính (dịch vụ công cấp độ 2)
+* serviceNo: Số hiệu thủ tục
+* serviceName: Tên đầy đủ thủ tục
 * shortName: Tên ngắn gọn của thủ tục
-* procProcess: Mô tả trình tự thực hiện
-* procMethod: Mô tả cách thức thực hiện
-* procDossier: Mô tả thành phần, số lượng hồ sơ
-* procCondition: Mô tả điều kiện thực hiện
-* procDuration: Mô tả thời hạn giải quyết hồ sơ
-* procActors: Mô tả đối tượng thực hiện
-* procResults: Mô tả kết quả thực hiện
-* procRecords: Mô tả văn bản pháp lý
-* procFee: Mô tả lệ phí thủ tục
-* procInstructions: Mô tả, yêu cầu hướng dẫn thêm
+* serviceProcess: Mô tả trình tự thực hiện
+* serviceMethod: Mô tả cách thức thực hiện
+* serviceDossier: Mô tả thành phần, số lượng hồ sơ
+* serviceCondition: Mô tả điều kiện thực hiện
+* serviceDuration: Mô tả thời hạn giải quyết hồ sơ
+* serviceActors: Mô tả đối tượng thực hiện
+* serviceResults: Mô tả kết quả thực hiện
+* serviceRecords: Mô tả văn bản pháp lý
+* serviceFee: Mô tả lệ phí thủ tục
+* serviceInstructions: Mô tả, yêu cầu hướng dẫn thêm
 * administrationCode: Phân nhóm tổ chức hành chính, tham chiếu danh mục PROC_ADMINISTRATION
 * administrationIndex: Mã index tương ứng với adminstrationCode được chọn
 * domainCode: Phân nhóm nghiệp vụ thủ tục hành chính, tham chiếu danh mục PROC_DOMAIN
 * domainIndex: Mã index tương ứng với domainCode được chọn    
 * activeStatus: 0: private, 1: public, 2: outdate
-* hasProcFiles: Các mẫu đơn, tờ khai của thủ tục hành chính
-* onlineService: Đường dẫn URL thực hiện dịch vụ công cấp 3,4
+* hasTemplateFiles: Các mẫu đơn, tờ khai của thủ tục hành chính
+* onlineUrl: Đường dẫn URL thực hiện dịch vụ công cấp 3,4
  
-Entity - procfile quản lý các mẫu đơn, tờ khai trong thủ tục hành chính
+Entity - templatefile quản lý các mẫu đơn, tờ khai trong thủ tục hành chính
 * fileName: Tên mẫu đơn, tờ khai
 * fileNo: Kí hiệu mẫu đơn, tờ khai
 * fileEntryId: tham chiếu tệp dữ liệu lưu trong thư viện tài liệu

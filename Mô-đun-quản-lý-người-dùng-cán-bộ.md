@@ -3,7 +3,7 @@ Quản lý cơ cấu tổ chức trong cơ quan nhà nước bao gồm các thô
 * Các vị trí, chức danh việc làm trực thuộc mỗi đơn vị
 * Cán bộ đảm nhiệm cho mỗi chức danh vị trí việc làm của đơn vị
 
-Các entity dữ liệu
+####Các entity dữ liệu
 
 Entity - workingunit quản lý các cơ quan và đơn vị trực thuôc
 * name: tên đơn vị

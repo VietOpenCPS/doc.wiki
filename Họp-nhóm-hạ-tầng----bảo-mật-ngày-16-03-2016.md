@@ -48,10 +48,6 @@
     * Hải: phụ trách chính
     * Năng Thắng: tham gia thực hiện
 
-**3. Một số vấn đề khác**  
-* Yêu cầu các nhóm tham gia phát triển sản phẩm phải cử người tham gia vào các buổi họp của đội hạ tầng, bảo mật.  
-* Ví dụ: Những người làm về Liferay chỉ biết là chạy trên môi trường java nhưng không biết là chạy trên bản mấy? Có tương thích nhau hay không?  
-
 **3. Testbed cho hạ tầng**  
 * Netnam cung cấp hạ tầng hay là đội nào tài trợ?  
 * Yêu cầu cấu hình?  
@@ -64,7 +60,7 @@
       * IP public  
       * SSH access  
       * Băng thông: 4Mbps QT, 100Mbps nội địa  
- * Thử nghiệm giải pháp scale Life:  
+ * Thử nghiệm giải pháp scale Liferay:  
    * Hạ tầng: 3VPS, cấu hình:  
       * 8GB RAM  
       * 4vCPU  
@@ -74,31 +70,20 @@
       * SSH access  
       * Băng thông: 4Mbps QT, 100Mbps nội địa  
 
-
-**5. Ưu tiên làm cái gì trước, ai làm những cái gì?**  
-* Cách 1: Xây dựng quy trình triển khai hệ thống OpenCPS: Có thể dùng luôn Docker, tạo ra một sản phẩm trước.  
-* Cách 2: So sánh đặc điểm một số cách triển khai khác nhau: Docker, vagrant, scripts  
-
-Có nên áp dụng công nghệ mới như sử dụng Ansible? -> Nếu sử dụng ansible thì có thể phải thay đổi văn hóa của doanh nghiệp
-
-* Cuối cùng, chốt lại:  
-  * Sẽ sử dụng Docker, viết Docker-file cho việc đóng gói sản phẩm.  
-  * Public image lên Repository của Docker để mọi người có thể lấy về sử dụng.  
-  * Bàn về quy tắc đặt tên  
-
-**6. Phần deploy:**  
-* _https://github.com/VietOpenCPS_ 
-* Tạo thư mục con tên là gì? Tạm thời sẽ đặt tên là Liferay  
-
-**7. Giải pháp scale hệ thống:**  
-* Requirement kiến trúc ứng dụng, yêu cầu tải  
-* Liferay cluster: Kiến trúc phần mềm có hỗ trợ cho việc cluster không?  
-* Yêu cầu đội phần mềm pubic kiến trúc phần mềm.  
-* Tham khảo: https://www.dev.liferay.com/web/guest/discover/deployment/-/knowledge_base/6-2/liferay-clustering  
-
-**8. Phân công:**  
-
-* Mr.Thắng + Mr.Hải: Xây dựng kiến trúc Liferay cluster  
-
-**9. Vấn đề mời thêm cộng đồng Việt Openstack, Docker Hà Nội tham gia**  
-* Sẽ mời thêm cộng đồng bên ngoài tham gia dự án OpenCPS  
+**4. Một số vấn đề khác**  
+  * Yêu cầu các nhóm tham gia phát triển sản phẩm phải cử người tham gia vào các buổi họp của đội hạ tầng, bảo mật. Ví dụ: Những người làm về Liferay chỉ biết là chạy trên môi trường java nhưng không biết là chạy trên bản mấy? Có tương thích nhau hay không?  
+  * Ưu tiên làm cái gì trước, ai làm những cái gì?**  
+   * Cách 1: Xây dựng quy trình triển khai hệ thống OpenCPS: Có thể dùng luôn Docker, tạo ra một sản phẩm trước.  
+   * Cách 2: So sánh đặc điểm một số cách triển khai khác nhau: Docker, vagrant, scripts. Sau đó lựa chọn công nghệ để triển khai hạ tầng  
+  * Có nên áp dụng công nghệ mới như sử dụng Ansible? 
+    * Ansible là công cụ hỗ trợ việc automate các công việc deploy hạ tầng. Nên áp dụng những công cụ như thế này. Tuy nhiên, giai đoạn đầu sẽ làm thủ công trước, sau đó cải tiến tiếp tục để có thể tự động hóa tối đa
+  * Phần deploy:  
+   * Đưa lên repository: https://github.com/VietOpenCPS/deploy 
+   * Tạo các thư mục con tương ứng từng platform: ví dụ liferay dành cho Liferay, nukeviet dành cho NukeViet vv
+  * Giải pháp scale hệ thống:**  
+   * Requirement kiến trúc ứng dụng, yêu cầu tải  => Cần tham gia của đội phát triển
+   * Liferay cluster: Kiến trúc phần mềm có hỗ trợ cho việc cluster không? => Cần có ý kiến của đội phát triển 
+   * Yêu cầu đội phần mềm pubic kiến trúc phần mềm.   
+   * Tham khảo: https://www.dev.liferay.com/web/guest/discover/deployment/-/knowledge_base/6-2/liferay-clustering  
+  * Vấn đề mời thêm cộng đồng Việt Openstack, Docker Hà Nội tham gia  
+     * Sẽ mời thêm cộng đồng bên ngoài tham gia dự án OpenCPS: anh Trương Anh Tuấn sẽ trao đổi với các leader của community và thông báo lại   

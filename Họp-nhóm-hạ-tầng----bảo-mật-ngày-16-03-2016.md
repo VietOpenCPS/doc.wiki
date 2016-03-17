@@ -34,9 +34,21 @@
   * Qui định đặt tên trên DockerHub:
     * repository: opencps
     * image name: liferay-all-in-one
-    * tag:   
-  * Tân.NV: Xây dựng dockerfile cho Liferay all-in-one: Thứ 4 tuần sau 23/3/2016 sẽ có demo  
-
+    * tag: 0.01   
+  * Phân công:
+    * Tân.NV: Xây dựng Docker image. Thứ 4 tuần sau 23/3/2016 sẽ có demo  
+* 2.2 Xây dựng giải pháp scalability cho Liferay
+  * Mục đích: Tạo bộ cài đặt cho Liferay để chạy trên 01 máy tính, dùng công cụ Docker
+  * Công việc:
+    * Tạo dockerfile cho Liferay all-in-one      
+    * Tạo docker image
+    * Upload docker image lên DockerHub
+  * Qui định đặt tên trên DockerHub:
+    * repository: opencps
+    * image name: liferay-all-in-one
+    * tag: 0.01   
+  * Phân công:
+    * Tân.NV: Xây dựng Docker image. Thứ 4 tuần sau 23/3/2016 sẽ có demo  
 
 **3. Thiếu các bên liên quan họp**  
 * Yêu cầu các nhóm tham gia phát triển sản phẩm phải cử người tham gia vào các buổi họp của đội hạ tầng, bảo mật.  

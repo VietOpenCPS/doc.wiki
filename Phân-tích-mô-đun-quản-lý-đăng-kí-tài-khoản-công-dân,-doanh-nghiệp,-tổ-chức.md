@@ -33,7 +33,7 @@ Entity - Business quản lý thông tin các tổ chức/doanh nghiệp
 * telNo: Số điện thoại liên lạc
 * email: Email cơ quan
 * representativeName: Tên người đại diện pháp luật
-* representativeRole: Tên người đại diện pháp luật
+* representativeRole: Chức vụ người đại diện pháp luật
 * attachFile: File đăng kí đính kèm
 * mappingOrganizationId: Ánh xạ 1-1 với tổ chức trong Liferay
 * mappingUserId: Ánh xạ 1-1 với tài khoản người dùng trong Liferay

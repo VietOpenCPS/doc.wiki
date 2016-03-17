@@ -38,23 +38,21 @@
   * Phân công:
     * Tân.NV: Xây dựng Docker image. Thứ 4 tuần sau 23/3/2016 sẽ có demo  
 * 2.2 Xây dựng giải pháp scalability cho Liferay
-  * Mục đích: Tạo bộ cài đặt cho Liferay để chạy trên 01 máy tính, dùng công cụ Docker
+  * Mục đích: Xây dựng giải pháp đảm bảo khả năng mở rộng & sẵn sàng cao cho Liferay
   * Công việc:
-    * Tạo dockerfile cho Liferay all-in-one      
-    * Tạo docker image
-    * Upload docker image lên DockerHub
-  * Qui định đặt tên trên DockerHub:
-    * repository: opencps
-    * image name: liferay-all-in-one
-    * tag: 0.01   
+    * Xây dựng yêu cầu hệ thống, các tiêu chí
+    * Thiết kế sơ bộ giải pháp
+    * Thử nghiệm giải pháp
+    * Tài liệu, công cụ đưa lên Github của OpenCPS
   * Phân công:
-    * Tân.NV: Xây dựng Docker image. Thứ 4 tuần sau 23/3/2016 sẽ có demo  
+    * Hải: phụ trách chính
+    * Năng Thắng: tham gia thực hiện
 
-**3. Thiếu các bên liên quan họp**  
+**3. Một số vấn đề khác**  
 * Yêu cầu các nhóm tham gia phát triển sản phẩm phải cử người tham gia vào các buổi họp của đội hạ tầng, bảo mật.  
 * Ví dụ: Những người làm về Liferay chỉ biết là chạy trên môi trường java nhưng không biết là chạy trên bản mấy? Có tương thích nhau hay không?  
 
-**4. Hạ tầng ở đâu**  
+**3. Testbed cho hạ tầng**  
 * Netnam cung cấp hạ tầng hay là đội nào tài trợ?  
 * Yêu cầu cấu hình?  
  * Thử nghiệm Docker:  

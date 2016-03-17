@@ -5,7 +5,7 @@ Quản lý dữ liệu danh mục một cách tổng quát với các đặc đi
 - Có thể tìm kiếm thông tin theo mã mục hoặc tên mục, theo cấu trúc cha-con
 - Danh mục được quản lý theo phiên bản có ngày hiệu lực được áp dụng
 
-Các entity dữ liệu
+####Các entity dữ liệu
 
 Entity: dictcollection – quản lý tên các bộ danh mục dữ liệu
 Các trường
@@ -36,7 +36,7 @@ API:
 - Tìm kiếm các mục con và cháu chắt của một mục dữ liệu
 - Tìm kiếm các mục dữ liệu theo tên trong một bộ danh mục
 
-Portlet 1 - Quản lý danh mục có version (trang control pannel)
+####Portlet - ID 1 - Quản lý danh mục có version (dùng cho control pannel)
 - Xem/thêm/sửa/xóa một bộ danh mục
 - Tạo một bản dự thảo cho danh mục
 - Biên tập dữ liệu dự thảo, thêm/sửa/xóa các mục dữ liệu cho bộ danh mục dự thảo

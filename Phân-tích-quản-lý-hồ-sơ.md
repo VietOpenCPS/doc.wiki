@@ -60,7 +60,7 @@ Entity dossierfile quản lý các giấy tờ trong một hồ sơ
 * formData: Dữ liệu form online (chỉ áp dụng giấy tờ đơn)
 * fileEntryId: attach file lưu trong CSDL (áp dụng cho giấy đơn và giấy khác)
 * dossierFileType: 0: bản điện tử, 1: bản chính, 2: bản sao, 3 bản photo 
-* removed: Cờ đánh dấu giấy tờ này đã bị xóa, không còn sử dụng
+* removed: Cờ đánh dấu giấy tờ này đã bị xóa, không còn sử dụng (lưu lại để xem vết sửa đổi)
 
 ####Portlet - ID 11: Quản lý cấu hình dịch vụ công
 * Xem/thêm/sửa/xóa thành phần hồ sơ (giao diện tương tự quản lý cây thư mục)

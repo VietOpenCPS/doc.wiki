@@ -1,3 +1,5 @@
+####Các entity dữ liệu
+
 Entity - Citizen quản lý danh sách công dân làm thủ tục
 * uuid: số định danh duy nhất dùng để xác nhận qua email
 * fullName: Họ và tên đầy đủ
@@ -49,36 +51,36 @@ Entity - businessAccount quản lý các tài khoản phụ cấp cho nhân viê
 
 Quy trình kích hoạt, thay đổi mật khẩu tài khoản tổ chức dùng theo chuẩn quản lý tài khoản của Liferay. Tài khoản phụ được kích hoạt tự động mà không cần xác thực của người quản trị.
 
-Portlet 1 - Đăng kí tài khoản mới (trang frontoffice)
+####Portlet - ID 5: Đăng kí tài khoản mới (trang frontoffice)
 * Nhập các thông tin đăng kí tài khoản cho công dân
 * Nhập các thông tin đăng kí tài khoản cho tổ chức/doanh nghiệp
 * Báo lỗi nếu thông tin không đủ, không phù hợp, trùng tài khoản
 * Gửi email và thông báo thực hiện xác nhận qua địa chỉ email đăng kí
-* Xác nhận tài khoản thông qua địa chỉ url, tạo tài khoản Liferay mới
+* Xác nhận tài khoản thông qua địa chỉ url, tạo tài khoản Liferay mới nếu được xác nhận
 * Gửi email thông báo tài khoản được tạo với mật khẩu ban đầu và thông báo chờ xác thực
 * Cấu hình các trường thông tin template để gửi trong email 
 
-Portlet 2 - Xem profile công dân/doanh nghiệp (trang frontoffice)
+####Portlet - ID 6: Xem profile công dân/doanh nghiệp (trang frontoffice)
 * Xem profile của công dân/doanh nghiệp
 * Cập nhật thông tin liên hệ công dân và doanh nghiệp
 * Thay đổi mật khẩu
 * Cập nhật/thay đổi thông tin các tài khoản phụ của doanh nghiệp
 
-Portlet 3 - Đăng nhập hệ thống (trang frontoffice và backoffice)
+####Portlet - ID 7: Đăng nhập hệ thống (trang frontoffice và backoffice)
 * Kiểm tra đăng nhập lần đầu yêu cầu đổi mật khẩu
 * Redirect trang web về đúng đối tượng người dùng (4 nhóm đối tượng: Employee, Citizen, Business, Other)
 * Cấu hình địa chỉ trang web để redirect cho 4 nhóm đối tượng
 * Thông báo lỗi nếu tài khoản công dân, doanh nghiệp chưa được xác nhận (approved)
 * Yêu cầu gửi email để thực hiện reset lại mật khẩu (do bị quên)
 
-Portlet 4 - Quản lý tài khoản (trang backoffice)
+####Portlet - ID 8: Quản lý tài khoản (trang backoffice)
 * Dashboard tổng quát về tài khoản: số tài khoản công dân/doanh nghiệp đã đăng kí, số tài khoản đang chờ xác nhận,...
 * Xem danh sách tài khoản công dân: lọc theo trạng thái, tìm kiếm theo email, tên công dân
 * Xem thông tin chi tiết tài khoản công dân
 * Xem danh sách tài khoản doanh nghiệp: lọc theo trạng thái, tìm kiếm theo email, tên công dân
 * Xem thông tin chi tiết tài khoản doanh nghiệp
 * Xác nhận tài khoản đã được confirmed và gửi email thông báo kết quả xác thực
-* Reset lại password của một tài khoản và gửi email
+* Reset lại password của một tài khoản và gửi email thông báo
 * Dọn dẹp các tài khoản đăng kí mới mà không được xác thực hoặc không được confirm quá lâu ngày
 * Khóa/mở tài khoản đang được sử dụng (trạng thái active hoặc deactive của tài khoản Liferay)
 * Cấu hình các trường thông tin template để gửi trong email 

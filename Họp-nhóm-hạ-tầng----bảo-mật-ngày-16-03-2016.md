@@ -5,33 +5,38 @@
 
 **Các thành viên tham gia:**  
 * Mr. Lê Anh Tuấn (Netnam)  
-* Mr. Nguyễn Thanh Hải (NN)  
-* Nguyễn Văn Tân (NN)  
+* Mr. Nguyễn Thanh Hải (Netnam)  
+* Nguyễn Văn Tân (Netnam)  
 * Mr. Trương Anh Tuấn (iWay)  
 * Mr. Nguyễn Năng Thắng (iWay)  
 * Mr.Vũ Thảo (Vinades)  
 
 **Nội dung chính:**  
 * Làm rõ lại nội dung công việc của nhóm  
-* Kế hoạch làm gì trước, làm gì sau  
-* Xây dựng giải pháp đảm bảo sẵn sàng hệ thống  
-* Xây dựng giải pháp đảm bảo an ninh, bảo mật cho OpenCPS  
-* Xây dựng giải pháp monitor hệ thống  
-* Trao đổi một số nền tảng  
-* Trao đổi dựng testbed  
+* Kế hoạch giai đoạn 1  
+* Trao đổi về yêu cầu testbed cho phần hạ tầng & bảo mật
+* Một số vấn đề khác 
 
 <h2>Thảo luận: </h2>  
 **1. CI & CD:** Hiện tại đang thuộc công việc của nhóm hạ tầng & bảo mật, bao gồm:  
-* Tích hợp thành phần phần mềm  
-* Test tự động  
+ * Tích hợp thành phần phần mềm  
+ * Test tự động  
 
-_Sau khi trao đổi thì sẽ đưa quy trình CI & CD cho đội kiểm thử và triển khai sản phẩm_  
-_Đội Hạ tầng chỉ triển khai bước cuối_
+Sau khi trao đổi sẽ chuyển công việc CI & CD cho đội kiểm thử và triển khai sản phẩm để đảm bảo đúng vai trò của nhóm.
 
-**2. Xây dựng hệ thống demo**  
-* Quy trình cài đặt trên Cloud, ảo hóa  
-* Sử dụng các tools: Docker images, scripts, …  
-* _Mục đích:_  
+**2. Kế hoạch giai đoạn 1 **  
+* 2.1 Xây dựng bộ cài đặt Liferay dùng Docker phiên bản v0.01
+  * Mục đích: Tạo bộ cài đặt cho Liferay để chạy trên 01 máy tính, dùng công cụ Docker    
+  * Tân.NV: Xây dựng dockerfile cho Liferay all-in-one: Thứ 4 tuần sau 23/3/2016 sẽ có demo  
+
+
+**3. Thiếu các bên liên quan họp**  
+* Yêu cầu các nhóm tham gia phát triển sản phẩm phải cử người tham gia vào các buổi họp của đội hạ tầng, bảo mật.  
+* Ví dụ: Những người làm về Liferay chỉ biết là chạy trên môi trường java nhưng không biết là chạy trên bản mấy? Có tương thích nhau hay không?  
+
+**4. Hạ tầng ở đâu**  
+* Netnam cung cấp hạ tầng hay là đội nào tài trợ?  
+* Yêu cầu cấu hình?  
  * Thử nghiệm Docker:  
    * Hạ tầng:  1VPS, cấu hình:  
       * 8GB RAM 
@@ -41,7 +46,6 @@ _Đội Hạ tầng chỉ triển khai bước cuối_
       * IP public  
       * SSH access  
       * Băng thông: 4Mbps QT, 100Mbps nội địa  
-
  * Thử nghiệm giải pháp scale Life:  
    * Hạ tầng: 3VPS, cấu hình:  
       * 8GB RAM  
@@ -52,13 +56,6 @@ _Đội Hạ tầng chỉ triển khai bước cuối_
       * SSH access  
       * Băng thông: 4Mbps QT, 100Mbps nội địa  
 
-**3. Thiếu các bên liên quan họp**  
-* Yêu cầu các nhóm tham gia phát triển sản phẩm phải cử người tham gia vào các buổi họp của đội hạ tầng, bảo mật.  
-* Ví dụ: Những người làm về Liferay chỉ biết là chạy trên môi trường java nhưng không biết là chạy trên bản mấy? Có tương thích nhau hay không?  
-
-**4. Hạ tầng ở đâu**  
-* Netnam cung cấp hạ tầng hay là đội nào tài trợ?  
-* Yêu cầu cấu hình?  
 
 **5. Ưu tiên làm cái gì trước, ai làm những cái gì?**  
 * Cách 1: Xây dựng quy trình triển khai hệ thống OpenCPS: Có thể dùng luôn Docker, tạo ra một sản phẩm trước.  
@@ -82,7 +79,7 @@ Có nên áp dụng công nghệ mới như sử dụng Ansible? -> Nếu sử d
 * Tham khảo: https://www.dev.liferay.com/web/guest/discover/deployment/-/knowledge_base/6-2/liferay-clustering  
 
 **8. Phân công:**  
-* Tân.NV: Xây dựng dockerfile cho Liferay all-in-one: Thứ 4 tuần sau 23/3/2016 sẽ có demo  
+
 * Mr.Thắng + Mr.Hải: Xây dựng kiến trúc Liferay cluster  
 
 **9. Vấn đề mời thêm cộng đồng Việt Openstack, Docker Hà Nội tham gia**  

@@ -60,12 +60,12 @@ Link 1
 Màn hình 2: tbd
 Link 2  
 
-#####Portlet - ID 3: Xem profile cán bộ (trang frontoffice)
+####Portlet - ID 3: Xem profile cán bộ (trang frontoffice)
 * Xem thông tin đăng kí của cán bộ
 * Cập nhật thông tin liên lạc của cán bộ
 * Thay đổi mật khẩu cá nhân
 
-#####Portlet - ID 4: Tra cứu danh bạ
+####Portlet - ID 4: Tra cứu danh bạ
 * Xem danh bạ cơ quan/phòng ban (danh sách sắp xếp theo cấu trúc phân cấp)
 * Xem danh bạ cán bộ sắp xếp theo tên, tìm kiếm nhanh và nâng cao. Chỉ hiện thị danh bạ đối với những người đang còn làm việc
 * Cấu hình lựa chọn phạm vi hiển thị danh bạ (trong một cơ quan)

@@ -1,5 +1,5 @@
 **16/03/2016**  
-Buổi họp đầu tiên của nhóm hạ tang + bảo mật. Thảo luận về nội dung công việc của nhóm, kế hoạch xây dựng giải pháp đảm bảo tính sẵn sàng cao, đảm bảo an ninh, bảo mật cho hệ thống. ( [xem chi tiết tại đây](https://github.com/VietOpenCPS/doc/wiki/Note-meeting-h%E1%BB%8Dp-nh%C3%B3m-h%E1%BA%A1-t%E1%BA%A7ng---b%E1%BA%A3o-m%E1%BA%ADt-ng%C3%A0y-16-03-2016) )
+Buổi họp đầu tiên của nhóm hạ tang + bảo mật. Thảo luận về nội dung công việc của nhóm, kế hoạch xây dựng giải pháp đảm bảo tính sẵn sàng cao, đảm bảo an ninh, bảo mật cho hệ thống. ( [xem chi tiết tại đây](https://github.com/VietOpenCPS/doc/wiki/H%E1%BB%8Dp-nh%C3%B3m-h%E1%BA%A1-t%E1%BA%A7ng----b%E1%BA%A3o-m%E1%BA%ADt-ng%C3%A0y-16-03-2016 )
 
 **15/03/2016**
 

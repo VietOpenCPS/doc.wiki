@@ -71,7 +71,8 @@ Có nên áp dụng công nghệ mới như sử dụng Ansible? -> Nếu sử d
   * Public image lên Repository của Docker để mọi người có thể lấy về sử dụng.  
   * Bàn về quy tắc đặt tên  
 
-**6. Phần deploy: https://github.com/VietOpenCPS**  
+**6. Phần deploy:**  
+* _https://github.com/VietOpenCPS_ 
 * Tạo thư mục con tên là gì? Tạm thời sẽ đặt tên là Liferay  
 
 **7. Giải pháp scale hệ thống:**  

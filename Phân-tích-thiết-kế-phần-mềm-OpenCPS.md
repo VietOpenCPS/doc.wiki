@@ -11,7 +11,7 @@
 * [[Mô tả SRS|Phân tích mô đun quản lý đăng kí tài khoản công dân, doanh nghiệp, tổ chức]]
 * [[Mô tả SDD|Thiết kế mô đun quản lý đăng kí tài khoản công dân, doanh nghiệp, tổ chức]] 
 
-####Mô đun quản lý thủ tục hành chính (dịch vụ công cấp 2) - proceduremgt
+####Mô đun quản lý thủ tục hành chính (dịch vụ công cấp 2) - servicemgt
 * [[Mô tả URS|Mô đun quản lý thủ tục hành chính]]
 * [[Mô tả SRS|Phân tích quản lý thủ tục hành chính]] 
 * [[Mô tả SDD|Thiết kế quản lý thủ tục hành chính]] 

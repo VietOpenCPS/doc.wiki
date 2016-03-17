@@ -11,10 +11,14 @@
 * [[Mô tả SRS|Phân tích mô đun quản lý đăng kí tài khoản công dân, doanh nghiệp, tổ chức]]
 * [[Mô tả SDD|Thiết kế mô đun quản lý đăng kí tài khoản công dân, doanh nghiệp, tổ chức]] 
 
-####Mô đun quản lý thủ tục hành chính - dossiermgt
+####Mô đun quản lý thủ tục hành chính (dịch vụ công cấp 2) - proceduremgt
+* [[Mô tả URS|Mô đun quản lý thủ tục hành chính]]
+* [[Mô tả SRS|Phân tích quản lý thủ tục hành chính]] 
+* [[Mô tả SDD|Thiết kế quản lý thủ tục hành chính]] 
 
-####Mô đun quản lý dịch vụ công cấp 3 - processmgt
-* [[Mô tả SRS|Mô đun quản lý dịch vụ công cấp 3]]
-* [[Mô tả SDD|Thiết kế quản lý dịch vụ công cấp 3]] 
+####Mô đun quản lý hồ sơ (dịch vụ công cấp 3) - dossiermgt
+* [[Mô tả URS|Mô đun quản lý dịch vụ công cấp 3]]
+* [[Mô tả SRS|Phân tích quản lý hồ sơ]] 
+* [[Mô tả SDD|Thiết kế quản lý hồ sơ]] 
 
 

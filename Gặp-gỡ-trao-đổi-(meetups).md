@@ -1,3 +1,6 @@
+**16/03/2016**  
+Buổi họp đầu tiên của nhóm hạ tang + bảo mật. Thảo luận về nội dung công việc của nhóm, kế hoạch xây dựng giải pháp đảm bảo tính sẵn sàng cao, đảm bảo an ninh, bảo mật cho hệ thống. ( [xem chi tiết tại đây](https://github.com/VietOpenCPS/doc/wiki/Note-meeting-h%E1%BB%8Dp-nh%C3%B3m-h%E1%BA%A1-t%E1%BA%A7ng---b%E1%BA%A3o-m%E1%BA%ADt-ng%C3%A0y-16-03-2016) )
+
 **15/03/2016**
 
 **Họp nhóm phát triển core**
@@ -67,5 +70,3 @@ Thảo luận về kiến trúc OpenCPS, cách thức tổ chức dự án và p
 **22/02/2016**  
 Khởi động dự án với commit đầu tiên. Thảo luận và hướng dẫn sử dụng công cụ cộng tác phát triển dự án phần mềm trên github. Các thành viên tự nghiên cứu, lập repo cá nhân để làm quen với github. `tuanta` lập trang wiki đặc tả [[nguyên tắc quản lý kho code OpenCPS trên Github]]. `khoahp` lập trang wiki [[hướng dẫn phát triển phần mềm]] cho các thành viên và [[quy tắc viết mã OpenCPS]].  
 
-**16/03/2016**  
-Buổi họp đầu tiên của nhóm hạ tang + bảo mật. Thảo luận về nội dung công việc của nhóm, kế hoạch xây dựng giải pháp đảm bảo tính sẵn sàng cao, đảm bảo an ninh, bảo mật cho hệ thống. ( [xem chi tiết tại đây](https://github.com/VietOpenCPS/doc/wiki/Note-meeting-h%E1%BB%8Dp-nh%C3%B3m-h%E1%BA%A1-t%E1%BA%A7ng---b%E1%BA%A3o-m%E1%BA%ADt-ng%C3%A0y-16-03-2016) )

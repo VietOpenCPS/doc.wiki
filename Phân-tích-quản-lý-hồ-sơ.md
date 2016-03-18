@@ -1,4 +1,4 @@
-Tạo form động bằng alpacajs: http://www.alpacajs.org/
+Tạo form động bằng alpacajs: http://www.alpacajs.org/  
 Dữ liệu form được lưu theo định dạng của json
 
 ####Các entity dữ liệu

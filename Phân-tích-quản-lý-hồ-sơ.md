@@ -3,27 +3,33 @@ Dữ liệu form được lưu theo định dạng của json
 
 ####Các entity dữ liệu
 
-Entity - dossierpart quản lý cấu trúc thành phần hồ sơ
+Entity - dossiertemplate quản lý các mẫu hồ sơ dùng cho thủ tục hành chính
+* templateNo: Số hiệu quản lý mẫu hồ sơ
+* templateName: Tên mẫu hồ sơ tạo ra
+* description: Mô tả hướng dẫn sử dụng mẫu hồ sơ
+
+Entity - dossierpart quản lý cấu trúc thành phần của mẫu hồ sơ
+* dossierTemplateId: Tham chiếu mẫu hồ sơ chứa thành phần
 * partName: Tên hiển thị của thành phần hồ sơ
 * partTip: Mô tả hướng dẫn cho thành phần hồ sơ
 * partType: Kiểu thành phần 1: một loại giấy, 2: giấy tờ khác, 3: danh sách tùy chọn, 4: hồ sơ con  
-* parentId: Thuộc nhóm thành phần hồ sơ nào. 
-* sibling: Số thứ tự thành phần nằm trong nhánh
+* parentId: Thành phần hồ sơ cha. 
+* sibling: Số thứ tự sắp xếp thành phần
 * treeIndex: Mã index sắp xếp thành phần hồ sơ trong cây thư mục
-* formName: Form trực tuyến được upload vào hệ thống cho dịch vụ công cấp 3 (chỉ áp dụng thành phần kiểu 1)
+* formScript: Mã nguồn tạo form trực tuyến theo alpacajs để khai báo đơn (chỉ áp dụng thành phần kiểu 1)
 * required: Cờ đánh dấu thành phần phải được kiểm tra có dữ liệu hợp lệ khi submit hồ sơ
-* templateFileId: Mẫu đơn, tờ khai cho thành phân hồ sơ loại 1
+* templateFileId: Mẫu đơn, tờ khai cho thành phân hồ sơ loại 1 (mẫu download về được)
 
 Entity - serviceconfig quản lý cấu hình dịch vụ công thực hiện trong cơ quan nhà nước
 * serviceInfoId: Tham chiếu thủ tục hành chính
-* dossierPartId: Tham chiếu thành phần hồ sơ gốc (không có thành phần cha)
+* dossierTemplateId: Tham chiếu mẫu hồ sơ 
 * govAgencyCode: Mã cơ quan thực hiện thủ tục hành chính
 * govAgencyName: Tên cơ quan thực hiện thủ tục
 
 Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
 * organizationId: Ánh xạ tới tổ chức tạo ra hồ sơ (trường audit)
 * serviceInfoId: Tham chiếu thủ tục hành chính           
-* dossierPartId: Tham chiếu thành phần hồ sơ
+* dossierTemplateId: Tham chiếu mẫu hồ sơ sử dụng
 * govAgencyCode: Mã cơ quan thực hiện thủ tục hành chính    
 * govAgencyName: Tên cơ quan thực hiện thủ tục
 * govAgencyId: Mã organizationId trong Liferay ánh xạ tổ chức thực hiện thủ tục   

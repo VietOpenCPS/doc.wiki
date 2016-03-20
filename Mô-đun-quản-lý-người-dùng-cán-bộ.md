@@ -8,7 +8,7 @@ Quản lý cơ cấu tổ chức trong cơ quan nhà nước bao gồm các thô
 Entity - workingunit quản lý các cơ quan và đơn vị trực thuôc
 * name: tên đơn vị
 * enName: tên tiếng Anh của đơn vị (optional)
-* govAgencyCode: mã số quản lý nhà nước của cơ quan, tham chiếu danh mục GOVERNMENT_AGENCY
+* govAgencyCode: mã số quản lý nhà nước của cơ quan
 * parentWorkingUnitId: tham chiếu đơn vị cha
 * sibling: số thứ tự nút trong cây cùng cấp
 * treeIndex: chuỗi index cây thư mục 1, 1.1, 1.1.1,... 
@@ -21,6 +21,7 @@ Entity - workingunit quản lý các cơ quan và đơn vị trực thuôc
 * email: email cơ quan
 * website: địa chỉ trang web cơ quan
 * isEmployer: là cấp cơ quan có ủy quyền quản lý các cán bộ
+* managerWorkingUnitId: tham chiếu cơ quan quản lý cán bộ gần nhất. Là chính nó nếu là cơ quan quản lý cán bộ 
 * mappingOrganisationId: ánh xạ 1-1 với tổ chức trong Liferay 
 
 Entity - jobpos quản lý các vị trí việc làm trong cơ quan có quản lý cán bộ
@@ -55,11 +56,7 @@ Entity - employee quản lý danh sách cán bộ công tác trong một cơ qua
 * Cấp tài khoản, reset mật khẩu truy cập cho cán bộ
 * Gửi email thông báo tài khoản được mở, người dùng cần phải confirm để kích hoạt nó 
 
-Màn hình 1: tbd  
-Link 1
-
-Màn hình 2: tbd
-Link 2  
+Xem màn hình thiết kế giao diện [tại đây](https://github.com/VietOpenCPS/doc/blob/master/SRS/usermgt.pdf)
 
 ####Portlet - ID 3: Xem profile cán bộ (trang frontoffice)
 * Xem thông tin đăng kí của cán bộ

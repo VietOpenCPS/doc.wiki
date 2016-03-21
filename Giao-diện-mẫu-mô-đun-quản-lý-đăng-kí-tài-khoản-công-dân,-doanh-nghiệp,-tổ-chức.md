@@ -98,23 +98,19 @@ Giao diện mẫu mô đun quản lý đăng kí tài khoản công dân, doanh 
 <ul><li>Phân quyền tài khoản cán bộ</li>
 <ul>![Phân quyền tài khoản cán bộ](https://farm2.staticflickr.com/1599/25952092445_dbfe51b054_b.jpg)</ul>
 <ul>Mô tả:
-<ul><li>Từ màn hình quản lý tài khoản của doanh nghiệp, tổ chức có thể sửa thông tin tài khoản phụ;</li></ul>
-<ul><li>Nhập thông tin cần sửa, trường có dấu * là trường bắt buộc nhập;</li></ul> 
-<ul><li>Trường “Tỉnh, thành phố” và “Email” không được sửa;</li></ul>
+<ul><li>Phân quyền cho một hoặc nhiều tài khoản cán bộ;</li></ul>
 <ul><li>Sau khi nhập xong các thông tin, chọn “Lưu” để lưu thông tin đã sửa đổi.</li></ul></ul></ul>
 <ul><li>Ủy quyền tài khoản cán bộ khác</li>
 <ul>![Ủy quyền tài khoản cán bộ khác](https://farm2.staticflickr.com/1527/25952092025_000e8caf0b_b.jpg)</ul>
 <ul>Mô tả:
-<ul><li>Từ màn hình quản lý tài khoản của doanh nghiệp, tổ chức có thể sửa thông tin tài khoản phụ;</li></ul>
-<ul><li>Nhập thông tin cần sửa, trường có dấu * là trường bắt buộc nhập;</li></ul> 
-<ul><li>Trường “Tỉnh, thành phố” và “Email” không được sửa;</li></ul>
-<ul><li>Sau khi nhập xong các thông tin, chọn “Lưu” để lưu thông tin đã sửa đổi.</li></ul></ul></ul>
+<ul><li>Ủy quyền tài khoản khác theo thời gian;</li></ul>
+<ul><li>Ủy quyền tài khoản khác theo nhóm quyền, quyền;</li></ul> 
+<ul><li>Ủy quyền tài khoản khác theo nhóm thủ tục hành chính, thủ tục hành chính;</li></ul>
+<ul><li>Chọn “Ủy quyền” để lưu thông tin ủy quyền.</li></ul></ul></ul>
 <ul><li>Yêu cầu thêm quyền</li>
 <ul>![Yêu cầu thêm quyền](https://farm2.staticflickr.com/1648/25926170866_3d837f4e43_b.jpg)</ul>
 <ul>Mô tả:
-<ul><li>Từ màn hình quản lý tài khoản của doanh nghiệp, tổ chức có thể sửa thông tin tài khoản phụ;</li></ul>
-<ul><li>Nhập thông tin cần sửa, trường có dấu * là trường bắt buộc nhập;</li></ul> 
-<ul><li>Trường “Tỉnh, thành phố” và “Email” không được sửa;</li></ul>
-<ul><li>Sau khi nhập xong các thông tin, chọn “Lưu” để lưu thông tin đã sửa đổi.</li></ul></ul></ul>
+<ul><li>Yêu cầu thêm quyền;</li></ul>
+<ul><li>Chọn “Gửi yêu cầu” để gửi yêu cầu thêm quyền.</li></ul></ul></ul>
 
 [Xem chi tiết tại đây](https://github.com/VietOpenCPS/doc/blob/master/URS/OpenCPS_URS_%C4%90%C4%83ng%20k%C3%BD%20v%C3%A0%20qu%E1%BA%A3n%20l%C3%BD%20t%C3%A0i%20kho%E1%BA%A3n.20160311.odt)

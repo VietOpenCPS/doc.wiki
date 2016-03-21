@@ -57,22 +57,6 @@ Nhóm chức năng Quản lý tài khoản bao gồm:
 <ul><li>Mở khóa tài khoản phụ</li></ul>
 <ul><li>Xóa tài khoản phụ</li></ul>
 <ul><li>Báo cáo hồ sơ theo tài khoản phụ</li></ul>
-- Quản lý giấy tờ riêng của tài khoản chính
-<ul><li>Xem danh sách giấy tờ riêng</li></ul>
-<ul><li>Tìm kiếm giấy tờ riêng</li></ul>
-<ul><li>Xem chi tiết giấy tờ riêng</li></ul>
-<ul><li>Tạo giấy tờ riêng (upload, phân quyền cho tài khoản phụ)</li></ul>
-<ul><li>Xóa giấy tờ riêng</li></ul>
-<ul><li>Cập nhật thông tin giấy tờ riêng (upload, phân quyền cho tài khoản phụ)</li></ul>
-<ul><li>Báo cáo sử dụng giấy tờ riêng</li></ul>
-- Quản lý giấy tờ riêng của tài khoản phụ
-<ul><li>Xem danh sách giấy tờ riêng của tài khoản phụ</li></ul>
-<ul><li>Tìm kiếm giấy tờ riêng của tài khoản phụ</li></ul>
-<ul><li>Xem chi tiết giấy tờ riêng của tài khoản phụ</li></ul>
-<ul><li>Tạo giấy tờ riêng của tài khoản phụ</li></ul>
-<ul><li>Xóa giấy tờ riêng của tài khoản phụ</li></ul>
-<ul><li>Cập nhật thông tin giấy tờ riêng của tài khoản phụ</li></ul>
-<ul><li>Báo cáo sử dụng giấy tờ riêng của tài khoản phụ</li></ul>
 - Quản lý kết quả thủ tục hành chính
 <ul><li>Xem danh sách kết quả thủ tục hành chính</li></ul>
 <ul><li>Tìm kiếm kết quả thủ tục hành chính</li></ul>

@@ -67,49 +67,48 @@ Giao diện mẫu mô đun quản lý đăng kí tài khoản công dân, doanh 
 - Giao diện dành cho cán bộ
 <ul><li>Cán bộ xác thực tài khoản người làm thủ tục</li>
 <ul>![Cán bộ xác thực tài khoản người làm thủ tục](https://farm2.staticflickr.com/1464/25857126051_b9441aff50_b.jpg)</ul>
-<ul>Mô tả:
-<ul><li>Từ màn hình quản lý tài khoản của doanh nghiệp, tổ chức có thể sửa thông tin tài khoản phụ;</li></ul>
-<ul><li>Nhập thông tin cần sửa, trường có dấu * là trường bắt buộc nhập;</li></ul> 
-<ul><li>Trường “Tỉnh, thành phố” và “Email” không được sửa;</li></ul>
-<ul><li>Sau khi nhập xong các thông tin, chọn “Lưu” để lưu thông tin đã sửa đổi.</li></ul></ul>
+<ul>Mô tả: Cán bộ
+<ul><li>Tìm kiếm các tài khoản người làm thủ tục đăng ký;</li></ul>
+<ul><li>Xác thực một hoặc nhiều tài khoản người làm thủ tục;</li></ul>
+<ul><li>Khóa/mở khóa một hoặc nhiều tài khoản người làm thủ tục.</li></ul></ul>
 </ul>
 <ul><li>Tạo tài khoản cán bộ</li>
 <ul>![Tạo tài khoản cán bộ](https://farm2.staticflickr.com/1617/25859811201_ce62abc053_b.jpg)</ul>
 <ul>Mô tả:
-<ul><li>Từ màn hình quản lý tài khoản của doanh nghiệp, tổ chức có thể sửa thông tin tài khoản phụ;</li></ul>
-<ul><li>Nhập thông tin cần sửa, trường có dấu * là trường bắt buộc nhập;</li></ul> 
-<ul><li>Trường “Tỉnh, thành phố” và “Email” không được sửa;</li></ul>
-<ul><li>Sau khi nhập xong các thông tin, chọn “Lưu” để lưu thông tin đã sửa đổi.</li></ul></ul></ul>
+<ul><li>Nhập thông tin tài khoản cán bộ;</li></ul>
+<ul><li>Trường có dấu * là trường bắt buộc nhập;</li></ul> 
+<ul><li>Phân quyền tài khoản cán bộ;</li></ul>
+<ul><li>Chọn “Tạo tài khoản” để lưu thông tin tài khoản cán bộ.</li></ul></ul></ul>
 <ul><li>Quản lý tài khoản cán bộ</li>
 <ul>![Quản lý tài khoản cán bộ](https://farm2.staticflickr.com/1630/25954881615_8980f0a9b5_z.jpg)</ul>
 <ul>Mô tả:
-<ul><li>Từ màn hình quản lý tài khoản của doanh nghiệp, tổ chức có thể sửa thông tin tài khoản phụ;</li></ul>
-<ul><li>Nhập thông tin cần sửa, trường có dấu * là trường bắt buộc nhập;</li></ul> 
-<ul><li>Trường “Tỉnh, thành phố” và “Email” không được sửa;</li></ul>
+<ul><li>Sửa thông tin tài khoản cán bộ;</li></ul>
+<ul><li>Cán bộ yêu cầu được phân thêm quyền;</li></ul> 
+<ul><li>Khi chọn “Yêu cầu thêm quyền” sẽ hiển thị phần nhập lý do bên dưới nút “Yêu cầu thêm quyền” để xác nhận;</li></ul>
 <ul><li>Sau khi nhập xong các thông tin, chọn “Lưu” để lưu thông tin đã sửa đổi.</li></ul></ul></ul>
 <ul><li>Xem danh sách tài khoản cán bộ</li>
-<ul>![Cập nhật thông tin tài khoản phụ](https://farm2.staticflickr.com/1609/25951954375_63a4d2131d_b.jpg)</ul>
+<ul>![Xem danh sách tài khoản cán bộ](https://farm2.staticflickr.com/1609/25951954375_63a4d2131d_b.jpg)</ul>
 <ul>Mô tả:
 <ul><li>Từ màn hình quản lý tài khoản của doanh nghiệp, tổ chức có thể sửa thông tin tài khoản phụ;</li></ul>
 <ul><li>Nhập thông tin cần sửa, trường có dấu * là trường bắt buộc nhập;</li></ul> 
 <ul><li>Trường “Tỉnh, thành phố” và “Email” không được sửa;</li></ul>
 <ul><li>Sau khi nhập xong các thông tin, chọn “Lưu” để lưu thông tin đã sửa đổi.</li></ul></ul></ul>
 <ul><li>Phân quyền tài khoản cán bộ</li>
-<ul>![Cập nhật thông tin tài khoản phụ](https://farm2.staticflickr.com/1609/25951954375_63a4d2131d_b.jpg)</ul>
+<ul>![Phân quyền tài khoản cán bộ](https://farm2.staticflickr.com/1609/25951954375_63a4d2131d_b.jpg)</ul>
 <ul>Mô tả:
 <ul><li>Từ màn hình quản lý tài khoản của doanh nghiệp, tổ chức có thể sửa thông tin tài khoản phụ;</li></ul>
 <ul><li>Nhập thông tin cần sửa, trường có dấu * là trường bắt buộc nhập;</li></ul> 
 <ul><li>Trường “Tỉnh, thành phố” và “Email” không được sửa;</li></ul>
 <ul><li>Sau khi nhập xong các thông tin, chọn “Lưu” để lưu thông tin đã sửa đổi.</li></ul></ul></ul>
 <ul><li>Ủy quyền tài khoản cán bộ khác</li>
-<ul>![Cập nhật thông tin tài khoản phụ](https://farm2.staticflickr.com/1609/25951954375_63a4d2131d_b.jpg)</ul>
+<ul>![Ủy quyền tài khoản cán bộ khác](https://farm2.staticflickr.com/1609/25951954375_63a4d2131d_b.jpg)</ul>
 <ul>Mô tả:
 <ul><li>Từ màn hình quản lý tài khoản của doanh nghiệp, tổ chức có thể sửa thông tin tài khoản phụ;</li></ul>
 <ul><li>Nhập thông tin cần sửa, trường có dấu * là trường bắt buộc nhập;</li></ul> 
 <ul><li>Trường “Tỉnh, thành phố” và “Email” không được sửa;</li></ul>
 <ul><li>Sau khi nhập xong các thông tin, chọn “Lưu” để lưu thông tin đã sửa đổi.</li></ul></ul></ul>
 <ul><li>Yêu cầu thêm quyền</li>
-<ul>![Cập nhật thông tin tài khoản phụ](https://farm2.staticflickr.com/1609/25951954375_63a4d2131d_b.jpg)</ul>
+<ul>![Yêu cầu thêm quyền](https://farm2.staticflickr.com/1609/25951954375_63a4d2131d_b.jpg)</ul>
 <ul>Mô tả:
 <ul><li>Từ màn hình quản lý tài khoản của doanh nghiệp, tổ chức có thể sửa thông tin tài khoản phụ;</li></ul>
 <ul><li>Nhập thông tin cần sửa, trường có dấu * là trường bắt buộc nhập;</li></ul> 

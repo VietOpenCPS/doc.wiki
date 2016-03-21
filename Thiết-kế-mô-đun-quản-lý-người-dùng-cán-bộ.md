@@ -177,7 +177,7 @@
 
     <?xml version="1.0"?>
 
-    <model-hints>
+<model-hints>
 	<hint-collection name="TEXTAREA">
 		<hint name="display-height">105</hint>
 		<hint name="display-width">500</hint>
@@ -246,15 +246,23 @@
 		<field name="createDate" type="Date" />
 		<field name="modifiedDate" type="Date" />
 		<field name="workingUnitId" type="long" />
-		<field name="employeeNo" type="String" />
-		<field name="fullName" type="String" >
+		<field name="employeeNo" type="String">
+			<hint name="max-length">100</hint>
+		</field>
+		<field name="fullName" type="String">
 			<hint name="max-length">255</hint>
 		</field>
 		<field name="gender" type="int" />
 		<field name="birthdate" type="Date" />
-		<field name="telNo" type="String" />
-		<field name="mobile" type="String" />
-		<field name="email" type="String" />
+		<field name="telNo" type="String">
+			<hint name="max-length">100</hint>
+		</field>
+		<field name="mobile" type="String">
+			<hint name="max-length">100</hint>
+		</field>
+		<field name="email" type="String">
+			<hint name="max-length">255</hint>
+		</field>
 		<field name="workingStatus" type="int" />
 		<field name="mainJobPosId" type="long" />
 	</model>
@@ -265,10 +273,10 @@
 		<field name="userId" type="long" />
 		<field name="createDate" type="Date" />
 		<field name="modifiedDate" type="Date" />
-		<field name="title" type="String" >
+		<field name="title" type="String">
 			<hint name="max-length">255</hint>
 		</field>
-		<field name="description" type="String" >
+		<field name="description" type="String">
 			<hint-collection name="TEXTAREA" />
 		</field>
 		<field name="workingUnitId" type="long" />
@@ -283,7 +291,7 @@
 		<field name="userId" type="long" />
 		<field name="createDate" type="Date" />
 		<field name="modifiedDate" type="Date" />
-		<field name="name" type="String" >
+		<field name="name" type="String">
 			<hint name="max-length">255</hint>
 		</field>
 		<field name="enName" type="String">
@@ -292,18 +300,28 @@
 		<field name="govAgencyCode" type="String" />
 		<field name="parentWorkingUnitId" type="long" />
 		<field name="treeIndex" type="String" />
-		<field name="address" type="String" />
+		<field name="address" type="String">
+			<hint name="max-length">500</hint>
+		</field>
 		<field name="cityCode" type="String" />
 		<field name="districtCode" type="String" />
 		<field name="wardCode" type="String" />
-		<field name="telNo" type="String" />
-		<field name="faxNo" type="String" />
-		<field name="email" type="String" />
-		<field name="website" type="String" />
+		<field name="telNo" type="String">
+			<hint name="max-length">100</hint>
+		</field>
+		<field name="faxNo" type="String">
+			<hint name="max-length">100</hint>
+		</field>
+		<field name="email" type="String">
+			<hint name="max-length">255</hint>
+		</field>
+		<field name="website" type="String">
+			<hint name="max-length">1000</hint>
+		</field>
 		<field name="isEmployer" type="boolean" />
 		<field name="mappingOrganisationId" type="long" />
 	</model>
-    </model-hints>
+</model-hints>
 
 **Màn hình chức năng đề xuất:**
 

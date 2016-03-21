@@ -9,7 +9,7 @@
 ####Mô đun quản lý đăng kí tài khoản công dân, doanh nghiệp, tổ chức - accountmgt
 * [[Mô tả URS|Mô đun quản lý đăng kí tài khoản công dân, doanh nghiệp, tổ chức]]
 * [[Mô tả SRS|Phân tích mô đun quản lý đăng kí tài khoản công dân, doanh nghiệp, tổ chức]]
-* [[Giao diện mẫu|Phân tích mô đun quản lý đăng kí tài khoản công dân, doanh nghiệp, tổ chức]]
+* [[Giao diện mẫu|Giao diện mẫu mô đun quản lý đăng kí tài khoản công dân, doanh nghiệp, tổ chức]]
 * [[Mô tả SDD|Thiết kế mô đun quản lý đăng kí tài khoản công dân, doanh nghiệp, tổ chức]] 
 
 ####Mô đun quản lý thủ tục hành chính (dịch vụ công cấp 2) - servicemgt
@@ -20,7 +20,7 @@
 ####Mô đun quản lý hồ sơ (dịch vụ công cấp 3) - dossiermgt
 * [[Mô tả URS|Mô đun quản lý dịch vụ công cấp 3]]
 * [[Mô tả SRS|Phân tích quản lý hồ sơ]] 
-* [[Giao diện mẫu|Phân tích quản lý hồ sơ]]
+* [[Giao diện mẫu|Giao diện mẫu quản lý hồ sơ]]
 * [[Mô tả SDD|Thiết kế quản lý hồ sơ]] 
 
 

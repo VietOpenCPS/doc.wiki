@@ -85,5 +85,9 @@ Nhóm chức năng dành cho cán bộ:
 - Ghi nhận trạng thái thụ lý hồ sơ
 - Quản lý tiến trình thụ lý hồ sơ
 - Quản lý kết quả trả giải quyết thủ tục hành chính
+<ul><li>Xem danh sách kết quả thủ tục hành chính</li></ul>
+<ul><li>Tìm kiếm kết quả thủ tục hành chính</li></ul>
+<ul><li>Xem chi tiết kết quả xử lý thủ tục hành chính</li></ul>
+<ul><li>Báo cáo kết quả thủ tục hành chính</li></ul>
 
 [Chi tiết xem tại đây](https://github.com/VietOpenCPS/doc/blob/master/URS/OpenCPS_URS_D%E1%BB%8Bch%20v%E1%BB%A5%20c%C3%B4ng%20m%E1%BB%A9c%20%C4%91%E1%BB%99%203%2C4.20160311.odt)

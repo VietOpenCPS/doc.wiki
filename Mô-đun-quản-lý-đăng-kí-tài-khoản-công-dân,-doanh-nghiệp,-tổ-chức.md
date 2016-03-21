@@ -47,6 +47,38 @@ Nhóm chức năng Quản lý tài khoản bao gồm:
 - Cập nhật thông tin tài khoản
 - Đổi mật khẩu
 - Quản lý và cấp phát tài khoản phụ
+<ul><li>Tạo tài khoản phụ</li></ul>
+<ul><li>Xem danh sách tài khoản phụ</li></ul>
+<ul><li>Tìm kiếm tài khoản phụ</li></ul>
+<ul><li>Xem thông tin tài khoản phụ</li></ul>
+<ul><li>Phân quyền tài khoản phụ (về thủ tục, thời hạn)</li></ul>
+<ul><li>Cập nhật thông tin tài khoản phụ</li></ul>
+<ul><li>Khóa tài khoản phụ</li></ul>
+<ul><li>Mở khóa tài khoản phụ</li></ul>
+<ul><li>Xóa tài khoản phụ</li></ul>
+<ul><li>Báo cáo hồ sơ theo tài khoản phụ</li></ul>
+- Quản lý giấy tờ riêng của tài khoản chính
+<ul><li>Xem danh sách giấy tờ riêng</li></ul>
+<ul><li>Tìm kiếm giấy tờ riêng</li></ul>
+<ul><li>Xem chi tiết giấy tờ riêng</li></ul>
+<ul><li>Tạo giấy tờ riêng (upload, phân quyền cho tài khoản phụ)</li></ul>
+<ul><li>Xóa giấy tờ riêng</li></ul>
+<ul><li>Cập nhật thông tin giấy tờ riêng (upload, phân quyền cho tài khoản phụ)</li></ul>
+<ul><li>Báo cáo sử dụng giấy tờ riêng</li></ul>
+- Quản lý giấy tờ riêng của tài khoản phụ
+<ul><li>Xem danh sách giấy tờ riêng của tài khoản phụ</li></ul>
+<ul><li>Tìm kiếm giấy tờ riêng của tài khoản phụ</li></ul>
+<ul><li>Xem chi tiết giấy tờ riêng của tài khoản phụ</li></ul>
+<ul><li>Tạo giấy tờ riêng của tài khoản phụ</li></ul>
+<ul><li>Xóa giấy tờ riêng của tài khoản phụ</li></ul>
+<ul><li>Cập nhật thông tin giấy tờ riêng của tài khoản phụ</li></ul>
+<ul><li>Báo cáo sử dụng giấy tờ riêng của tài khoản phụ</li></ul>
+- Quản lý kết quả thủ tục hành chính
+<ul><li>Xem danh sách kết quả thủ tục hành chính</li></ul>
+<ul><li>Tìm kiếm kết quả thủ tục hành chính</li></ul>
+<ul><li>Xem chi tiết kết quả xử lý thủ tục hành chính</li></ul>
+<ul><li>Báo cáo kết quả thủ tục hành chính</li></ul>
+- Báo cáo hồ sơ theo các tài khoản (tài khoản nào liên quan hồ sơ nào)
 
 [Xem chi tiết tại đây](https://github.com/VietOpenCPS/doc/blob/master/URS/OpenCPS_URS_%C4%90%C4%83ng%20k%C3%BD%20v%C3%A0%20qu%E1%BA%A3n%20l%C3%BD%20t%C3%A0i%20kho%E1%BA%A3n.20160311.odt)
     

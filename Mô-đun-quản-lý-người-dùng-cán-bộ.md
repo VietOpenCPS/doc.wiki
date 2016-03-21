@@ -57,7 +57,7 @@ Entity - employee quản lý danh sách cán bộ công tác trong một cơ qua
 * Gửi email thông báo tài khoản được mở, người dùng cần phải confirm để kích hoạt nó 
 
 Download yêu cầu giao diện [tại đây](https://github.com/VietOpenCPS/doc/blob/master/SRS/usermgt)
-![Màn hình xem danh sách cơ quan đơn vị](https://github.com/VietOpenCPS/doc/blob/master/SRS/usermgt/usermgtworkingunitlist.png)
+[Màn hình xem danh sách cơ quan đơn vị](https://github.com/VietOpenCPS/doc/blob/master/SRS/usermgt/usermgtworkingunitlist.png)
 ![Màn hình xem/sửa thông tin cơ bản của cơ quan đơn vị](https://github.com/VietOpenCPS/doc/blob/master/SRS/usermgt/usermgtworkingunitoverview.png)
 ![Màn hình xem/sửa thông tin liên hệ của cơ quan đơn vị](https://github.com/VietOpenCPS/doc/blob/master/SRS/usermgt/usermgtworkingunitcontact.png)
 ![Màn hình xem danh sách chức vụ tại cơ quan đơn vị](https://github.com/VietOpenCPS/doc/blob/master/SRS/usermgt/usermgtjobposlist.png)

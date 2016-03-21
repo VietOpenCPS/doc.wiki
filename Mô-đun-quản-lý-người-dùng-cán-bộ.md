@@ -56,12 +56,24 @@ Entity - employee quản lý danh sách cán bộ công tác trong một cơ qua
 * Cấp tài khoản, reset mật khẩu truy cập cho cán bộ
 * Gửi email thông báo tài khoản được mở, người dùng cần phải confirm để kích hoạt nó 
 
-Xem màn hình thiết kế giao diện [tại đây](https://github.com/VietOpenCPS/doc/blob/master/SRS/usermgt.pdf)
+Download yêu cầu giao diện [tại đây](https://github.com/VietOpenCPS/doc/blob/master/SRS/usermgt)
+![Màn hình xem danh sách cơ quan đơn vị](https://github.com/VietOpenCPS/doc/blob/master/SRS/usermgt/usermgtworkingunitlist.png)
+![Màn hình xem/sửa thông tin cơ bản của cơ quan đơn vị](https://github.com/VietOpenCPS/doc/blob/master/SRS/usermgt/usermgtworkingunitoverview.png)
+![Màn hình xem/sửa thông tin liên hệ của cơ quan đơn vị](https://github.com/VietOpenCPS/doc/blob/master/SRS/usermgt/usermgtworkingunitcontact.png)
+![Màn hình xem danh sách chức vụ tại cơ quan đơn vị](https://github.com/VietOpenCPS/doc/blob/master/SRS/usermgt/usermgtjobposlist.png)
+![Màn hình xem/sửa thông tin cơ bản chức vụ](https://github.com/VietOpenCPS/doc/blob/master/SRS/usermgt/usermgtjobposoverview.png)
+![Màn hình xem/sửa thông tin phân quyền của chức vụ](https://github.com/VietOpenCPS/doc/blob/master/SRS/usermgt/usermgtjobpospermission.png)
+![Màn hình xem danh sách cán bộ](https://github.com/VietOpenCPS/doc/blob/master/SRS/usermgt/usermgtemployeelist.png)
+![Màn hình xem/sửa thông tin cơ bản của cán bộ](https://github.com/VietOpenCPS/doc/blob/master/SRS/usermgt/usermgtemployeeoverview.png)
+![Màn hình xem/sửa chức vụ của cán bộ](https://github.com/VietOpenCPS/doc/blob/master/SRS/usermgt/usermgtemployeejobpos.png)
+![Màn hình quản lý thông tin tài khoản cán bộ](https://github.com/VietOpenCPS/doc/blob/master/SRS/usermgt/usermgtemployeeaccount.png)
 
 ####Portlet - ID 3: Xem profile cán bộ (trang frontoffice)
 * Xem thông tin đăng kí của cán bộ
 * Cập nhật thông tin liên lạc của cán bộ
 * Thay đổi mật khẩu cá nhân
+
+![Màn hình xem profile của cán bộ (phần tài khoản)](https://github.com/VietOpenCPS/doc/blob/master/SRS/usermgt/usermgtemployeeprofile.png)
 
 ####Portlet - ID 4: Tra cứu danh bạ
 * Xem danh bạ cơ quan/phòng ban (danh sách sắp xếp theo cấu trúc phân cấp)

@@ -11,7 +11,6 @@ Nhóm chức năng dành cho người làm thủ tục:
 - Rút hồ sơ
 - Bổ sung hồ sơ
 - Nhận kết quả 
-
 Nhóm chức năng dành cho cán bộ:
 - Quản lý hồ sơ (quản lý phiên bản giấy tờ)
 - Luân chuyển theo quy trình đã được định nghĩa sẵn (quy trình động)

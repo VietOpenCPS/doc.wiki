@@ -58,6 +58,15 @@ Nhóm chức năng dành cho người làm thủ tục:
 <ul><li> Gửi nhiều thành phần hồ sơ riêng</li></ul>
 <ul><li> Xem tiến trình gửi hồ sơ, thành phần hồ sơ</li></ul>
 - Xem trạng thái thụ lý hồ sơ
+<ul><li>Xem danh sách hồ sơ đang hoàn thiện</li></ul>
+<ul><li>Xem danh sách hồ sơ đang xử lý</li></ul>
+<ul><li>Xem danh sách hồ sơ yêu cầu bổ sung</li></ul>
+<ul><li>Xem danh sách hồ sơ chưa thanh toán </li></ul>
+<ul><li>Xem danh sách hồ sơ đã thanh toán </li></ul>
+<ul><li>Xem danh sách hồ sơ đã trả kết quả</li></ul>
+<ul><li>Xem danh sách đề nghị thay đổi kết quả</li></ul>
+<ul><li>Xem danh sách hồ sơ đã rút</li></ul>
+<ul><li>Xem danh sách hồ sơ bị từ chối</li></ul>
 - Rút hồ sơ
 - Bổ sung hồ sơ
 - Nhận kết quả 

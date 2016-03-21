@@ -1,5 +1,7 @@
 ####Các entity dữ liệu
 
+![ABC](https://flic.kr/p/EzFfqX][img]https://farm2.staticflickr.com/1608/25322659463_a3a87830f3_h.jpg)
+
 Entity - serviceinfo quản lý danh sách các thủ tục hành chính (dịch vụ công cấp độ 2)
 * serviceNo: Số hiệu thủ tục
 * serviceName: Tên đầy đủ thủ tục

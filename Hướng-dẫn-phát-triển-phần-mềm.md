@@ -1,5 +1,5 @@
 Dưới đây là quy tắc cho việc tham gia phát triển vào cộng đồng OpenCPS
-###1. Môi trường và công cụ phát triển phát triển
+###1. Môi trường và công cụ phát triển
 OpenCPS là một dự án được phát triển trên nền mã nguồn mở Liferay Portal. Các công cụ cần thiết cho việc phát triển bao gồm:
 - Liferay Plugin SDK - Là bộ Plugin cho phát triển Liferay. [Tải về](https://sourceforge.net/projects/lportal/files/Liferay%20Portal/6.2.5%20GA6/liferay-plugins-sdk-6.2-ce-ga6-20160112152609836.zip/download) | [Link 2](http://4share.vn/f/5165666668646465/liferay-plugins-sdk-6.2.zip)
 - Bản Bundle with Tomcat - Là server chạy Liferay Portal tích hợp trong webserver Tomcat. [Tải về] (https://sourceforge.net/projects/lportal/files/Liferay%20Portal/6.2.5%20GA6/liferay-portal-tomcat-6.2-ce-ga6-20160112152609836.zip/download) | [Link 2] (http://4share.vn/f/221615151b171715/liferay-portal-tomcat-6.2-ce-ga6-20160112152609836.zip)

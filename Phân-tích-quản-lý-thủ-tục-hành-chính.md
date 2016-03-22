@@ -1,7 +1,5 @@
 ####Các entity dữ liệu
 
-![ABC](https://flic.kr/p/EzFfqX][img]https://farm2.staticflickr.com/1608/25322659463_a3a87830f3_h.jpg)
-
 Entity - serviceinfo quản lý danh sách các thủ tục hành chính (dịch vụ công cấp độ 2)
 * serviceNo: Số hiệu thủ tục
 * serviceName: Tên đầy đủ thủ tục
@@ -16,9 +14,9 @@ Entity - serviceinfo quản lý danh sách các thủ tục hành chính (dịch
 * serviceRecords: Mô tả văn bản pháp lý
 * serviceFee: Mô tả lệ phí thủ tục
 * serviceInstructions: Mô tả, yêu cầu hướng dẫn thêm
-* administrationCode: Phân nhóm tổ chức hành chính, tham chiếu danh mục PROC_ADMINISTRATION
+* administrationCode: Phân nhóm tổ chức hành chính, tham chiếu danh mục SERVICE_ADMINISTRATION
 * administrationIndex: Mã index tương ứng với adminstrationCode được chọn
-* domainCode: Phân nhóm nghiệp vụ thủ tục hành chính, tham chiếu danh mục PROC_DOMAIN
+* domainCode: Phân nhóm nghiệp vụ thủ tục hành chính, tham chiếu danh mục SERVICE_DOMAIN
 * domainIndex: Mã index tương ứng với domainCode được chọn    
 * activeStatus: 0: private, 1: public, 2: outdate
 * hasTemplateFiles: Các mẫu đơn, tờ khai của thủ tục hành chính

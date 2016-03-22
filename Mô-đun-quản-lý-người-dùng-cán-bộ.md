@@ -93,3 +93,8 @@ Download yêu cầu giao diện [tại đây](https://github.com/VietOpenCPS/doc
 * Cấu hình lựa chọn phạm vi hiển thị danh bạ (trong một cơ quan)
 
 
+* Màn hình tra cứu danh bạ tổ chức
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/usermgt/usermgtworkingunitdirectory.png)
+* Màn hình tra cứu danh bạ cán bộ
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/usermgt/usermgtemployeedirectory.png)
+

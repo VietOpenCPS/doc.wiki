@@ -1,0 +1,96 @@
+Danh sách giao diện mẫu mô đun quản lý đăng kí tài khoản công dân, doanh nghiệp, tổ chức:
+- Giao diện dành cho người làm thủ tục
+<ul><li>Xem danh sách thủ tục hành chính</li></ul>
+<ul><li>Chuẩn bị hồ sơ nhóm 1</li></ul>
+<ul><li>Chuẩn bị hồ sơ nhóm 2</li></ul>
+<ul><li>Chuẩn bị hồ sơ nhóm 3</li></ul> 
+<ul><li>Chuẩn bị hồ sơ nhóm 4</li></ul>
+<ul><li>Danh sách hồ sơ đang hoàn thiện</li></ul>
+<ul><li>Danh sách hồ sơ đang xử lý</li></ul> 
+<ul><li>Danh sách hồ sơ yêu cầu bổ sung</li></ul>
+<ul><li>Danh sách hồ sơ đã trả kết quả</li></ul>
+<ul><li>Danh sách hồ sơ đề nghị thay đổi kết quả</li></ul> 
+<ul><li>Danh sách hồ sơ đã rút</li></ul>
+<ul><li>Danh sách hồ sơ bị từ chối</li></ul>
+<ul><li>Xem chi tiết hồ sơ đang xử lý</li></ul> 
+<ul><li>Xem chi tiết hồ sơ yêu cầu bổ sung</li></ul>
+<ul><li>Xem chi tiết hồ sơ đã trả kết quả</li></ul>
+<ul><li>Xem chi tiết hồ sơ đề nghị thay đổi kết quả</li></ul> 
+<ul><li>Xem chi tiết hồ sơ bị từ chối</li></ul>
+<ul><li>Xem chi tiết hồ sơ đã rút</li></ul>
+<ul><li>Danh sách giấy tờ riêng – Tài khoản chính</li></ul>
+<ul><li>Xem chi tiết giấy tờ riêng – Tài khoản chính</li></ul> 
+<ul><li>Danh sách giấy tờ riêng – Tài khoản phụ</li></ul>
+<ul><li>Xem chi tiết giấy tờ riêng – Tài khoản phụ</li></ul>
+<ul><li>Danh sách kết quả xử lý</li></ul> 
+<ul><li>Xem chi tiết kết quả xử lý</li></ul>
+- Giao diện dành cho cán bộ
+<ul><li>Xem danh sách thủ tục hành chính</li></ul>
+<ul><li>Tìm kiếm cơ bản hồ sơ chờ xử lý</li></ul>
+<ul><li>Xem chi tiết hồ sơ</li></ul>
+<ul><li>Xem thành phần hồ sơ nộp</li></ul>
+<ul><li>Xem thành phần hồ sơ trả kết quả</li></ul>
+<ul><li>Xem tiến trình xử lý</li></ul>
+<ul><li>Xem tiến trình thanh toán</li></ul>
+<ul><li>Xem chi tiết từng tiến trình</li></ul>
+
+Giao diện mẫu mô đun quản lý đăng kí tài khoản công dân, doanh nghiệp, tổ chức:
+- Giao diện dành cho người làm thủ tục
+<ul><li>Xem danh sách thủ tục hành chính</li>
+<ul>![Xem danh sách thủ tục hành chính](https://farm2.staticflickr.com/1454/25343726704_c63c7b3c4c_q.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Xem danh sách thủ tục hành chính.</li></ul></ul>
+</ul>
+<ul><li>Chuẩn bị hồ sơ nhóm 1</li>
+<ul>![Chuẩn bị hồ sơ nhóm 1](https://farm2.staticflickr.com/1671/25857001341_1601c73d42_z.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Chuẩn bị hồ sơ nhóm 1.</li></ul></ul>
+</ul>
+<ul><li>Chuẩn bị hồ sơ nhóm 2</li>
+<ul>![Chuẩn bị hồ sơ nhóm 2](https://farm2.staticflickr.com/1576/25926050976_34e8db9104_z.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Chuẩn bị hồ sơ nhóm 2.</li></ul></ul>
+</ul>
+<ul><li>Chuẩn bị hồ sơ nhóm 3</li>
+<ul>![Chuẩn bị hồ sơ nhóm 3](https://farm2.staticflickr.com/1540/25857009221_b51b161129_z.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Chuẩn bị hồ sơ nhóm 3.</li></ul></ul>
+</ul>
+<ul><li>Chuẩn bị hồ sơ nhóm 4</li>
+<ul>![Chuẩn bị hồ sơ nhóm 4](https://farm2.staticflickr.com/1698/25881467111_d4a09f4534_z.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Chuẩn bị hồ sơ nhóm 4.</li></ul></ul>
+</ul>
+<ul><li>Danh sách hồ sơ đang hoàn thiện</li></ul>
+<ul><li>Danh sách hồ sơ đang xử lý</li></ul> 
+<ul><li>Danh sách hồ sơ yêu cầu bổ sung</li></ul>
+<ul><li>Danh sách hồ sơ đã trả kết quả</li></ul>
+<ul><li>Danh sách hồ sơ đề nghị thay đổi kết quả</li></ul> 
+<ul><li>Danh sách hồ sơ đã rút</li></ul>
+<ul><li>Danh sách hồ sơ bị từ chối</li></ul>
+<ul><li>Xem chi tiết hồ sơ đang xử lý</li></ul> 
+<ul><li>Xem chi tiết hồ sơ yêu cầu bổ sung</li></ul>
+<ul><li>Xem chi tiết hồ sơ đã trả kết quả</li></ul>
+<ul><li>Xem chi tiết hồ sơ đề nghị thay đổi kết quả</li></ul> 
+<ul><li>Xem chi tiết hồ sơ bị từ chối</li></ul>
+<ul><li>Xem chi tiết hồ sơ đã rút</li></ul>
+<ul><li>Danh sách giấy tờ riêng – Tài khoản chính</li></ul>
+<ul><li>Xem chi tiết giấy tờ riêng – Tài khoản chính</li></ul> 
+<ul><li>Danh sách giấy tờ riêng – Tài khoản phụ</li></ul>
+<ul><li>Xem chi tiết giấy tờ riêng – Tài khoản phụ</li></ul>
+<ul><li>Danh sách kết quả xử lý</li></ul> 
+<ul><li>Xem chi tiết kết quả xử lý</li>
+
+</ul>
+- Giao diện dành cho cán bộ
+<ul><li>Xem danh sách thủ tục hành chính</li></ul>
+<ul><li>Tìm kiếm cơ bản hồ sơ chờ xử lý</li></ul>
+<ul><li>Xem chi tiết hồ sơ</li></ul>
+<ul><li>Xem thành phần hồ sơ nộp</li></ul>
+<ul><li>Xem thành phần hồ sơ trả kết quả</li></ul>
+<ul><li>Xem tiến trình xử lý</li></ul>
+<ul><li>Xem tiến trình thanh toán</li></ul>
+<ul><li>Xem chi tiết từng tiến trình</li>
+</ul>
+
+[Xem chi tiết tại đây](https://github.com/VietOpenCPS/doc/blob/master/URS/OpenCPS_URS_D%E1%BB%8Bch%20v%E1%BB%A5%20c%C3%B4ng%20m%E1%BB%A9c%20%C4%91%E1%BB%99%203%2C4.20160311.odt)

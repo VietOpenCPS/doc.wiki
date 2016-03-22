@@ -84,6 +84,7 @@ Download yêu cầu giao diện [tại đây](https://github.com/VietOpenCPS/doc
 * Cập nhật thông tin liên lạc của cán bộ
 * Thay đổi mật khẩu cá nhân
 
+Danh sách màn hình:
 * Màn hình xem profile của cán bộ (phần tài khoản)
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/usermgt/usermgtemployeeprofile.png)
 
@@ -92,7 +93,7 @@ Download yêu cầu giao diện [tại đây](https://github.com/VietOpenCPS/doc
 * Xem danh bạ cán bộ sắp xếp theo tên, tìm kiếm nhanh và nâng cao. Chỉ hiện thị danh bạ đối với những người đang còn làm việc
 * Cấu hình lựa chọn phạm vi hiển thị danh bạ (trong một cơ quan)
 
-
+Danh sách màn hình:
 * Màn hình tra cứu danh bạ tổ chức
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/usermgt/usermgtworkingunitdirectory.png)
 * Màn hình tra cứu danh bạ cán bộ

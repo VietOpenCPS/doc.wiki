@@ -6,7 +6,7 @@ Thành phần tham gia:
   - Vũ Đăng Khoa : khoavd@fds.vn
   - Nguyễn Thành Trung: trungnt@fds.vn
   - Lê Tiến Dũng : dunglt@fds.vn
-  - Vũ Minh Cương : khoavd@fds.vn
+  - Vũ Minh Cương : cuongvm@fds.vn
 
 Nội dung họp nhóm DEV 22/03/2016
 

@@ -1,3 +1,38 @@
+**22/03/2016**
+
+Thành phần tham gia:
+
+* FDS:
+  - Vũ Đăng Khoa : khoavd@fds.vn
+  - Nguyễn Thành Trung: trungnt@fds.vn
+  - Lê Tiến Dũng : dunglt@fds.vn
+  - Vũ Minh Cương : khoavd@fds.vn
+
+Nội dung họp nhóm DEV 22/03/2016
+
+Nhóm trao đổi về kế hoạch tuần từ 21/03 đến 25/03, đặt deadline cho từng đầu việc:
+- Hoàn thiện chức năng quản lý Đơn vị (WorkingUnit) – Deadline 22/03/2016 (DungLT)
+- Hoàn thiện chức năng quản lý Cán bộ (Employee) – Deadline 23/03/2016 (TrungNT)
+- Hoàn thiện chức năng Danh bạ cơ quan – Deadline 25/03/2016 (TrungNT + DungLT)
+
+Kế hoạch có thể release cho nhóm TEST
+- Nhóm Test trao đổi với BA về nghiệp vụ và tiến hành test các module:
++ Module đăng ký tài khoản cán bộ 23/03/2016
++ Module danh mục 25/03/2016
+
+Nhóm trao đổi về kế hoạch trung hạn trong tuần từ 28/03 đến 01/04
+- Đặt ra kế hoạch hoàn thiện cho module đăng ký tài khoản Công dân/Doanh nghiệp/Tổ chức
+- TrungNT chủ trì đầu việc này và hướng dẫn cách thực hiện cho DungLT.
+- Đảm bảo chức năng release cho nhóm test vào ngày 01/04
+
+Trao đổi về cách thức làm việc của team phối hợp nội bộ và với các team khác (TEST + BA)
+
+- BA chuẩn hóa lại quy trình làm thiết kế, như các buổi trao đổi của anh Tạ Tuấn Anh với nhóm BA vào ngày 21/03 và buổi trao đổi hướng dẫn thực hiện của nhóm DEV với BA vào sáng 22/03.
+
+- BA sau khi đưa ra màn hình thiết kế mockup theo tiêu chuẩn mới, như đã họp thống nhất với anh Tạ Tuấn Anh sẽ bổ xung thêm màn hình FlowChart miêu tả luồng của màn hình chạy.
+
+
+
 **16/03/2016**  
 Buổi họp đầu tiên của nhóm hạ tang + bảo mật. Thảo luận về nội dung công việc của nhóm, kế hoạch xây dựng giải pháp đảm bảo tính sẵn sàng cao, đảm bảo an ninh, bảo mật cho hệ thống. ( [xem chi tiết tại đây](https://github.com/VietOpenCPS/doc/wiki/H%E1%BB%8Dp-nh%C3%B3m-h%E1%BA%A1-t%E1%BA%A7ng----b%E1%BA%A3o-m%E1%BA%ADt-ng%C3%A0y-16-03-2016 )
 

@@ -127,32 +127,32 @@ Giao diện mẫu mô đun quản lý đăng kí tài khoản công dân, doanh 
 <ul><li>Xem chi tiết hồ sơ đã rút.</li></ul></ul>
 </ul>
 <ul><li>Danh sách giấy tờ riêng – Tài khoản chính</li>
-<ul>![Danh sách giấy tờ riêng – Tài khoản chính](https://farm2.staticflickr.com/1642/25952092845_672009e3c8_z.jpg)</ul>
+<ul>![Danh sách giấy tờ riêng – Tài khoản chính](https://farm2.staticflickr.com/1464/25371258914_37f5d63c28_z.jpg)</ul>
 <ul>Mô tả:
 <ul><li>Danh sách giấy tờ riêng – Tài khoản chính.</li></ul></ul>
 </ul>
 <ul><li>Xem chi tiết giấy tờ riêng – Tài khoản chính</li>
-<ul>![Xem chi tiết giấy tờ riêng – Tài khoản chính](https://farm2.staticflickr.com/1642/25952092845_672009e3c8_z.jpg)</ul>
+<ul>![Xem chi tiết giấy tờ riêng – Tài khoản chính](https://farm2.staticflickr.com/1596/26003964095_8d862af303_z.jpg)</ul>
 <ul>Mô tả:
 <ul><li>Xem chi tiết giấy tờ riêng – Tài khoản chính.</li></ul></ul>
 </ul> 
 <ul><li>Danh sách giấy tờ riêng – Tài khoản phụ</li>
-<ul>![Danh sách giấy tờ riêng – Tài khoản phụ](https://farm2.staticflickr.com/1642/25952092845_672009e3c8_z.jpg)</ul>
+<ul>![Danh sách giấy tờ riêng – Tài khoản phụ](https://farm2.staticflickr.com/1464/25371258914_37f5d63c28_z.jpg)</ul>
 <ul>Mô tả:
 <ul><li>Danh sách giấy tờ riêng – Tài khoản phụ.</li></ul></ul>
 </ul>
 <ul><li>Xem chi tiết giấy tờ riêng – Tài khoản phụ</li>
-<ul>![Xem chi tiết giấy tờ riêng – Tài khoản phụ](https://farm2.staticflickr.com/1642/25952092845_672009e3c8_z.jpg)</ul>
+<ul>![Xem chi tiết giấy tờ riêng – Tài khoản phụ](https://farm2.staticflickr.com/1591/25883183702_6897cc61ca_z.jpg)</ul>
 <ul>Mô tả:
 <ul><li>Xem chi tiết giấy tờ riêng – Tài khoản phụ.</li></ul></ul>
 </ul>
 <ul><li>Danh sách kết quả xử lý</li>
-<ul>![Danh sách kết quả xử lý](https://farm2.staticflickr.com/1642/25952092845_672009e3c8_z.jpg)</ul>
+<ul>![Danh sách kết quả xử lý](https://farm2.staticflickr.com/1697/25375223533_f67086e18d_z.jpg)</ul>
 <ul>Mô tả:
 <ul><li>Danh sách kết quả xử lý.</li></ul></ul>
 </ul> 
 <ul><li>Xem chi tiết kết quả xử lý</li>
-<ul>![Xem chi tiết kết quả xử lý](https://farm2.staticflickr.com/1642/25952092845_672009e3c8_z.jpg)</ul>
+<ul>![Xem chi tiết kết quả xử lý](https://farm2.staticflickr.com/1546/25371271034_388b9a5e47_z.jpg)</ul>
 <ul>Mô tả:
 <ul><li>Xem chi tiết kết quả xử lý.</li></ul></ul>
 </ul>

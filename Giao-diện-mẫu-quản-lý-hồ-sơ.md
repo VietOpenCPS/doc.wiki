@@ -62,17 +62,17 @@ Giao diện mẫu mô đun quản lý đăng kí tài khoản công dân, doanh 
 <ul><li>Chuẩn bị hồ sơ nhóm 4.</li></ul></ul>
 </ul>
 <ul><li>Danh sách hồ sơ đang hoàn thiện</li>
-<ul>![Xem danh sách thủ tục hành chính](https://farm2.staticflickr.com/1690/25857126801_d2cfae9d42_z.jpg)</ul>
+<ul>![Xem danh sách thủ tục hành chính](https://farm2.staticflickr.com/1467/25926172306_0ec152c803_z.jpg)</ul>
 <ul>Mô tả:
 <ul><li>Xem danh sách thủ tục hành chính.</li></ul></ul>
 </ul>
 <ul><li>Danh sách hồ sơ đang xử lý</li>
-<ul>![Danh sách hồ sơ đang xử lý]()</ul>
+<ul>![Danh sách hồ sơ đang xử lý](https://farm2.staticflickr.com/1706/25882414942_be5f9b18eb_b.jpg)</ul>
 <ul>Mô tả:
 <ul><li>Danh sách hồ sơ đang xử lý.</li></ul></ul>
 </ul> 
 <ul><li>Danh sách hồ sơ yêu cầu bổ sung</li>
-<ul>![Danh sách hồ sơ yêu cầu bổ sung]()</ul>
+<ul>![Danh sách hồ sơ yêu cầu bổ sung](https://farm2.staticflickr.com/1442/25977303396_51b4e5e818_b.jpg)</ul>
 <ul>Mô tả:
 <ul><li>Danh sách hồ sơ yêu cầu bổ sung.</li></ul></ul>
 </ul>

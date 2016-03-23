@@ -64,7 +64,6 @@
 Xây dựng qui trình triển khai hệ thống OpenCPS:
 * Qui trình cài đặt cho hệ thống single-server
 * Qui trình cài đặt cho hệ thống multi-server
-* Giải pháp scale hệ thống: cluster, load balancing, database, caching vv..
 * Deployment tool: script, docker file, vagrant, image, cloud-based (public cloud, private cloud), database (MySQL, MariaDB, PostgreSQL, NoSQL, Oracle) 
 
 Xây dựng giải pháp đảm bảo an ninh, an toàn, bảo mật cho OpenCPS:
@@ -76,6 +75,12 @@ Xây dựng giải pháp đảm bảo sẵn sàng hệ thống:
 * High avaibility
 * Backup/Restore
 * Load balancing
+
+Xây dựng giải pháp scale hệ thống
+* cluster, load balancing: Corosync, haproxy, vv
+* database: MariaDB, PerconaDB, vv
+* caching: Redis, Memcached
+* storage: Ceph, Swift vv..
 
 Xây dựng giải pháp monitor hệ thống:
 * Tool

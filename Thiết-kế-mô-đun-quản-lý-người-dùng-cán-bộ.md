@@ -177,7 +177,7 @@
 
     <?xml version="1.0"?>
 
-<model-hints>
+    <model-hints>
 	<hint-collection name="TEXTAREA">
 		<hint name="display-height">105</hint>
 		<hint name="display-width">500</hint>
@@ -321,16 +321,5 @@
 		<field name="isEmployer" type="boolean" />
 		<field name="mappingOrganisationId" type="long" />
 	</model>
-</model-hints>
-
-**Màn hình chức năng đề xuất:**
-
-![Màn hình danh sách cán bộ](https://farm2.staticflickr.com/1626/25729094131_2981483f08_b.jpg)
-
-![Màn hình thêm cán bộ](https://farm2.staticflickr.com/1702/25197589793_60cb0dbd62_b.jpg)
-
-![Màn hình danh sách chức danh](https://farm2.staticflickr.com/1711/25729093971_a00374ecc7_b.jpg)
-
-**Thêm danh sách cơ quan**
-![Màn hình danh sách chức danh](https://farm2.staticflickr.com/1617/25199460993_38b929f993_b.jpg)
+    </model-hints>
 

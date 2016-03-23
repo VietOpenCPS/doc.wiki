@@ -157,14 +157,41 @@ Giao diện mẫu mô đun quản lý đăng kí tài khoản công dân, doanh 
 <ul><li>Xem chi tiết kết quả xử lý.</li></ul></ul>
 </ul>
 - Giao diện dành cho cán bộ
-<ul><li>Xem danh sách thủ tục hành chính</li></ul>
-<ul><li>Tìm kiếm cơ bản hồ sơ chờ xử lý</li></ul>
-<ul><li>Xem chi tiết hồ sơ</li></ul>
-<ul><li>Xem thành phần hồ sơ nộp</li></ul>
-<ul><li>Xem thành phần hồ sơ trả kết quả</li></ul>
-<ul><li>Xem tiến trình xử lý</li></ul>
-<ul><li>Xem tiến trình thanh toán</li></ul>
-<ul><li>Xem chi tiết từng tiến trình</li>
+<ul><li>Xem danh sách thủ tục hành chính</li>
 </ul>
-
+<ul><li>Tìm kiếm cơ bản hồ sơ chờ xử lý</li>
+<ul>![Tìm kiếm cơ bản hồ sơ chờ xử lý](https://farm2.staticflickr.com/1568/25371746644_e06fe2401b_b.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Tìm kiếm cơ bản hồ sơ chờ xử lý.</li></ul></ul>
+</ul>
+<ul><li>Xem chi tiết hồ sơ chờ xử lý</li>
+<ul>![Xem chi tiết hồ sơ chờ xử lý](https://farm2.staticflickr.com/1516/25703886310_fd469f167c_z.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Xem chi tiết hồ sơ chờ xử lý.</li></ul></ul>
+</ul>
+<ul><li>Xem thành phần hồ sơ nộp</li>
+<ul>![Xem thành phần hồ sơ nộp](https://farm2.staticflickr.com/1450/25371741034_263152f270_z.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Xem thành phần hồ sơ nộp.</li></ul></ul>
+</ul>
+<ul><li>Xem thành phần hồ sơ trả kết quả</li>
+<ul>![Xem thành phần hồ sơ trả kết quả](https://farm2.staticflickr.com/1577/25371738634_f9952cac4d_z.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Xem thành phần hồ sơ trả kết quả.</li></ul></ul>
+</ul>
+<ul><li>Xem tiến trình xử lý</li>
+<ul>![Xem tiến trình xử lý](https://farm2.staticflickr.com/1540/25978517606_a01aa46dcf_z.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Xem tiến trình xử lý.</li></ul></ul>
+</ul>
+<ul><li>Xem tiến trình thanh toán</li>
+<ul>![Xem tiến trình thanh toán](https://farm2.staticflickr.com/1487/26004433325_590ac42b82_z.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Xem tiến trình thanh toán.</li></ul></ul>
+</ul>
+<ul><li>Xem chi tiết hồ sơ đã xử lý</li>
+<ul>![Xem chi tiết hồ sơ đã xử lý](https://farm2.staticflickr.com/1662/26004431105_79c763d5d6_z.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Xem chi tiết hồ sơ đã xử lý.</li></ul></ul>
+</ul>
 [Xem chi tiết tại đây](https://github.com/VietOpenCPS/doc/blob/master/URS/OpenCPS_URS_D%E1%BB%8Bch%20v%E1%BB%A5%20c%C3%B4ng%20m%E1%BB%A9c%20%C4%91%E1%BB%99%203%2C4.20160311.odt)

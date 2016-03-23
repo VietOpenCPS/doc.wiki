@@ -96,19 +96,65 @@ Giao diện mẫu mô đun quản lý đăng kí tài khoản công dân, doanh 
 <ul>Mô tả:
 <ul><li>Danh sách hồ sơ bị từ chối.</li></ul></ul>
 </ul>
-<ul><li>Xem chi tiết hồ sơ đang xử lý</li></ul> 
-<ul><li>Xem chi tiết hồ sơ yêu cầu bổ sung</li></ul>
-<ul><li>Xem chi tiết hồ sơ đã trả kết quả</li></ul>
-<ul><li>Xem chi tiết hồ sơ đề nghị thay đổi kết quả</li></ul> 
-<ul><li>Xem chi tiết hồ sơ bị từ chối</li></ul>
-<ul><li>Xem chi tiết hồ sơ đã rút</li></ul>
-<ul><li>Danh sách giấy tờ riêng – Tài khoản chính</li></ul>
-<ul><li>Xem chi tiết giấy tờ riêng – Tài khoản chính</li></ul> 
-<ul><li>Danh sách giấy tờ riêng – Tài khoản phụ</li></ul>
-<ul><li>Xem chi tiết giấy tờ riêng – Tài khoản phụ</li></ul>
-<ul><li>Danh sách kết quả xử lý</li></ul> 
+<ul><li>Xem chi tiết hồ sơ đang xử lý</li>
+<ul>![Xem chi tiết hồ sơ đang xử lý](https://farm2.staticflickr.com/1485/25952093105_40ee938719_b.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Xem chi tiết hồ sơ đang xử lý.</li></ul></ul>
+</ul> 
+<ul><li>Xem chi tiết hồ sơ yêu cầu bổ sung</li>
+<ul>![Xem chi tiết hồ sơ yêu cầu bổ sung](https://farm2.staticflickr.com/1658/25857127141_c030923011_b.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Xem chi tiết hồ sơ yêu cầu bổ sung.</li></ul></ul>
+</ul>
+<ul><li>Xem chi tiết hồ sơ đã trả kết quả</li>
+<ul>![Xem chi tiết hồ sơ đã trả kết quả](https://farm2.staticflickr.com/1492/25831290992_a4dc56fe1f_b.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Xem chi tiết hồ sơ đã trả kết quả.</li></ul></ul> 
+</ul>
+<ul><li>Xem chi tiết hồ sơ đề nghị thay đổi kết quả</li>
+<ul>![Xem chi tiết hồ sơ đề nghị thay đổi kết quả](https://farm2.staticflickr.com/1457/25831291102_634dc63f5f_b.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Xem chi tiết hồ sơ đề nghị thay đổi kết quả.</li></ul></ul>
+</ul> 
+<ul><li>Xem chi tiết hồ sơ bị từ chối</li>
+<ul>![Xem chi tiết hồ sơ bị từ chối](https://farm2.staticflickr.com/1579/25952093115_bb3a5658fa_b.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Xem chi tiết hồ sơ bị từ chối.</li></ul></ul>
+</ul>
+<ul><li>Xem chi tiết hồ sơ đã rút</li>
+<ul>![Xem chi tiết hồ sơ đã rút](https://farm2.staticflickr.com/1441/25831291262_91cd0e9ae4_b.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Xem chi tiết hồ sơ đã rút.</li></ul></ul>
+</ul>
+<ul><li>Danh sách giấy tờ riêng – Tài khoản chính</li>
+<ul>![Danh sách giấy tờ riêng – Tài khoản chính](https://farm2.staticflickr.com/1642/25952092845_672009e3c8_z.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Danh sách giấy tờ riêng – Tài khoản chính.</li></ul></ul>
+</ul>
+<ul><li>Xem chi tiết giấy tờ riêng – Tài khoản chính</li>
+<ul>![Xem chi tiết giấy tờ riêng – Tài khoản chính](https://farm2.staticflickr.com/1642/25952092845_672009e3c8_z.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Xem chi tiết giấy tờ riêng – Tài khoản chính.</li></ul></ul>
+</ul> 
+<ul><li>Danh sách giấy tờ riêng – Tài khoản phụ</li>
+<ul>![Danh sách giấy tờ riêng – Tài khoản phụ](https://farm2.staticflickr.com/1642/25952092845_672009e3c8_z.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Danh sách giấy tờ riêng – Tài khoản phụ.</li></ul></ul>
+</ul>
+<ul><li>Xem chi tiết giấy tờ riêng – Tài khoản phụ</li>
+<ul>![Xem chi tiết giấy tờ riêng – Tài khoản phụ](https://farm2.staticflickr.com/1642/25952092845_672009e3c8_z.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Xem chi tiết giấy tờ riêng – Tài khoản phụ.</li></ul></ul>
+</ul>
+<ul><li>Danh sách kết quả xử lý</li>
+<ul>![Danh sách kết quả xử lý](https://farm2.staticflickr.com/1642/25952092845_672009e3c8_z.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Danh sách kết quả xử lý.</li></ul></ul>
+</ul> 
 <ul><li>Xem chi tiết kết quả xử lý</li>
-
+<ul>![Xem chi tiết kết quả xử lý](https://farm2.staticflickr.com/1642/25952092845_672009e3c8_z.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Xem chi tiết kết quả xử lý.</li></ul></ul>
 </ul>
 - Giao diện dành cho cán bộ
 <ul><li>Xem danh sách thủ tục hành chính</li></ul>

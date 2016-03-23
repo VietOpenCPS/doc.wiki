@@ -158,6 +158,9 @@ Giao diện mẫu mô đun quản lý đăng kí tài khoản công dân, doanh 
 </ul>
 - Giao diện dành cho cán bộ
 <ul><li>Xem danh sách thủ tục hành chính</li>
+<ul>![Xem danh sách thủ tục hành chính](https://farm2.staticflickr.com/1454/25343726704_c63c7b3c4c_q.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Xem danh sách thủ tục hành chính.</li></ul></ul>
 </ul>
 <ul><li>Tìm kiếm cơ bản hồ sơ chờ xử lý</li>
 <ul>![Tìm kiếm cơ bản hồ sơ chờ xử lý](https://farm2.staticflickr.com/1568/25371746644_e06fe2401b_b.jpg)</ul>

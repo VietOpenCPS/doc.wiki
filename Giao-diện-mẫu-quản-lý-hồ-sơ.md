@@ -91,7 +91,11 @@ Giao diện mẫu mô đun quản lý đăng kí tài khoản công dân, doanh 
 <ul>Mô tả:
 <ul><li>Danh sách hồ sơ đã rút.</li></ul></ul>
 </ul>
-<ul><li>Danh sách hồ sơ bị từ chối</li></ul>
+<ul><li>Danh sách hồ sơ bị từ chối</li>
+<ul>![Danh sách hồ sơ bị từ chối](https://farm2.staticflickr.com/1642/25952092845_672009e3c8_z.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Danh sách hồ sơ bị từ chối.</li></ul></ul>
+</ul>
 <ul><li>Xem chi tiết hồ sơ đang xử lý</li></ul> 
 <ul><li>Xem chi tiết hồ sơ yêu cầu bổ sung</li></ul>
 <ul><li>Xem chi tiết hồ sơ đã trả kết quả</li></ul>

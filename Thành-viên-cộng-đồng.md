@@ -69,7 +69,8 @@ Câu lạc bộ Phần mềm tự do nguồn mở Việt Nam (VFOSSA)
 3. Nguyễn Văn Tân |tan.nv@netnam.vn| bachkhoabk47 | Chuyên gia hệ thống
 4. Trần Anh Dũng |dung.ta@netnam.vn| dzungtad | Chuyên gia hệ thống và an toàn mạng
 5. Vũ Thảo | thao@vinades.vn | vuthao | Thành viên
-3. Nguyễn Thế Nghĩa | nghiant@fds.vn | | Chuyên gia quản trị CSDL 
+6. Nguyễn Thế Nghĩa | nghiant@fds.vn | | Chuyên gia quản trị CSDL 
+7. Vũ Đăng Khoa | khoavd@fds.vn | khoahp | Thành viên
 
 **NHÓM THIẾT KẾ ĐỒ HỌA:**
 

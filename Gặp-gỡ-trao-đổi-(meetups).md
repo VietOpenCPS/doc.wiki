@@ -1,3 +1,6 @@
+**23/03/2016**
+Buổi họp thứ hai của nhóm hạ tầng + bảo mật. Tan.NV trình bày slide và demo về giải pháp sử dung Docker, sau đó thảo luận về xây dựng giải pháp đảm bảo tính sẵn sàng cao, scale hệ thống, ... ( [xem chi tiết tại đây](https://github.com/VietOpenCPS/doc/wiki/H%E1%BB%8Dp-nh%C3%B3m-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-m%E1%BA%ADt-ng%C3%A0y-23-03-2016 )
+
 **22/03/2016**
 
 Thành phần tham gia:
@@ -104,4 +107,3 @@ Thảo luận về kiến trúc OpenCPS, cách thức tổ chức dự án và p
 
 **22/02/2016**  
 Khởi động dự án với commit đầu tiên. Thảo luận và hướng dẫn sử dụng công cụ cộng tác phát triển dự án phần mềm trên github. Các thành viên tự nghiên cứu, lập repo cá nhân để làm quen với github. `tuanta` lập trang wiki đặc tả [[nguyên tắc quản lý kho code OpenCPS trên Github]]. `khoahp` lập trang wiki [[hướng dẫn phát triển phần mềm]] cho các thành viên và [[quy tắc viết mã OpenCPS]].  
-

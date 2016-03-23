@@ -61,12 +61,36 @@ Giao diện mẫu mô đun quản lý đăng kí tài khoản công dân, doanh 
 <ul>Mô tả:
 <ul><li>Chuẩn bị hồ sơ nhóm 4.</li></ul></ul>
 </ul>
-<ul><li>Danh sách hồ sơ đang hoàn thiện</li></ul>
-<ul><li>Danh sách hồ sơ đang xử lý</li></ul> 
-<ul><li>Danh sách hồ sơ yêu cầu bổ sung</li></ul>
-<ul><li>Danh sách hồ sơ đã trả kết quả</li></ul>
-<ul><li>Danh sách hồ sơ đề nghị thay đổi kết quả</li></ul> 
-<ul><li>Danh sách hồ sơ đã rút</li></ul>
+<ul><li>Danh sách hồ sơ đang hoàn thiện</li>
+<ul>![Xem danh sách thủ tục hành chính](https://farm2.staticflickr.com/1690/25857126801_d2cfae9d42_z.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Xem danh sách thủ tục hành chính.</li></ul></ul>
+</ul>
+<ul><li>Danh sách hồ sơ đang xử lý</li>
+<ul>![Danh sách hồ sơ đang xử lý]()</ul>
+<ul>Mô tả:
+<ul><li>Danh sách hồ sơ đang xử lý.</li></ul></ul>
+</ul> 
+<ul><li>Danh sách hồ sơ yêu cầu bổ sung</li>
+<ul>![Danh sách hồ sơ yêu cầu bổ sung]()</ul>
+<ul>Mô tả:
+<ul><li>Danh sách hồ sơ yêu cầu bổ sung.</li></ul></ul>
+</ul>
+<ul><li>Danh sách hồ sơ đã trả kết quả</li>
+<ul>![Danh sách hồ sơ đã trả kết quả](https://farm2.staticflickr.com/1478/25926171886_3dd7f7c8b7_b.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Danh sách hồ sơ đã trả kết quả.</li></ul></ul>
+</ul>
+<ul><li>Danh sách hồ sơ đề nghị thay đổi kết quả</li>
+<ul>![Danh sách hồ sơ đề nghị thay đổi kết quả](https://farm2.staticflickr.com/1690/25857126801_d2cfae9d42_z.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Danh sách hồ sơ đề nghị thay đổi kết quả.</li></ul></ul>
+</ul> 
+<ul><li>Danh sách hồ sơ đã rút</li>
+<ul>![Danh sách hồ sơ đã rút](https://farm2.staticflickr.com/1642/25323351973_1d5de4c33e_z.jpg)</ul>
+<ul>Mô tả:
+<ul><li>Danh sách hồ sơ đã rút.</li></ul></ul>
+</ul>
 <ul><li>Danh sách hồ sơ bị từ chối</li></ul>
 <ul><li>Xem chi tiết hồ sơ đang xử lý</li></ul> 
 <ul><li>Xem chi tiết hồ sơ yêu cầu bổ sung</li></ul>

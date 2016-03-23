@@ -53,6 +53,8 @@ Entity - businessAccount quản lý các tài khoản phụ cấp cho nhân viê
 
 Quy trình kích hoạt, thay đổi mật khẩu tài khoản tổ chức dùng theo chuẩn quản lý tài khoản của Liferay. Tài khoản phụ được kích hoạt tự động mà không cần xác thực của người quản trị.
 
+Download toàn bộ màn hình giao diện các portlet [tại đây](https://github.com/VietOpenCPS/doc/tree/master/SRS/accountmgt)
+
 ####Portlet - ID 5: Đăng kí tài khoản mới (trang frontoffice)
 * Nhập các thông tin đăng kí tài khoản cho công dân
 * Nhập các thông tin đăng kí tài khoản cho tổ chức/doanh nghiệp
@@ -62,11 +64,39 @@ Quy trình kích hoạt, thay đổi mật khẩu tài khoản tổ chức dùng
 * Gửi email thông báo tài khoản được tạo với mật khẩu ban đầu và thông báo chờ xác thực
 * Cấu hình các trường thông tin template để gửi trong email 
 
+Danh sách các mẫu màn hình:
+
+* Màn hình đăng kí tài khoản công dân
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/accountmgt/5accmgtcitizenregistration.png)
+* Màn hình đăng kí tài khoản tổ chức
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/accountmgt/5accmgtbusinessregistration.png)
+
 ####Portlet - ID 6: Xem profile công dân/doanh nghiệp (trang frontoffice)
 * Xem profile của công dân/doanh nghiệp
 * Cập nhật thông tin liên hệ công dân và doanh nghiệp
 * Thay đổi mật khẩu
 * Cập nhật/thay đổi thông tin các tài khoản phụ của doanh nghiệp
+
+Danh sách các mẫu màn hình:
+
+* Màn hình xem profile của công dân
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/accountmgt/6accmgtcitizenprofile.png)
+* Màn hình đổi mật khẩu của công dân
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/accountmgt/6accmgtcitizenpassword.png)
+* Màn hình xem profile của tổ chức
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/accountmgt/6accmgtbusinessprofile.png)
+* Màn hình xem profile thông tin liên lạc của tổ chức 
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/accountmgt/6accmgtbusinesscontact.png)
+* Màn hình đổi mật khẩu của tổ chức
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/accountmgt/6accmgtbusinesspassword.png)
+* Màn hình danh sách tài khoản nhân viên của tổ chức 
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/accountmgt/6accmgtsubaccountlist.png)
+* Màn hình chi tiết tài khoản của nhân viên tổ chức 
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/accountmgt/6accmgtsubaccountedit.png)
+* Màn hình profile của nhân viên tổ chức 
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/accountmgt/6accmgtsubaccountprofile.png)
+* Màn hình đổi mật khẩu của nhân viên tổ chức 
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/accountmgt/6accmgtsubaccountpassword.png)
 
 ####Portlet - ID 7: Đăng nhập hệ thống (trang frontoffice và backoffice)
 * Kiểm tra đăng nhập lần đầu yêu cầu đổi mật khẩu
@@ -74,6 +104,7 @@ Quy trình kích hoạt, thay đổi mật khẩu tài khoản tổ chức dùng
 * Cấu hình địa chỉ trang web để redirect cho 4 nhóm đối tượng
 * Thông báo lỗi nếu tài khoản công dân, doanh nghiệp chưa được xác nhận (approved)
 * Yêu cầu gửi email để thực hiện reset lại mật khẩu (do bị quên)
+
 
 ####Portlet - ID 8: Quản lý tài khoản (trang backoffice)
 * Dashboard tổng quát về tài khoản: số tài khoản công dân/doanh nghiệp đã đăng kí, số tài khoản đang chờ xác nhận,...

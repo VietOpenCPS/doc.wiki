@@ -105,6 +105,12 @@ Danh sách các mẫu màn hình:
 * Thông báo lỗi nếu tài khoản công dân, doanh nghiệp chưa được xác nhận (approved)
 * Yêu cầu gửi email để thực hiện reset lại mật khẩu (do bị quên)
 
+Danh sách các mẫu màn hình:
+
+* Màn hình đăng nhập hệ thống
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/accountmgt/7accmgtlogin.png)
+* Màn hình yêu cầu đổi mật khẩu lần đầu đăng nhập
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/accountmgt/7accmgtchangepassword.png)
 
 ####Portlet - ID 8: Quản lý tài khoản (trang backoffice)
 * Dashboard tổng quát về tài khoản: số tài khoản công dân/doanh nghiệp đã đăng kí, số tài khoản đang chờ xác nhận,...
@@ -117,4 +123,16 @@ Danh sách các mẫu màn hình:
 * Dọn dẹp các tài khoản đăng kí mới mà không được xác thực hoặc không được confirm quá lâu ngày
 * Khóa/mở tài khoản đang được sử dụng (trạng thái active hoặc deactive của tài khoản Liferay)
 * Cấu hình các trường thông tin template để gửi trong email 
- 
+
+Danh sách các mẫu màn hình:
+
+* Màn hình danh sách tài khoản công dân
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/accountmgt/8accmgtcitizenlist.png)
+* Màn hình chi tiết tài khoản công dân
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/accountmgt/8accmgtcitizenview.png)
+* Màn hình chi tiết thông tin liên lạc tài khoản công dân
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/accountmgt/8accmgtcitizencontact.png)
+* Màn hình danh sách tài khoản tổ chức
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/accountmgt/8accmgtbusinesslist.png)
+* Màn hình chi tiết tài khoản tổ chức
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/accountmgt/8accmgtbusinessview.png)

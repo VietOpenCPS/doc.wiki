@@ -69,4 +69,4 @@ Danh sách màn hình:
 * Màn hình tra cứu danh bạ thủ tục 
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/servicemgt/10servicemgtserviceinfodirectorylist.png) 
 * Màn hình tra cứu chi tiết thủ tục hành chính
-![](https://github.com/VietOpenCPS/doc/blob/master/SRS/servicemgt/10servicemgtserviceinfodirectorylist.png) 
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/servicemgt/10servicemgtserviceinfodirectorydetail.png) 

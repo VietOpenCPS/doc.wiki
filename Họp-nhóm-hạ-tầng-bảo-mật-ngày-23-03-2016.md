@@ -20,7 +20,7 @@
 * **Đối với Docker**  
   * Sẽ tìm hiểu sâu hơn xem Docker có phù hợp với yêu cầu bài toán không?
   * Tân.NV sẽ liên hệ với đội Docker-Hà Nội để mời họ trình bày, trao đổi về Networking trong Docker
-  * Anh Tuấn. TA có thể sẽ liên hệ đội Docker Hà Lan
+  * Anh TuấnTA sẽ liên hệ một chuyên gia Docker (người Việt, hiện đang sống ở Phần Lan)
 
 * **Đối với Liferay**  
 _Đội lập trình cần:_

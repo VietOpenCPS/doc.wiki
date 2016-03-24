@@ -1,5 +1,5 @@
 **23/03/2016**
-Buổi họp thứ hai của nhóm hạ tầng + bảo mật. Tan.NV trình bày slide và demo về giải pháp sử dung Docker, sau đó thảo luận về xây dựng giải pháp đảm bảo tính sẵn sàng cao, scale hệ thống, ... ( [xem chi tiết tại đây](https://github.com/VietOpenCPS/doc/wiki/H%E1%BB%8Dp-nh%C3%B3m-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-m%E1%BA%ADt-ng%C3%A0y-23-03-2016 )
+Buổi họp thứ hai của nhóm hạ tầng + bảo mật. Tan.NV trình bày slide và demo về giải pháp sử dung Docker, sau đó thảo luận về xây dựng giải pháp đảm bảo tính sẵn sàng cao, scale hệ thống, ... [Chi tiết nội dung buổi họp](https://github.com/VietOpenCPS/doc/wiki/H%E1%BB%8Dp-nh%C3%B3m-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-m%E1%BA%ADt-ng%C3%A0y-23-03-2016)
 
 **22/03/2016**
 

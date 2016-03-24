@@ -27,6 +27,8 @@ Entity - templatefile quản lý các mẫu đơn, tờ khai trong thủ tục h
 * fileNo: Kí hiệu mẫu đơn, tờ khai
 * fileEntryId: tham chiếu tệp dữ liệu lưu trong thư viện tài liệu
 
+Tham khảo yêu cầu SRS [tại đây](https://github.com/VietOpenCPS/doc/tree/master/SRS/servicemgt)
+
 ####Portlet - ID 9: Quản lý danh mục thủ tục hành chính (trang backoffice)
 * Xem/thêm/sửa/xóa phân nhóm tổ chức hành chính trong bảng danh mục
 * Xem/thêm/sửa/xóa phân nhóm nghiệp vụ trong bảng danh mục
@@ -35,6 +37,26 @@ Entity - templatefile quản lý các mẫu đơn, tờ khai trong thủ tục h
 * Tìm kiếm thủ tục hành chính theo từ khóa fulltext
 * Xem/thêm/sửa/xóa mẫu đơn, tờ khai (upload file)
 
+Danh sách màn hình:
+* Màn hình quản lý danh sách thủ tục hành chính
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/servicemgt/9servicemgtserviceinfolist.png) 
+* Màn hình xem chi tiết một thủ tục hành chính
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/servicemgt/9servicemgtserviceinfoview.png) 
+* Màn hình thêm/sửa một thủ tục hành chính
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/servicemgt/9servicemgtserviceinfooverview.png) 
+* Màn hình sửa mô tả chi tiết một thủ tục hành chính
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/servicemgt/9servicemgtserviceinfodetail.png) 
+* Màn hình lựa chọn biểu mẫu của một thủ tục hành chính
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/servicemgt/9servicemgtserviceinfotemplates.png) 
+* Màn hình quản lý danh sách các biểu mẫu hồ sơ
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/servicemgt/9servicemgttemplatefilelist.png) 
+* Màn hình xem sửa biểu mẫu hồ sơ
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/servicemgt/9servicemgttemplatefileedit.png) 
+* Màn hình lựa chọn thủ tục của biểu mẫu hồ sơ
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/servicemgt/9servicemgttemplatefileserviceinfo.png)
+* Màn hình biên tập danh mục lĩnh vực thủ tục hoặc cấp hành chính
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/servicemgt/9servicemgtservicedomain.png)
+ 
 ####Portlet - ID 10: Tra cứu thủ tục hành chính (trang frontoffice)
 * Hiển thị danh mục cấp 1 nhóm tổ chức (menu phải - tên với số thủ tục)
 * Hiển thị danh mục cấp 1 nhóm nghiệp vụ (menu phải - tên với số thủ tục)
@@ -42,3 +64,9 @@ Entity - templatefile quản lý các mẫu đơn, tờ khai trong thủ tục h
 * Lọc thủ tục hành chính theo các theo phân nhóm tổ chức và phân nhóm nghiệp vụ 
 * Tìm kiếm thủ tục hành chính theo từ khóa fulltext
 * Download mẫu đơn, tờ khai hoặc truy cập thực hiện dịch vụ công cấp 3 qua đường dẫn
+
+Danh sách màn hình:
+* Màn hình tra cứu danh bạ thủ tục 
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/servicemgt/10servicemgtserviceinfodirectorylist.png) 
+* Màn hình tra cứu chi tiết thủ tục hành chính
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/servicemgt/10servicemgtserviceinfodirectorylist.png) 

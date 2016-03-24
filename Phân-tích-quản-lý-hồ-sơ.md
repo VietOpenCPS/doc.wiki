@@ -100,7 +100,7 @@ Entity dossierfile quản lý các giấy tờ trong một hồ sơ
 
 Tham khảo yêu cầu SRS [tại đây](https://github.com/VietOpenCPS/doc/tree/master/SRS/dossiermgt)
 
-####Portlet - ID 11: Quản lý cấu hình dịch vụ công
+####Portlet - ID 11: Quản lý cấu hình dịch vụ công trực tuyến (cấp 3)
 * Xem/thêm/sửa/xóa thành phần hồ sơ (giao diện tương tự quản lý cây thư mục)
 * Cấu hình thủ tục hành chính cho các thành phần hồ sơ 
 

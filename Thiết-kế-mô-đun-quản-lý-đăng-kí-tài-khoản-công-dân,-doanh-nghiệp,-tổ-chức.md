@@ -2,6 +2,8 @@
 
 **Danh sách các hàm trong backend**
 
+Thiết kế chi tiết có thể download [tại đây](https://github.com/VietOpenCPS/doc/tree/master/SDD/accountmanagement)
+
 **Thêm mới tài khoản công dân**
     
     addCitizen(String fullName, String personalId, int gender, Date birthdate, String address, String cityCode, String districtCode, String wardCode, String telNo, String email, long attachFile).

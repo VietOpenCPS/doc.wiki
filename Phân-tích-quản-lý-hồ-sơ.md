@@ -34,7 +34,8 @@ Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
 * dossierTemplateId: Tham chiếu mẫu hồ sơ sử dụng
 * govAgencyCode: Mã cơ quan thực hiện thủ tục hành chính    
 * govAgencyName: Tên cơ quan thực hiện thủ tục
-* govAgencyId: Mã organizationId trong Liferay ánh xạ tổ chức thực hiện thủ tục   
+* govAgencyId: Mã organizationId trong Liferay ánh xạ tổ chức thực hiện thủ tục
+* counter: Số đếm hồ sơ của cá nhân, tổ chức  
 * subjectId: Id của cá nhân, tổ chức đứng tên    
 * subjectName: Tên của cá nhân, tổ chức đứng tên        
 * address: Địa chỉ liên lạc
@@ -70,7 +71,9 @@ Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
    * canceled: hồ sơ đã được rút bởi cá nhân, tổ chức
    * done: hồ sơ đã có kết quả (hoàn thành xử lý)
    * archived: hồ sơ đã trả kết quả và đưa vào lưu trữ
+   * error: lỗi hệ thống trong quá trình xử lý hồ sơ 
 * daysDelay: Số ngày xử lý trễ (được tính tự động) dựa trên estimateDatetime và finishDatetime
+* pending: Cờ đánh dấu hồ sơ đang ở trạng thái pending chờ hệ thống xử lý
 
 Entity - dossierlog ghi log toàn bộ quá trình xử lý hồ sơ
 * dossierId: Tham chiếu hồ sơ

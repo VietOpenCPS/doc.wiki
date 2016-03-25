@@ -12,6 +12,7 @@ Các trường
 - collectionCode: Mã duy nhất để phân biệt các bộ dữ liệu được sử dụng, ví dụ: ADMINISTRATIVE_REGION, GOVERNMENT_AGENCY
 - collectionName: Tên bộ dữ liệu
 - description: Mô tả bộ dữ liệu
+- versioning: Cờ đánh dấu định bộ danh mục được quản lý theo version
 
 Entity: dictversion – quản lý các phiên bản phát hành của bộ danh mục 
 - dictCollectionId: mã vật lý của bộ danh mục
@@ -45,3 +46,13 @@ API:
 - Ban hành để sử dụng một bộ danh mục đang dự thảo
 - Xem các version bộ danh mục
 - Import dữ liệu từ excel
+
+Danh mục màn hình:
+* Màn hình danh sách các bộ danh mục
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/datamgt/1datamgtdictcollectionlist.png)
+* Màn hình sửa thông tin bộ danh mục
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/datamgt/1datamgtdictcollectionedit.png)
+* Màn hình xem phiên bản bộ danh mục
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/datamgt/1datamgtdictversionlist.png)
+* Màn hình biên tập dữ liệu bộ danh mục
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/datamgt/1datamgtdictitemedit.png)

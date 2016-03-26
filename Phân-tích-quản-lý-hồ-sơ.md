@@ -62,18 +62,18 @@ Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
 * statusInfo: Thông báo tình trạng mới nhất xử lý hồ sơ
 * messageInfo: Thông tin trao đổi xử lý hồ sơ
 * updateDatetime: Ngày cập nhật thông tin cuối cùng
-* currentStatus: Trạng thái hiện tại của hồ sơ, tham chiếu danh mục DOSSIER_STATUS.Các trạng thái cơ bản của hồ sơ gồm:
+* dossierStatus: Trạng thái hiện tại của hồ sơ, tham chiếu danh mục DOSSIER_STATUS.Các trạng thái cơ bản của hồ sơ gồm:
    * new: hồ sơ được tạo mới bởi cá nhân, tổ chức trên hệ thống DVCTT
    * receiving: hồ sơ đang chờ được tiếp nhân trên hệ thống DVCTT
-   * processing: hồ sơ đã được tiếp nhận và đang được xử lý
+   * received: hồ sơ đã được tiếp nhận
+   * processing: hồ sơ đang được xử lý
    * denied: hồ sơ bị từ chối tiếp nhận
    * waiting: hồ sơ đang được chờ bổ sung giấy tờ
    * canceled: hồ sơ đã được rút bởi cá nhân, tổ chức
    * done: hồ sơ đã có kết quả (hoàn thành xử lý)
    * archived: hồ sơ đã trả kết quả và đưa vào lưu trữ
-   * error: lỗi hệ thống trong quá trình xử lý hồ sơ 
+   * system: hồ sơ đang được hệ thống xử lý (khi trao đổi giữa frontoffice và backoffice) 
 * daysDelay: Số ngày xử lý trễ (được tính tự động) dựa trên estimateDatetime và finishDatetime
-* pending: Cờ đánh dấu hồ sơ đang ở trạng thái pending chờ hệ thống xử lý
 
 Entity - dossierlog ghi log toàn bộ quá trình xử lý hồ sơ
 * dossierId: Tham chiếu hồ sơ
@@ -93,6 +93,8 @@ Entity dossierfile quản lý các giấy tờ trong một hồ sơ
 * dossierPartId: Tham chiếu thành phần của hồ sơ
 * templateFileId: Tham chiếu biểu mẫu của giấy tờ (lấy theo thành phần hồ sơ)
 * groupFileId: Tham chiếu nhóm giấy tờ trong hồ sơ
+* ownerUserId: Tham chiếu người sở hữu hồ sơ (kho cá nhân)
+* ownerOrganizationId: Tham chiếu tổ chức/doanh nghiệp sở hữu hồ sơ (kho tổ chức)
 * displayName: Tên hiển thị kèm theo (áp dụng cho giấy tờ khác)
 * formData: Dữ liệu form online (chỉ áp dụng giấy tờ loại đơn)
 * fileEntryId: attach file lưu trong CSDL (áp dụng cho giấy đơn và giấy khác)
@@ -100,6 +102,7 @@ Entity dossierfile quản lý các giấy tờ trong một hồ sơ
 * dossierFileType: 1-input (thành phần nộp); 2-output (trả kết quả); 3-reference (được tạo ra trong quá trình xử lý)
 * dossierFileNo: số hiệu giấy tờ dùng trong quản lý (ví dụ số biên bản, số giấy phép,...) 
 * removed: Cờ đánh dấu giấy tờ này đã bị xóa, không còn sử dụng (lưu lại để xem vết sửa đổi)
+* original: Cờ đánh dấu giấy tờ là giấy tờ gốc được tải lên hệ thống hoặc được trả về từ kết quả thủ tục
 
 Tham khảo yêu cầu SRS [tại đây](https://github.com/VietOpenCPS/doc/tree/master/SRS/dossiermgt)
 
@@ -107,10 +110,14 @@ Tham khảo yêu cầu SRS [tại đây](https://github.com/VietOpenCPS/doc/tree
 * Xem/thêm/sửa/xóa thành phần hồ sơ (giao diện tương tự quản lý cây thư mục)
 * Cấu hình thủ tục hành chính cho các thành phần hồ sơ 
 
+Danh mục hình vẽ:
+* Hình
 
-####Portlet - ID 12: Quản lý hồ sơ cho công dân và doanh nghiệp
-* Thống kê phân loại hồ sơ theo trạng thái hiện tại (sử dụng một menu bên phải của portlet) 
-* Xem danh sách hồ sơ của cá nhân/doanh nghiệp (có lọc theo trạng thái xử lý)
+####Portlet - ID 12: Quản lý hồ sơ/giấy tờ của công dân và tổ chức
+* Thống kê phân loại hồ sơ theo trạng thái hồ sơ (sử dụng một menu bên phải của portlet) 
+* Xem danh sách hồ sơ của cá nhân/tổ chức (có lọc theo trạng thái xử lý)
 * Thêm mới hồ sơ với thủ tục lựa chọn 
 * Xem/sửa nội dung một hồ sơ, gửi hồ sơ để xử lý 
-* Xem kết quả xử lý mới nhất của các hồ sơ 
+* Xem kết quả xử lý mới nhất của các hồ sơ
+* Tra cứu lịch sử các giao dịch xử lý của hồ sơ 
+* Tra cứu giấy tờ của cá nhân/tổ chức

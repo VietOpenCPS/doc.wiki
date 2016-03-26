@@ -119,7 +119,7 @@ Danh mục hình vẽ:
 * Hình giao diện xem sửa mẫu hồ sơ
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/11dossiermgtdossiertemplateedit.png)
 * Hình giao diện xem danh sách các thủ tục liên quan đến mẫu hồ sơ
-![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/11dossiermgtdossiertemplateedit.png)
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/11dossiermgtdossiertemplateserviceinfo.png)
 * Hình giao diện cập nhật danh sách các thành phần trong mẫu hồ sơ
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/11dossiermgtdossierpartlist.png)
 * Hình giao diện cập nhật một thành phần trong mẫu hồ sơ
@@ -159,4 +159,3 @@ Danh mục hình vẽ:
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtfrontofficedossieraction.png)
 * Hình giao diện tra cứu giấy tờ
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtfrontofficedossierfilelist.png)
-

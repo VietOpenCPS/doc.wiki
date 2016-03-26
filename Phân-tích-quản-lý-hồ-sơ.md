@@ -4,12 +4,13 @@ Dữ liệu form được lưu theo định dạng của json
 ####Các entity dữ liệu
 
 Entity - dossiertemplate quản lý các mẫu hồ sơ dùng cho thủ tục hành chính
-* templateNo: Số hiệu quản lý mẫu hồ sơ
+* templateNo: Số hiệu quản lý mẫu hồ sơ, phải tương đồng giữa 2 hệ thống
 * templateName: Tên mẫu hồ sơ tạo ra
 * description: Mô tả hướng dẫn sử dụng mẫu hồ sơ
 
 Entity - dossierpart quản lý cấu trúc thành phần của mẫu hồ sơ
 * dossierTemplateId: Tham chiếu mẫu hồ sơ chứa thành phần
+* partNo: Mã số thành phần, phải tương đồng giữa 2 hệ thống để trao đổi hồ sơ
 * partName: Tên hiển thị của thành phần hồ sơ
 * partTip: Mô tả hướng dẫn cho thành phần hồ sơ
 * partType: Kiểu thành phần 1: một loại giấy, 2: giấy tờ khác, 3: danh sách tùy chọn, 4: hồ sơ con (multiple) 
@@ -29,6 +30,7 @@ Entity - serviceconfig quản lý cấu hình dịch vụ công thực hiện tr
 * serviceMode: 0-inactive, 1-local, 2-remote (trường hợp local thì phải chọn cơ quan từ workingunit) 
 
 Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
+* uuid: mã duy nhất của hồ sơ được dùng trong trao đổi
 * organizationId: Ánh xạ tới tổ chức tạo ra hồ sơ (trường audit)
 * serviceInfoId: Tham chiếu thủ tục hành chính           
 * dossierTemplateId: Tham chiếu mẫu hồ sơ sử dụng
@@ -83,12 +85,14 @@ Entity - dossierlog ghi log toàn bộ quá trình xử lý hồ sơ
 * updateDatetime: Ngày cập nhật thông tin xử lý
  
 Entity filegroup quản lý nhóm giấy tờ trong một hồ sơ
+* uuid: mã duy nhất của nhóm hồ sơ được dùng trong trao đổi
 * dossierId: Tham chiếu hồ sơ chứa giấy tờ
 * dossierPartId: Tham chiếu thành phần của hồ sơ của nhóm (chỉ áp dụng cho thành phần hồ sơ con)
 * displayName: Tên hiển thị nhóm
 * removed: Cờ đánh dấu nhóm hồ sơ bị xóa
 
 Entity dossierfile quản lý các giấy tờ trong một hồ sơ
+* uuid: mã duy nhất của tài liệu được dùng trong trao đổi
 * dossierId: Tham chiếu hồ sơ chứa giấy tờ
 * dossierPartId: Tham chiếu thành phần của hồ sơ
 * templateFileId: Tham chiếu biểu mẫu của giấy tờ (lấy theo thành phần hồ sơ)
@@ -111,7 +115,20 @@ Tham khảo yêu cầu SRS [tại đây](https://github.com/VietOpenCPS/doc/tree
 * Cấu hình thủ tục hành chính cho các thành phần hồ sơ 
 
 Danh mục hình vẽ:
-* Hình
+* Hình giao diện quản lý danh sách mẫu hồ sơ
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/11dossiermgtdossiertemplatelist.png)
+* Hình giao diện xem sửa mẫu hồ sơ
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/11dossiermgtdossiertemplateedit.png)
+* Hình giao diện xem danh sách các thủ tục liên quan đến mẫu hồ sơ
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/11dossiermgtdossiertemplateedit.png)
+* Hình giao diện cập nhật danh sách các thành phần trong mẫu hồ sơ
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/11dossiermgtdossierpartlist.png)
+* Hình giao diện cập nhật một thành phần trong mẫu hồ sơ
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/11dossiermgtdossierpartedit.png)
+* Hình giao diện quản lý danh sách cấu hình các dịch vụ công
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/11dossiermgtserviceconfiglist.png)
+* Hình giao diện cập nhật cấu hình một dịch vụ công
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/11dossiermgtserviceconfigedit.png)
 
 ####Portlet - ID 12: Quản lý hồ sơ/giấy tờ của công dân và tổ chức
 * Thống kê phân loại hồ sơ theo trạng thái hồ sơ (sử dụng một menu bên phải của portlet) 
@@ -121,3 +138,26 @@ Danh mục hình vẽ:
 * Xem kết quả xử lý mới nhất của các hồ sơ
 * Tra cứu lịch sử các giao dịch xử lý của hồ sơ 
 * Tra cứu giấy tờ của cá nhân/tổ chức
+
+Danh mục hình vẽ:
+* Hình giao diện quản lý danh sách hồ sơ
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtfrontofficedossierlist.png)
+* Hình giao diện tạo mới hồ sơ
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtfrontofficedossiernew.png)
+* Hình giao diện sửa đổi thông tin hồ sơ
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtfrontofficedossierinfo.png)
+* Hình giao diện sửa đổi thành phần hồ sơ
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtfrontofficedossierfile.png)
+* Hình giao diện chuẩn bị giấy tờ trong thành phần hồ sơ
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtfrontofficedossierpart.png)
+* Hình giao diện tải và nạp giấy tờ trong hồ sơ
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtfrontofficedossierfile.png)
+* Hình giao diện xem kết quả hồ sơ
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtfrontofficedossierresult.png)
+* Hình giao diện xem lịch sử giao dịch
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtfrontofficedossierresult_1.png)
+* Hình giao diện các thao tác trên hồ sơ
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtfrontofficedossieraction.png)
+* Hình giao diện tra cứu giấy tờ
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtfrontofficedossierfilelist.png)
+

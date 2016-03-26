@@ -51,7 +51,6 @@ Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
 * contactTelNo: Số điện thoại liên lạc
 * contactEmail: Địa chỉ email
 * note: Ghi chú hồ sơ  
-* autoResume: Tóm tắt nội dung hồ sơ (được trích tự động bởi phần mềm)
 * submitDatetime: Ngày hồ sơ đã gửi thành công trên hệ thống online
 * receiveDatetime: Ngày tiếp nhận hồ sơ lần đầu
 * receptionNo: Số được tiếp nhận 

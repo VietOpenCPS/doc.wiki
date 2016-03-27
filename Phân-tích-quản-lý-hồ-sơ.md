@@ -152,7 +152,7 @@ Danh mục hình vẽ:
 * Hình giao diện xem kết quả hồ sơ
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtfrontofficedossierresult.png)
 * Hình giao diện xem lịch sử giao dịch
-![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtfrontofficedossierresult_1.png)
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtfrontofficedossierhistory.png)
 * Hình giao diện các thao tác trên hồ sơ
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtfrontofficedossieraction.png)
 * Hình giao diện tra cứu giấy tờ

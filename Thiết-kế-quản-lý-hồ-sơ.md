@@ -8,6 +8,7 @@ Các giấy tờ của công dân được lưu trữ theo đường dẫn [grou
 - [userid] mã id của tài khoản công dân
 - [dossierNo] số thứ tự của hồ sơ
 - [filename] tên tệp lưu trữ
+
 Các giấy tờ của tổ chức được lưu trữ theo đường dẫn [groupId]/OpenCPS/dossierfiles/bussiness/[orgid]/[dossierNo]/[filename]
 - [groupId] là thư mục home của site lưu trữ dữ liệu
 - [orgid] mã id của tài khoản tổ chức

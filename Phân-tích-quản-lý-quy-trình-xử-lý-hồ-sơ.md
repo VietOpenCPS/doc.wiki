@@ -12,8 +12,10 @@ Entity - processstep định nghĩa các bước xử lý trong quy trình
 * serviceProcessId: Tham chiếu quy trình chứa bước xử lý        
 * stepName: Tên bước trong quy trình          
 * sequenceNo: Số thứ tự bước trong quy trình
-* daysDuration: Số ngày cần thiết để xử lý trong quy trình 
+* daysDuration: Số ngày cần thiết để xử lý bước trong quy trình 
 * inputForm: Form động xử lý riêng của bước trong quy trình
+
+_Cần phân biệt trạng thái hồ sơ là góc nhìn của công dân và tổ chức; bước xử lý là góc nhìn quy trình của cán bộ xử lý hồ sơ. Có thể có rất nhiều bước xử lý trong quy trình nhưng số trạng thái hồ sơ là hữu hạn đối với người làm thủ tục_
 
 Entity - steppermission định nghĩa các vai trò được xử lý trên hồ sơ 
 * processStepId: Tham chiếu bước xử lý        
@@ -27,22 +29,27 @@ Entity - stepflow định nghĩa luồng dịch chuyển giữa các bước
    * delay mm: dịch chuyển tự động sau một thời gian mm phút
    * abc
 * actionName: Tên mô tả hành động xử lý hồ sơ (đươc hiển thị trên nút của form xử lý)     
-* dossierStatus: Kết thúc một bước hồ sơ được phân trạng thái mới
-* userAssignment: Đánh dấu bước này phải được phân công cụ thể người xử lý.
-* newProcessOrder: Chuyển dịch tạo phiếu xử lý (con) mới để thực hiện //
-* rollbackable: Cờ đánh dấu luồng chuyển dịch có thể thực hiện rollback hay không
+* dossierStatus: Trạng thái mới của phiếu xử lý sau khi thực hiện chuyển dịch
+* userAssignment: Đánh dấu bước này phải có phân công cụ thể người xử lý cho bước tiếp theo.
+* dossierPartNo: Chuyển dịch để xử lý thành phần hồ sơ riêng có mã No (tạo ra phiếu xử lý mới)
           
 Entity - processorder quản lý các phiếu xử lý hồ sơ
 * govAgencyId: Tham chiếu tổ chức thực hiện xử lý thủ tục
 * dossierId: Tham chiếu hồ sơ được thực hiện xử lý
-* serviceProcessId: Tham chiếu quy trình xử lý hồ sơ
-* parentProcessOrderId: Tham chiếu phiếu xử lý cha. Một hồ sơ luôn có một phiếu xử lý gốc và có thể có nhiều phiếu phụ
-* processStepId: Tham chiếu bước xử lý hiện tại của phiếu
-* dossierStatus: Trạng thái hiện tại của phiếu xử lý
-* lastDatetime: Ngày cập nhật phiếu xử lý lần cuối
-* lastStepFlowId: Bước xử lý cuối cùng của phiếu xử lý
-* orderNote: Ghi chú xử lý hồ sơ
+* fileGroupId: Tham chiếu thành phần hồ sơ riêng được xử lý (null nếu là phiếu xử lý cho hồ sơ chính)
+* processStepId: Tham chiếu bước xử lý hiện tại của phiếu (=0 kết thúc xử lý phiếu)
+* lastDatetime: Ngày thực hiện xử lý cuối cùng
+* takeActionUserId: Cán bộ xử lý phiếu hồ sơ cuối cùng
+* actionNote: Ghi chú của người xử lý hồ sơ
 * assignToUserId: Cán bộ được phân công xử lý hồ sơ
 
+Entity - orderhistory quản lý lịch sử của các phiếu xử lý hồ sơ
+* processOrderId: Tham chiếu phiếu xử lý   
+* daysDoing: Số ngày đã thực hiện xử lý 
+* daysDelay: Số ngày bị trễ hẹn so với quy định
+* actionDate: Ngày thực hiện xử lý 
+* actionName: Tên hành động
+* actionNote: Ghi chú của người xử lý hồ sơ
+* takeActionUserId: Người xử lý
 
-
+_Khi các action được thực hiện trong quy trình thì có thể tạo ra các log chuyển dịch trạng thái của hồ sơ tương ứng. Log này sẽ được đồng bộ với hệ thống frontoffice để công dân và tổ chức biết quá trình xử lý hồ sơ_

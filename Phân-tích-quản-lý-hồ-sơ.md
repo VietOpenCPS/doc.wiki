@@ -28,7 +28,7 @@ Entity - serviceconfig quản lý cấu hình dịch vụ công thực hiện tr
 * govAgencyName: Tên cơ quan thực hiện thủ tục
 * govAgencyId: Mã organizationId trong Liferay (nếu cơ quan thực hiện là local)
 * serviceMode: 0-inactive, 1-local, 2-remote (trường hợp local thì phải chọn cơ quan từ workingunit)
-* serviceProcessId: tham chiếu quan hệ 1-n với quy trình xử lý thủ tục 
+* serviceProcessId: để dành tham chiếu quan hệ n-1 với quy trình xử lý thủ tục (serviceprocess)
 
 Việc cấu hình thành phần hồ sơ và cấu hình dịch vụ công phải giống nhau về dữ liệu giữa hệ thống backoffice và frontoffice
 

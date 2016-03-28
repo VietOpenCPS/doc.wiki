@@ -17,7 +17,7 @@ Nội dung cuộc họp:
  - Thảo luận về danh sách chức năng phần Quản trị hệ thống
  - Thống nhất nhân sự các công việc của nhóm Giải pháp
 
- [Chi tiết nội dung buổi họp]( https://github.com/VietOpenCPS/doc/blob/master/Meetups/20160328/Brainstorming_28.03.2016.ods )
+ [Chi tiết nội dung buổi họp]( https://github.com/VietOpenCPS/doc/blob/master/Meetups/20160328/OpenCPS_MOM_28032016.odt )
 
 **28/03/2016**
 

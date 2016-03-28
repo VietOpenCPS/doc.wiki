@@ -74,10 +74,21 @@ Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
    * denied: hồ sơ bị từ chối tiếp nhận
    * waiting: hồ sơ đang được chờ bổ sung giấy tờ
    * canceled: hồ sơ đã được rút bởi cá nhân, tổ chức
-   * done: hồ sơ đã có kết quả (hoàn thành xử lý)
-   * archived: hồ sơ đã trả kết quả và đưa vào lưu trữ
+   * done: hồ sơ đã hoàn thành xử lý (nằm ở bộ phận một cửa)
+   * returned: hồ sơ đã trả kết quả
+   * archived: hồ sơ đã được cất vào kho lưu trữ (kết thúc hoàn toàn thủ tục)
    * system: hồ sơ đang được hệ thống xử lý (khi trao đổi giữa frontoffice và backoffice) 
 * daysDelay: Số ngày xử lý trễ (được tính tự động) dựa trên estimateDatetime và finishDatetime
+
+Entity - subdossierstatus quản lý trạng thái xử lý đối với các thành phần hồ sơ riêng
+* dossierId: Tham chiếu hồ sơ
+* fileGroupId: Tham chiếu thành phần hồ sơ riêng
+* statusInfo: Thông báo tình trạng mới nhất xử lý hồ sơ
+* messageInfo: Thông tin trao đổi xử lý hồ sơ
+* updateDatetime: Ngày cập nhật thông tin cuối cùng
+* dossierStatus: Trạng thái xử lý đối với thành phần hồ sơ riêng
+
+_Như vậy một hồ sơ có thể có nhiều trạng thái khác nhau phụ thuộc vào quá trình xử lý đối với thành phần hồ sơ riêng của nó._
 
 Entity - dossierlog ghi log toàn bộ quá trình xử lý hồ sơ
 * dossierId: Tham chiếu hồ sơ

@@ -4,6 +4,7 @@ Entity - serviceprocess quản lý các quy trình giải quyết thủ tục h�
 * processNo: Số hiệu quy trình
 * processName: Tên quy trình tạo ra
 * description: Mô tả hướng dẫn áp dụng quy trình
+* organisationId: Cơ quan áp dụng quy trình. Lựa chọn từ danh mục các org được ánh xạ với workingunit (có isEmployer là 1)
 
 Quan hệ 1-n với serviceconfig trong định nghĩa dịch vụ công cấp 3.
 
@@ -16,7 +17,7 @@ Entity - processstep định nghĩa các bước xử lý trong quy trình
 
 Entity - steppermission định nghĩa các vai trò được xử lý trên hồ sơ 
 * processStepId: Tham chiếu bước xử lý        
-* roleId: Tham chiếu role được phép xử lý bước. Các role này phải tương ứng với các chức vụ trong cơ quan.
+* roleId: Tham chiếu role được phép xử lý bước. Các role này phải tương ứng với các chức vụ trong cơ quan thực hiện.
 
 Entity - stepflow định nghĩa luồng dịch chuyển giữa các bước
 * serviceProcessId: Tham chiếu quy trình xử lý          

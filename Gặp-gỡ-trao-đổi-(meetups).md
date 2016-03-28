@@ -1,4 +1,25 @@
 **28/03/2016**
+**Họp nhóm giải pháp**
+
+Thành phần tham gia:
+
+* FDS: 
+ - Anh Lê Phú Cường
+ - Anh Vũ Minh Cương
+* VidaGIS:
+ - Anh Tạ Duy Mạnh
+ - Anh Nguyễn Hồng Phương
+* Bitsco:
+ - Anh Hứa Đức Lâm
+
+Nội dung cuộc họp:
+
+ - Thảo luận về danh sách chức năng phần Quản trị hệ thống
+ - Thống nhất nhân sự các công việc của nhóm Giải pháp
+
+ [Chi tiết nội dung buổi họp]( https://github.com/VietOpenCPS/doc/blob/master/Meetups/20160328/Brainstorming_28.03.2016.ods )
+
+**28/03/2016**
 
 Thành phần tham gia:
 

@@ -21,3 +21,7 @@
 * [[Mô tả SRS|Phân tích quản lý hồ sơ]] 
 * [[Mô tả SDD|Thiết kế quản lý hồ sơ]] 
 
+####Mô đun quy trình xử lý hồ sơ (backoffice) - processmgt
+* [[Mô tả URS|Mô đun quản lý quy trình xử lý hồ sơ]]
+* [[Mô tả SRS|Phân tích quản lý quy trình xử lý hồ sơ]] 
+* [[Mô tả SDD|Thiết kế quản lý quy trình xử hồ sơ]] 

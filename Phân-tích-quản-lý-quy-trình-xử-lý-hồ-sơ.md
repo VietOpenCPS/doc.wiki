@@ -1,0 +1,32 @@
+###Các entity dữ liệu
+
+Entity - serviceprocess quản lý các quy trình giải quyết thủ tục hành chính
+* processNo: Số hiệu quy trình
+* processName: Tên quy trình tạo ra
+* description: Mô tả hướng dẫn áp dụng quy trình
+
+Quan hệ 1-n với serviceconfig trong định nghĩa dịch vụ công cấp 3.
+
+Entity - processstep định nghĩa các bước xử lý trong quy trình 
+* serviceProcessId: Tham chiếu quy trình chứa bước xử lý        
+* stepName: Tên bước trong quy trình          
+* sequenceNo: Số thứ tự bước trong quy trình
+* daysDuration: Số ngày cần thiết để xử lý trong quy trình 
+* inputForm: Form động xử lý riêng của bước trong quy trình
+
+Entity - steppermission định nghĩa các vai trò được xử lý trên hồ sơ 
+* processStepId: Tham chiếu bước xử lý        
+* roleId: Tham chiếu role được phép xử lý bước
+
+Entity - stepflow định nghĩa luồng dịch chuyển giữa các bước
+* serviceProcessId: Tham chiếu quy trình xử lý          
+* preProcessStepId: Trạng thái nguồn = 0 là trạng thái bắt đầu của quy trình (khi hồ sơ chưa có)      
+* postProcessStepId: Trạng thái đích = 0 là trạng thái kết thúc của quy trình xử lý (khi hồ sơ đã đóng, không còn xử lý nữa)
+* autoCondition: Mã điều kiện để tự động chuyển dịch bước sang bước tiếp theo.
+   * delay mm: dịch chuyển tự động sau một thời gian mm phút
+   * abc
+* actionName: Tên mô tả hành động xử lý hồ sơ (đươc hiển thị trên nút của form xử lý)     
+* dossierStatus: Kết thúc một bước hồ sơ được phân trạng thái mới
+* userAssignment: Đánh dấu bước này phải được phân công cụ thể người xử lý.
+* newProcessOrder: Chuyển dịch tạo phiếu xử lý (con) mới để thực hiện //
+          

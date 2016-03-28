@@ -1,3 +1,35 @@
+**28/03/2016**
+
+Thành phần tham gia:
+
+* FDS:
+  - Vũ Đăng Khoa : khoavd@fds.vn
+  - Nguyễn Thành Trung: trungnt@fds.vn
+  - Lê Tiến Dũng : dunglt@fds.vn
+
+Nội dung:
+
+- Rà soát lại các module đã thực hiện:
+  - Module danh mục: hoàn thiện phần quản trị, taglib cho hiển thị danh mục dạng select box.
+  - Module quản lý cán bộ: hoàn thiện phần quản lý đơn vị, chức vụ và quản lý cán bộ. Trong sáng 28/03 DungLT hoàn thiện nốt phần thêm permission action. Hoàn thiện chức năng quản lý tài khoản cá nhân (User Profile).
+
+- Kế hoạch tiếp theo
+  - Module quản lý tài khoản người dùng
+    - Kế hoạch: 28/03/2016 đến 01/04/2016
+    - Người chịu trách nhiệm chính: TrungNT - FDS
+    - Nhóm: TrungNT+DungLT (FDS)
+    - Danh sách chức năng (doc/SDD/opencps_sdd_plan.ods sheet sreen: 20-37)
+  
+  -  Module dịch vụ công mức độ 2
+    - Kế hoạch: 28/03/2016 đến 01/04/2016
+    - Người chịu trách nhiệm chính: KhoaVD - FDS
+    - Nhóm: KhoaVD + TrungNT (FDS)
+    - Danh sách chức năng (doc/SDD/opencps_sdd_plan.ods sheet sreen: 38-48)
+ 
+- Trao đổi công việc:
+  - Báo cáo cuổi ngày các công việc đã hoàn thiện, các nhóm gửi cho trưởng nhóm, trưởng nhóm tổng hợp gửi lại cho dev lead dự án.
+  - Chuẩn hóa lại cách viết hàm backend, khi viết fontend cần theo cách viết giao diện của Liferay về cách chia cột, cách sử dụng các hàm aui-input, search-container.
+
 **23/03/2016**
 Buổi họp thứ hai của nhóm hạ tầng + bảo mật. Tan.NV trình bày slide và demo về giải pháp sử dung Docker, sau đó thảo luận về xây dựng giải pháp đảm bảo tính sẵn sàng cao, scale hệ thống, ... [Chi tiết nội dung buổi họp](https://github.com/VietOpenCPS/doc/wiki/H%E1%BB%8Dp-nh%C3%B3m-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-m%E1%BA%ADt-ng%C3%A0y-23-03-2016)
 

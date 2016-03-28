@@ -58,8 +58,6 @@ Danh sách màn hình:
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/servicemgt/9servicemgtservicedomain.png)
  
 ####Portlet - ID 10: Tra cứu thủ tục hành chính (trang frontoffice)
-* Hiển thị danh mục cấp 1 nhóm tổ chức (menu phải - tên với số thủ tục)
-* Hiển thị danh mục cấp 1 nhóm nghiệp vụ (menu phải - tên với số thủ tục)
 * Hiển thị danh sách thủ tục hành chính
 * Lọc thủ tục hành chính theo các theo phân nhóm tổ chức và phân nhóm nghiệp vụ 
 * Tìm kiếm thủ tục hành chính theo từ khóa fulltext
@@ -70,3 +68,11 @@ Danh sách màn hình:
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/servicemgt/10servicemgtserviceinfodirectorylist.png) 
 * Màn hình tra cứu chi tiết thủ tục hành chính
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/servicemgt/10servicemgtserviceinfodirectorydetail.png) 
+
+####Portlet - ID 11: Menu hiển thị phân loại hồ sơ (trang frontoffice)
+* Hiển thị danh mục cấp 1 nhóm cấp hành chính (menu phải - tên với số thủ tục)
+* Hiển thị danh mục cấp 1 nhóm lĩnh vực nghiệp vụ (menu phải - tên với số thủ tục)
+
+Danh sách màn hình:
+* Màn hình menu phân nhóm thủ tục hành chính 
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/servicemgt/11servicemgtserviceinfodirectorymenu.png) 

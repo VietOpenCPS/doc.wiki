@@ -109,28 +109,27 @@ Entity dossierfile quản lý các giấy tờ trong một hồ sơ
 
 Tham khảo yêu cầu SRS [tại đây](https://github.com/VietOpenCPS/doc/tree/master/SRS/dossiermgt)
 
-####Portlet - ID 11: Quản lý cấu hình dịch vụ công trực tuyến (cấp 3)
+####Portlet - ID 12: Quản lý cấu hình dịch vụ công trực tuyến (cấp 3)
 * Xem/thêm/sửa/xóa thành phần hồ sơ (giao diện tương tự quản lý cây thư mục)
 * Cấu hình thủ tục hành chính cho các thành phần hồ sơ 
 
 Danh mục hình vẽ:
 * Hình giao diện quản lý danh sách mẫu hồ sơ
-![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/11dossiermgtdossiertemplatelist.png)
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtdossiertemplatelist.png)
 * Hình giao diện xem sửa mẫu hồ sơ
-![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/11dossiermgtdossiertemplateedit.png)
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtdossiertemplateedit.png)
 * Hình giao diện xem danh sách các thủ tục liên quan đến mẫu hồ sơ
-![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/11dossiermgtdossiertemplateserviceinfo.png)
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtdossiertemplateserviceinfo.png)
 * Hình giao diện cập nhật danh sách các thành phần trong mẫu hồ sơ
-![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/11dossiermgtdossierpartlist.png)
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtdossierpartlist.png)
 * Hình giao diện cập nhật một thành phần trong mẫu hồ sơ
-![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/11dossiermgtdossierpartedit.png)
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtdossierpartedit.png)
 * Hình giao diện quản lý danh sách cấu hình các dịch vụ công
-![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/11dossiermgtserviceconfiglist.png)
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtserviceconfiglist.png)
 * Hình giao diện cập nhật cấu hình một dịch vụ công
-![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/11dossiermgtserviceconfigedit.png)
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtserviceconfigedit.png)
 
-####Portlet - ID 12: Quản lý hồ sơ/giấy tờ của công dân và tổ chức
-* Thống kê phân loại hồ sơ theo trạng thái hồ sơ (sử dụng một menu bên phải của portlet) 
+####Portlet - ID 13: Quản lý hồ sơ/giấy tờ của công dân và tổ chức
 * Xem danh sách hồ sơ của cá nhân/tổ chức (có lọc theo trạng thái xử lý)
 * Thêm mới hồ sơ với thủ tục lựa chọn 
 * Xem/sửa nội dung một hồ sơ, gửi hồ sơ để xử lý 
@@ -140,20 +139,28 @@ Danh mục hình vẽ:
 
 Danh mục hình vẽ:
 * Hình giao diện quản lý danh sách hồ sơ
-![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtfrontofficedossierlist.png)
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/13dossiermgtfrontofficedossierlist.png)
 * Hình giao diện tạo mới hồ sơ
-![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtfrontofficedossiernew.png)
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/13dossiermgtfrontofficedossiernew.png)
 * Hình giao diện sửa đổi thông tin hồ sơ
-![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtfrontofficedossierinfo.png)
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/13dossiermgtfrontofficedossierinfo.png)
 * Hình giao diện chuẩn bị giấy tờ trong thành phần hồ sơ
-![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtfrontofficedossierpart.png)
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/13dossiermgtfrontofficedossierpart.png)
 * Hình giao diện tải và nạp giấy tờ trong hồ sơ
-![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtfrontofficedossierfile.png)
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/13dossiermgtfrontofficedossierfile.png)
 * Hình giao diện xem kết quả hồ sơ
-![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtfrontofficedossierresult.png)
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/13dossiermgtfrontofficedossierresult.png)
 * Hình giao diện xem lịch sử giao dịch
-![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtfrontofficedossierhistory.png)
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/13dossiermgtfrontofficedossierhistory.png)
 * Hình giao diện các thao tác trên hồ sơ
-![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtfrontofficedossieraction.png)
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/13dossiermgtfrontofficedossieraction.png)
 * Hình giao diện tra cứu giấy tờ
-![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/12dossiermgtfrontofficedossierfilelist.png)
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/13dossiermgtfrontofficedossierfilelist.png)
+
+####Portlet - ID 14: Menu phân loại trạng thái hồ sơ
+* Thống kê phân loại số hồ sơ theo trạng thái hồ sơ
+
+Danh mục hình vẽ:
+* Hình menu danh mục trạng thái hồ sơ
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/14dossiermgtdossiermenu.png)
+  

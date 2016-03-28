@@ -25,3 +25,4 @@ Việc xử lý hồ sơ và chuyển dịch trạng thái trong OpenCPS là m�
 * Frontoffice nhận thông báo trạng thái mới, xử lý chuyển hồ sơ từ trạng thái system sang trạng thái chờ tiếp nhận.
 
 Quá trình xử lý như trên được áp dụng cho mọi dịch chuyển trạng thái hồ sơ luôn phải thông qua trạng thái system để tiến trình ngầm xử lý: A->System->B->System->C->System->D->...  
+Xem bài viết [tại đây](http://www.liferaysavvy.com/2013/11/lifeay-message-bus-portlethandling-bulk.html) hướng dẫn cách tạo tiến trình xử lý ngầm và gửi thông điệp qua MessageBus trên Liferay.

@@ -6,7 +6,7 @@
 * [[Mô tả SRS|Mô đun quản lý người dùng cán bộ]]
 * [[Mô tả SDD|Thiết kế mô đun quản lý người dùng cán bộ]] 
 
-####Mô đun quản lý đăng kí tài khoản công dân, doanh nghiệp, tổ chức - accountmgt
+####Mô đun quản lý tài khoản công dân, tổ chức - accountmgt
 * [[Mô tả URS|Mô đun quản lý đăng kí tài khoản công dân, doanh nghiệp, tổ chức]]
 * [[Mô tả SRS|Phân tích mô đun quản lý đăng kí tài khoản công dân, doanh nghiệp, tổ chức]]
 * [[Mô tả SDD|Thiết kế mô đun quản lý đăng kí tài khoản công dân, doanh nghiệp, tổ chức]] 
@@ -20,5 +20,4 @@
 * [[Mô tả URS|Mô đun quản lý dịch vụ công cấp 3]]
 * [[Mô tả SRS|Phân tích quản lý hồ sơ]] 
 * [[Mô tả SDD|Thiết kế quản lý hồ sơ]] 
-
 

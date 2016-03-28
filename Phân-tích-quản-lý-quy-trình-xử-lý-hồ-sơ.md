@@ -16,7 +16,7 @@ Entity - processstep định nghĩa các bước xử lý trong quy trình
 
 Entity - steppermission định nghĩa các vai trò được xử lý trên hồ sơ 
 * processStepId: Tham chiếu bước xử lý        
-* roleId: Tham chiếu role được phép xử lý bước
+* roleId: Tham chiếu role được phép xử lý bước. Các role này phải tương ứng với các chức vụ trong cơ quan.
 
 Entity - stepflow định nghĩa luồng dịch chuyển giữa các bước
 * serviceProcessId: Tham chiếu quy trình xử lý          

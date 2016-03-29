@@ -98,7 +98,10 @@ Entity - dossierlog ghi log toàn bộ quá trình xử lý hồ sơ
 * dossierStatus: Trạng thái hồ sơ, tham chiếu danh mục DOSSIER_STATUS
 * statusInfo: Tình trạng mới nhất xử lý hồ sơ
 * messageInfo: Thông tin trao đổi xử lý hồ sơ
-* updateDatetime: Ngày cập nhật thông tin xử lý
+* updateDatetime: Ngày cập nhật thông tin xử lý trạng thái hồ sơ
+* syncDatetime: Ngày giờ đã đồng bộ thành công trạng thái từ backoffice tới frontoffice
+
+_Khi backoffice và frontoffice nằm cùng hệ thống thì syncDatetime luôn là updateDatetime thể hiện việc đồng bộ luôn thành công ngay tức khắc._
  
 Entity filegroup quản lý nhóm giấy tờ trong một hồ sơ
 * uuid: mã duy nhất của nhóm hồ sơ được dùng trong trao đổi
@@ -106,6 +109,7 @@ Entity filegroup quản lý nhóm giấy tờ trong một hồ sơ
 * dossierPartId: Tham chiếu thành phần của hồ sơ của nhóm (chỉ áp dụng cho thành phần hồ sơ con)
 * displayName: Tên hiển thị nhóm
 * removed: Cờ đánh dấu nhóm hồ sơ bị xóa
+* syncDatetime: Ngày giờ đã gửi đồng bộ dữ liệu giữa frontoffice và backoffice
 
 Entity dossierfile quản lý các giấy tờ trong một hồ sơ
 * uuid: mã duy nhất của tài liệu được dùng trong trao đổi

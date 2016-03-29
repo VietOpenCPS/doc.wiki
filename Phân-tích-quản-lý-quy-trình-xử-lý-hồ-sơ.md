@@ -10,16 +10,17 @@ Quan hệ 1-n với serviceconfig trong định nghĩa dịch vụ công cấp 3
 
 Entity - processstep định nghĩa các bước xử lý trong quy trình 
 * serviceProcessId: Tham chiếu quy trình chứa bước xử lý        
-* stepName: Tên bước trong quy trình          
+* stepName: Tên bước trong quy trình
 * sequenceNo: Số thứ tự bước trong quy trình
 * daysDuration: Số ngày cần thiết để xử lý bước trong quy trình 
-* inputForm: Form động xử lý riêng của bước trong quy trình
+* dossierPartId: Tham chiếu thành phần hồ sơ (giấy tờ ra) được xử lý tại bước 
 
 _Cần phân biệt trạng thái hồ sơ là góc nhìn của công dân và tổ chức; bước xử lý là góc nhìn quy trình của cán bộ xử lý hồ sơ. Có thể có rất nhiều bước xử lý trong quy trình nhưng số trạng thái hồ sơ là hữu hạn đối với người làm thủ tục_
 
-Entity - steppermission định nghĩa các vai trò được xử lý trên hồ sơ 
+Entity - stepallowance định nghĩa các vai trò được xử lý trên hồ sơ 
 * processStepId: Tham chiếu bước xử lý        
-* roleId: Tham chiếu role được phép xử lý bước. Các role này phải tương ứng với các chức vụ trong cơ quan thực hiện.
+* roleId: Tham chiếu role được phân quyền. Các role này phải tương ứng với các chức vụ trong cơ quan thực hiện.
+* readOnly: Chỉ được xem không được thực hiện các thao tác 
 
 Entity - stepflow định nghĩa luồng dịch chuyển giữa các bước
 * serviceProcessId: Tham chiếu quy trình xử lý          
@@ -31,7 +32,8 @@ Entity - stepflow định nghĩa luồng dịch chuyển giữa các bước
 * actionName: Tên mô tả hành động xử lý hồ sơ (đươc hiển thị trên nút của form xử lý)     
 * dossierStatus: Trạng thái mới của phiếu xử lý sau khi thực hiện chuyển dịch
 * userAssignment: Đánh dấu bước này phải có phân công cụ thể người xử lý cho bước tiếp theo.
-* dossierPartNo: Chuyển dịch để xử lý thành phần hồ sơ riêng có mã No (tạo ra phiếu xử lý mới)
+* dataValidation: Cờ đánh dấu chỉ cho phép chuyển dịch sau khi đã có dữ liệu mới sinh ra tại bước xử lý
+* sync
           
 Entity - processorder quản lý các phiếu xử lý hồ sơ
 * govAgencyId: Tham chiếu tổ chức thực hiện xử lý thủ tục
@@ -42,7 +44,9 @@ Entity - processorder quản lý các phiếu xử lý hồ sơ
 * takeActionUserId: Cán bộ xử lý phiếu hồ sơ cuối cùng
 * actionNote: Ghi chú của người xử lý hồ sơ
 * assignToUserId: Cán bộ được phân công xử lý hồ sơ
-
+* orderData: Nội dung dữ liệu được tạo ra trong quá trình xử lý hồ sơ thông qua form động
+* dossierStatus: Trạng thái xử lý hồ sơ hiện tại. Nếu ở trạng thái system tức là đang chờ hệ thống xử lý. Còn ở các trạng thái khác là đang chờ tác nhân ngoàixuwr l (cán bộ, công dân, tổ chức)
+s
 Entity - orderhistory quản lý lịch sử của các phiếu xử lý hồ sơ
 * processOrderId: Tham chiếu phiếu xử lý   
 * daysDoing: Số ngày đã thực hiện xử lý 

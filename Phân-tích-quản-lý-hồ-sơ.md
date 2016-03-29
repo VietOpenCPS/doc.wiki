@@ -123,6 +123,7 @@ Entity dossierfile quản lý các giấy tờ trong một hồ sơ
 * dossierFileNo: số hiệu giấy tờ dùng trong quản lý (ví dụ số biên bản, số giấy phép,...) 
 * removed: Cờ đánh dấu giấy tờ này đã bị xóa, không còn sử dụng (lưu lại để xem vết sửa đổi)
 * original: Cờ đánh dấu giấy tờ là giấy tờ gốc được tải lên hệ thống hoặc được trả về từ kết quả thủ tục
+* syncDatetime: Ngày giờ đã gửi đồng bộ dữ liệu giữa frontoffice và backoffice
 
 Tham khảo yêu cầu SRS [tại đây](https://github.com/VietOpenCPS/doc/tree/master/SRS/dossiermgt)
 

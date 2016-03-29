@@ -40,14 +40,13 @@ Entity - processorder quản lý các phiếu xử lý hồ sơ
 * dossierId: Tham chiếu hồ sơ được thực hiện xử lý
 * fileGroupId: Tham chiếu thành phần hồ sơ riêng được xử lý (null nếu là phiếu xử lý cho hồ sơ chính)
 * processStepId: Tham chiếu bước xử lý hiện tại của phiếu (=0 kết thúc xử lý phiếu)
-* takeActionUserId: Người xử lý hồ sơ cuối cùng
+* actionUserId: Người xử lý hồ sơ cuối cùng
 * actionDatetime: Thời điểm xử lý hồ sơ cuối cùng
 * actionNote: Ghi chú xử lý hồ sơ kèm theo
 * assignToUserId: Cán bộ được phân công xử lý hồ sơ hiện tại
-* orderData: Nội dung dữ liệu được tạo ra trong quá trình xử lý hồ sơ thông qua form động
 * dossierStatus: Trạng thái xử lý hồ sơ hiện tại. Nếu ở trạng thái system tức là đang chờ hệ thống xử lý ngầm. Trạng thái error là xử lý bị lỗi. Còn ở các trạng thái khác là đang chờ tác nhân ngoài xử lý tiếp (cán bộ, công dân, tổ chức)
-* errorInfo: Thông báo lỗi xử lý hệ thống
-* updateDatetime: Ngày cập nhật xử lý thông tin cuối cùng
+* errorInfo: Thông báo lỗi xử lý của hệ thống
+* updateDatetime: Ngày cập nhật trạng thái xử lý hồ sơ cuối cùng
 
 Entity - actionhistory quản lý lịch sử của các phiếu xử lý hồ sơ (được sinh ra khi có chuyển dịch giữa các bước)
 * processOrderId: Tham chiếu phiếu xử lý   

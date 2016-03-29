@@ -1,4 +1,4 @@
-###Các entity dữ liệu
+####Các entity dữ liệu
 
 Entity - serviceprocess quản lý các quy trình giải quyết thủ tục hành chính
 * processNo: Số hiệu quy trình
@@ -62,4 +62,19 @@ Entity - actionhistory quản lý lịch sử của các phiếu xử lý hồ s
 * actionUserId: Người xử lý hồ sơ
 
 _Khi các action được thực hiện trong quy trình thì có thể tạo ra các log chuyển dịch trạng thái của hồ sơ tương ứng. Log này sẽ được đồng bộ với hệ thống frontoffice để công dân và tổ chức biết quá trình xử lý hồ sơ_
+
+####Portlet ID 15 - Quản lý quy trình xử lý hồ sơ
+* Định nghĩa quy trình
+* Cấu hình các bước xử lý, chuyển dịch giữa các bước xử lý trong quy trình
+
+Danh sách màn hình:
+
+####Portlet ID 16 - Quản lý việc xử lý hồ sơ của cán bộ
+* Xem các phiếu xử lý hồ sơ cần thực hiện
+* Thực hiện xử lý hồ sơ theo phân công
+
+
+
+
+
 

@@ -40,14 +40,16 @@ Entity - processorder quản lý các phiếu xử lý hồ sơ
 * dossierId: Tham chiếu hồ sơ được thực hiện xử lý
 * fileGroupId: Tham chiếu thành phần hồ sơ riêng được xử lý (null nếu là phiếu xử lý cho hồ sơ chính)
 * processStepId: Tham chiếu bước xử lý hiện tại của phiếu (=0 kết thúc xử lý phiếu)
-* lastDatetime: Ngày thực hiện xử lý cuối cùng
-* takeActionUserId: Cán bộ xử lý phiếu hồ sơ cuối cùng
-* actionNote: Ghi chú của người xử lý hồ sơ
-* assignToUserId: Cán bộ được phân công xử lý hồ sơ
+* takeActionUserId: Người xử lý hồ sơ cuối cùng
+* actionDatetime: Thời điểm xử lý hồ sơ cuối cùng
+* actionNote: Ghi chú xử lý hồ sơ kèm theo
+* assignToUserId: Cán bộ được phân công xử lý hồ sơ hiện tại
 * orderData: Nội dung dữ liệu được tạo ra trong quá trình xử lý hồ sơ thông qua form động
-* dossierStatus: Trạng thái xử lý hồ sơ hiện tại. Nếu ở trạng thái system tức là đang chờ hệ thống xử lý. Còn ở các trạng thái khác là đang chờ tác nhân ngoàixuwr l (cán bộ, công dân, tổ chức)
-s
-Entity - orderhistory quản lý lịch sử của các phiếu xử lý hồ sơ
+* dossierStatus: Trạng thái xử lý hồ sơ hiện tại. Nếu ở trạng thái system tức là đang chờ hệ thống xử lý ngầm. Trạng thái error là xử lý bị lỗi. Còn ở các trạng thái khác là đang chờ tác nhân ngoài xử lý tiếp (cán bộ, công dân, tổ chức)
+* errorInfo: Thông báo lỗi xử lý hệ thống
+* updateDatetime: Ngày cập nhật xử lý thông tin cuối cùng
+
+Entity - actionhistory quản lý lịch sử của các phiếu xử lý hồ sơ (được sinh ra khi có chuyển dịch giữa các bước)
 * processOrderId: Tham chiếu phiếu xử lý   
 * daysDoing: Số ngày đã thực hiện xử lý 
 * daysDelay: Số ngày bị trễ hẹn so với quy định
@@ -57,3 +59,4 @@ Entity - orderhistory quản lý lịch sử của các phiếu xử lý hồ s�
 * takeActionUserId: Người xử lý
 
 _Khi các action được thực hiện trong quy trình thì có thể tạo ra các log chuyển dịch trạng thái của hồ sơ tương ứng. Log này sẽ được đồng bộ với hệ thống frontoffice để công dân và tổ chức biết quá trình xử lý hồ sơ_
+

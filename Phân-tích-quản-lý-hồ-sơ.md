@@ -79,7 +79,8 @@ Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
    * done: hồ sơ đã hoàn thành xử lý (nằm ở bộ phận một cửa)
    * returned: hồ sơ đã trả kết quả
    * archived: hồ sơ đã được cất vào kho lưu trữ (kết thúc hoàn toàn thủ tục)
-   * system: hồ sơ đang được hệ thống xử lý (khi trao đổi giữa frontoffice và backoffice) 
+   * system: hồ sơ đang được hệ thống xử lý (khi trao đổi giữa frontoffice và backoffice)
+   * error: hồ sơ đang có lỗi xử lí trong hệ thống
 * daysDelay: Số ngày xử lý trễ (được tính tự động) dựa trên estimateDatetime và finishDatetime
 
 Entity - subdossierstatus quản lý trạng thái xử lý đối với các thành phần hồ sơ riêng

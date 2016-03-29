@@ -13,13 +13,15 @@ Entity - dossierpart quản lý cấu trúc thành phần của mẫu hồ sơ
 * partNo: Mã số thành phần, phải tương đồng giữa 2 hệ thống để trao đổi hồ sơ
 * partName: Tên hiển thị của thành phần hồ sơ
 * partTip: Mô tả hướng dẫn cho thành phần hồ sơ
-* partType: Kiểu thành phần 1: một loại giấy, 2: giấy tờ khác, 3: danh sách tùy chọn, 4: hồ sơ con (multiple) 
+* partType: Kiểu thành phần 1: giấy nộp vào, 2: nhóm giấy tờ khác, 3: nhóm tùy chọn, 4: hồ sơ riêng, 5: giấy xử lý trung gian, 6: giấy tờ kết quả.
 * parentId: Thành phần hồ sơ cha. 
 * sibling: Số thứ tự sắp xếp thành phần
 * treeIndex: Mã index sắp xếp thành phần hồ sơ trong cây thư mục
 * formScript: Mã nguồn tạo form trực tuyến theo alpacajs để khai báo đơn (chỉ áp dụng thành phần kiểu 1)
 * required: Cờ đánh dấu thành phần phải được kiểm tra có dữ liệu hợp lệ khi submit hồ sơ
 * templateFileId: Mẫu đơn, tờ khai cho thành phân hồ sơ loại 1 (mẫu download về được)
+
+_Khi đánh số các thành phần hồ sơ, luôn luôn đặt các loại giấy nộp lên trước các loại giấy trung gian và kết quả để thể hiện thứ tự sinh ra trong quá trình xử lý hồ sơ_
 
 Entity - serviceconfig quản lý cấu hình dịch vụ công thực hiện trong cơ quan nhà nước
 * serviceInfoId: Tham chiếu thủ tục hành chính
@@ -116,7 +118,7 @@ Entity dossierfile quản lý các giấy tờ trong một hồ sơ
 * formData: Dữ liệu form online (chỉ áp dụng giấy tờ loại đơn)
 * fileEntryId: attach file lưu trong CSDL (áp dụng cho giấy đơn và giấy khác)
 * dossierFileMark: 1-bản chính, 2-bản công chứng, 3-bản chụp. Bản điện tử có chữ kí được coi là bản chính, không có chữ kí được coi là bản chụp. Giá trị 0 là không rõ (không đánh dấu)
-* dossierFileType: 1-input (thành phần nộp); 2-output (trả kết quả); 3-reference (được tạo ra trong quá trình xử lý)
+* dossierFileType: 1-input (giấy tờ nộp); 2-output (giấy kết quả); 3-reference (giấy tham chiếu)
 * dossierFileNo: số hiệu giấy tờ dùng trong quản lý (ví dụ số biên bản, số giấy phép,...) 
 * removed: Cờ đánh dấu giấy tờ này đã bị xóa, không còn sử dụng (lưu lại để xem vết sửa đổi)
 * original: Cờ đánh dấu giấy tờ là giấy tờ gốc được tải lên hệ thống hoặc được trả về từ kết quả thủ tục

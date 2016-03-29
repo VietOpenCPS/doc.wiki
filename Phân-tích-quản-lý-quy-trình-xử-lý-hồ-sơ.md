@@ -28,17 +28,21 @@ Entity - stepflow định nghĩa luồng dịch chuyển giữa các bước
 * postProcessStepId: Trạng thái đích = 0 là trạng thái kết thúc của quy trình xử lý (khi hồ sơ đã đóng, không còn xử lý nữa)
 * autoCondition: Mã điều kiện để tự động chuyển dịch bước sang bước tiếp theo.
    * delay mm: dịch chuyển tự động sau một thời gian mm phút
-   * abc
+   * renew: có bổ sung thêm giấy tờ từ người làm thủ tục
+   * newpay: có phiếu thanh toán gửi tới hê thống
+   * cancel: có yêu cầu rút hồ sơ gửi tới hệ thống
+   * tag label: khi hồ sơ được đánh tag với giá trị label
+   * payok: khi kiểm tra tất cả phiếu thanh toán đã được xác thực hợp lệ
 * actionName: Tên mô tả hành động xử lý hồ sơ (đươc hiển thị trên nút của form xử lý)     
 * dossierStatus: Trạng thái mới của phiếu xử lý sau khi thực hiện chuyển dịch
 * userAssignment: Đánh dấu bước này phải có phân công cụ thể người xử lý cho bước tiếp theo.
-* dataValidation: Cờ đánh dấu chỉ cho phép chuyển dịch sau khi đã có dữ liệu mới sinh ra tại bước xử lý
-* sync
+* dataValidation: Cờ đánh dấu chỉ cho phép chuyển dịch sau khi đã có dữ liệu mới sinh ra tại bước xử lý (có nhập form hoặc attach file kết quả)
           
 Entity - processorder quản lý các phiếu xử lý hồ sơ
 * govAgencyId: Tham chiếu tổ chức thực hiện xử lý thủ tục
 * dossierId: Tham chiếu hồ sơ được thực hiện xử lý
 * fileGroupId: Tham chiếu thành phần hồ sơ riêng được xử lý (null nếu là phiếu xử lý cho hồ sơ chính)
+* dossierFileId: Tham chiếu tài liệu được tạo ra hoặc tham chiếu tại bước xử lý. (Chú ý một tài liệu tạo ra thì chắc chắn phải có dữ liệu form hoặc file attach kèm theo)
 * processStepId: Tham chiếu bước xử lý hiện tại của phiếu (=0 kết thúc xử lý phiếu)
 * actionUserId: Người xử lý hồ sơ cuối cùng
 * actionDatetime: Thời điểm xử lý hồ sơ cuối cùng
@@ -50,12 +54,12 @@ Entity - processorder quản lý các phiếu xử lý hồ sơ
 
 Entity - actionhistory quản lý lịch sử của các phiếu xử lý hồ sơ (được sinh ra khi có chuyển dịch giữa các bước)
 * processOrderId: Tham chiếu phiếu xử lý   
-* daysDoing: Số ngày đã thực hiện xử lý 
+* daysDoing: Số ngày đã chờ thực hiện xử lý 
 * daysDelay: Số ngày bị trễ hẹn so với quy định
-* actionDate: Ngày thực hiện xử lý 
+* actionDatetime: Ngày thực hiện xử lý 
 * actionName: Tên hành động
 * actionNote: Ghi chú của người xử lý hồ sơ
-* takeActionUserId: Người xử lý
+* actionUserId: Người xử lý hồ sơ
 
 _Khi các action được thực hiện trong quy trình thì có thể tạo ra các log chuyển dịch trạng thái của hồ sơ tương ứng. Log này sẽ được đồng bộ với hệ thống frontoffice để công dân và tổ chức biết quá trình xử lý hồ sơ_
 

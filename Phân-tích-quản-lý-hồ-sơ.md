@@ -18,6 +18,7 @@ Entity - dossierpart quản lý cấu trúc thành phần của mẫu hồ sơ
 * sibling: Số thứ tự sắp xếp thành phần
 * treeIndex: Mã index sắp xếp thành phần hồ sơ trong cây thư mục
 * formScript: Mã nguồn tạo form trực tuyến theo alpacajs để khai báo đơn (chỉ áp dụng thành phần kiểu 1)
+* formData: Dữ liệu mẫu ngầm định cho form. Dùng để điền sẵn một số dữ liệu vào form khi tạo mới.
 * required: Cờ đánh dấu thành phần phải được kiểm tra có dữ liệu hợp lệ khi submit hồ sơ
 * templateFileId: Mẫu đơn, tờ khai cho thành phân hồ sơ loại 1 (mẫu download về được)
 
@@ -37,7 +38,8 @@ Việc cấu hình thành phần hồ sơ và cấu hình dịch vụ công ph�
 Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
 * uuid: mã duy nhất của hồ sơ được dùng trong trao đổi
 * organizationId: Ánh xạ tới tổ chức tạo ra hồ sơ (trường audit)
-* serviceInfoId: Tham chiếu thủ tục hành chính           
+* serviceInfoId: Tham chiếu thủ tục hành chính
+* serviceDomainIndex: Chuỗi tham chiếu lĩnh vực dùng để tìm kiếm theo cây danh mục           
 * dossierTemplateId: Tham chiếu mẫu hồ sơ sử dụng
 * govAgencyCode: Mã cơ quan thực hiện thủ tục hành chính    
 * govAgencyName: Tên cơ quan thực hiện thủ tục

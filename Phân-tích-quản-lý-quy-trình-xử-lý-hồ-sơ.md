@@ -4,7 +4,6 @@ Entity - serviceprocess quản lý các quy trình giải quyết thủ tục h�
 * processNo: Số hiệu quy trình
 * processName: Tên quy trình tạo ra
 * description: Mô tả hướng dẫn áp dụng quy trình
-* organizationId: Cơ quan áp dụng quy trình. Lựa chọn từ danh mục các org được ánh xạ với workingunit (có isEmployer là 1)
 
 Quan hệ 1-n với serviceconfig trong định nghĩa dịch vụ công cấp 3.
 
@@ -24,7 +23,7 @@ Entity - stepallowance định nghĩa các vai trò được xử lý trên hồ
 * roleId: Tham chiếu role được phân quyền. Các role này phải tương ứng với các chức vụ trong cơ quan thực hiện.
 * readOnly: Chỉ được xem không được thực hiện các thao tác 
 
-Entity - processWorkflow định nghĩa luồng dịch chuyển giữa các bước
+Entity - processworkflow định nghĩa luồng dịch chuyển giữa các bước
 * serviceProcessId: Tham chiếu quy trình xử lý          
 * preProcessStepId: Trạng thái nguồn = 0 là trạng thái bắt đầu của quy trình (khi hồ sơ chưa có)      
 * postProcessStepId: Trạng thái đích = 0 là trạng thái kết thúc của quy trình xử lý (khi hồ sơ đã đóng, không còn xử lý nữa)
@@ -43,7 +42,12 @@ Entity - processWorkflow định nghĩa luồng dịch chuyển giữa các bư�
 * dataValidation: Cờ đánh dấu chỉ cho phép chuyển dịch sau khi đã có dữ liệu mới sinh ra tại bước xử lý (có nhập form hoặc attach file kết quả). Chỉ dùng cho trường hợp thao tác thủ công
           
 Entity - processorder quản lý các phiếu xử lý hồ sơ
-* govAgencyId: Tham chiếu tổ chức thực hiện xử lý thủ tục
+* serviceInfoId: Tham chiếu thủ tục hành chính của hồ sơ
+* dossierTemplateId: Tham chiếu mẫu hồ sơ thủ tục hành chính
+* govAgencyCode: Mã cơ quan thực hiện thủ tục hành chính
+* govAgencyName: Tên cơ quan thực hiện thủ tục
+* govAgencyId: Mã organizationId trong Liferay của cơ quan thực hiện
+* serviceProcessId: Tham chiếu quy trình thực hiện thủ tục 
 * dossierId: Tham chiếu hồ sơ được thực hiện xử lý
 * fileGroupId: Tham chiếu thành phần hồ sơ riêng được xử lý (null nếu là phiếu xử lý cho hồ sơ chính)
 * processStepId: Tham chiếu bước xử lý hiện tại của phiếu (=0 kết thúc xử lý phiếu)
@@ -55,7 +59,6 @@ Entity - processorder quản lý các phiếu xử lý hồ sơ
 * processWorkflowId: Tham chiếu luồng xử lý đã lựa chọn thực hiện tại bước (null nếu bước đang chờ xử lý)
 * dossierStatus: Trạng thái xử lý hồ sơ hiện tại. Bình thường trạng thái của phiếu phải trùng với trạng thái của bước xử lý (bước đang chờ xử lý). Nếu ở trạng thái system tức là đang chờ hệ thống xử lý ngầm. Trạng thái error là xử lý bị lỗi. Khi đó người dùng không thể tác động xử lý trên hồ sơ. 
 * errorInfo: Thông báo lỗi xử lý của hệ thống
-* updateDatetime: Ngày cập nhật trạng thái xử lý hồ sơ cuối cùng
 
 Entity - actionhistory quản lý lịch sử của các phiếu xử lý hồ sơ (được sinh ra khi có chuyển dịch giữa các bước)
 * processOrderId: Tham chiếu phiếu xử lý  
@@ -78,7 +81,6 @@ Danh sách màn hình:
 ####Portlet ID 16 - Quản lý việc xử lý hồ sơ của cán bộ
 * Xem các phiếu xử lý hồ sơ cần thực hiện
 * Thực hiện xử lý hồ sơ theo phân công
-
 
 
 

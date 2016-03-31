@@ -13,7 +13,9 @@ Entity - processstep định nghĩa các bước xử lý trong quy trình
 * stepName: Tên bước trong quy trình
 * sequenceNo: Số thứ tự bước trong quy trình
 * daysDuration: Số ngày cần thiết để xử lý bước trong quy trình 
-* dossierPartId: Tham chiếu thành phần hồ sơ (giấy tờ ra) được xử lý tại bước 
+* referenceDossierPartId: Tham chiếu thành phần hồ sơ riêng được xử lý tại bước (null nếu là bước xử lý chung cho hồ sơ)
+* updateDossierPartId: Tham chiếu thành phần hồ sơ (giấy tờ ra) được cập nhật xử lý tại bước 
+* dossierStatus: Tham chiếu trạng thái của hồ sơ theo danh mục DOSSIER_STATUS
 
 _Cần phân biệt trạng thái hồ sơ là góc nhìn của công dân và tổ chức; bước xử lý là góc nhìn quy trình của cán bộ xử lý hồ sơ. Có thể có rất nhiều bước xử lý trong quy trình nhưng số trạng thái hồ sơ là hữu hạn đối với người làm thủ tục_
 
@@ -22,38 +24,42 @@ Entity - stepallowance định nghĩa các vai trò được xử lý trên hồ
 * roleId: Tham chiếu role được phân quyền. Các role này phải tương ứng với các chức vụ trong cơ quan thực hiện.
 * readOnly: Chỉ được xem không được thực hiện các thao tác 
 
-Entity - stepflow định nghĩa luồng dịch chuyển giữa các bước
+Entity - processWorkflow định nghĩa luồng dịch chuyển giữa các bước
 * serviceProcessId: Tham chiếu quy trình xử lý          
 * preProcessStepId: Trạng thái nguồn = 0 là trạng thái bắt đầu của quy trình (khi hồ sơ chưa có)      
 * postProcessStepId: Trạng thái đích = 0 là trạng thái kết thúc của quy trình xử lý (khi hồ sơ đã đóng, không còn xử lý nữa)
-* autoCondition: Mã điều kiện để tự động chuyển dịch bước sang bước tiếp theo.
+* autoCondition: Mã điều kiện để tự động chuyển dịch bước sang bước tiếp theo (xử lý ngầm bởi hệ thống). Bằng null nếu thao tác phải được thực hiện thủ công bởi cán bộ xử lý.
+   * new: hồ sơ được tạo mới bằng hệ thống một cửa
+   * send: hồ sơ được nhận mới bằng hệ thống online 
+   * renew: hồ sơ bổ sung mới trên hệ thống một cửa
+   * resend: hồ sơ bổ sung mới trên hệ thống online
    * delay mm: dịch chuyển tự động sau một thời gian mm phút
-   * renew: có bổ sung thêm giấy tờ từ người làm thủ tục
-   * newpay: có phiếu thanh toán gửi tới hê thống
-   * cancel: có yêu cầu rút hồ sơ gửi tới hệ thống
-   * tag label: khi hồ sơ được đánh tag với giá trị label
-   * payok: khi kiểm tra tất cả phiếu thanh toán đã được xác thực hợp lệ
+   * newpay: hồ sơ có phiếu thanh toán gửi tới hê thống
+   * payok: hồ sơ được xác nhận đã thanh toán hợp lệ
+   * cancel: hồ sơ có yêu cầu rút gửi tới hệ thống
+   * tag label: hồ sơ được đánh tag với giá trị label
 * actionName: Tên mô tả hành động xử lý hồ sơ (đươc hiển thị trên nút của form xử lý)     
-* dossierStatus: Trạng thái mới của phiếu xử lý sau khi thực hiện chuyển dịch
-* userAssignment: Đánh dấu bước này phải có phân công cụ thể người xử lý cho bước tiếp theo.
-* dataValidation: Cờ đánh dấu chỉ cho phép chuyển dịch sau khi đã có dữ liệu mới sinh ra tại bước xử lý (có nhập form hoặc attach file kết quả)
+* userAssignment: Đánh dấu bước này phải có phân công cụ thể người xử lý cho bước tiếp theo. Chỉ dùng cho trường hợp thao tác thủ 
+* dataValidation: Cờ đánh dấu chỉ cho phép chuyển dịch sau khi đã có dữ liệu mới sinh ra tại bước xử lý (có nhập form hoặc attach file kết quả). Chỉ dùng cho trường hợp thao tác thủ công
           
 Entity - processorder quản lý các phiếu xử lý hồ sơ
 * govAgencyId: Tham chiếu tổ chức thực hiện xử lý thủ tục
 * dossierId: Tham chiếu hồ sơ được thực hiện xử lý
 * fileGroupId: Tham chiếu thành phần hồ sơ riêng được xử lý (null nếu là phiếu xử lý cho hồ sơ chính)
-* dossierFileId: Tham chiếu tài liệu được tạo ra hoặc tham chiếu tại bước xử lý. (Chú ý một tài liệu tạo ra thì chắc chắn phải có dữ liệu form hoặc file attach kèm theo)
 * processStepId: Tham chiếu bước xử lý hiện tại của phiếu (=0 kết thúc xử lý phiếu)
+* dossierFileId: Tham chiếu tài liệu được tạo ra hoặc tham chiếu tại bước xử lý. (Chú ý một tài liệu tạo ra thì chắc chắn phải có dữ liệu form hoặc file attach kèm theo)
 * actionUserId: Người xử lý hồ sơ cuối cùng
 * actionDatetime: Thời điểm xử lý hồ sơ cuối cùng
 * actionNote: Ghi chú xử lý hồ sơ kèm theo
 * assignToUserId: Cán bộ được phân công xử lý hồ sơ hiện tại
-* dossierStatus: Trạng thái xử lý hồ sơ hiện tại. Nếu ở trạng thái system tức là đang chờ hệ thống xử lý ngầm. Trạng thái error là xử lý bị lỗi. Còn ở các trạng thái khác là đang chờ tác nhân ngoài xử lý tiếp (cán bộ, công dân, tổ chức)
+* processWorkflowId: Tham chiếu luồng xử lý đã lựa chọn thực hiện tại bước (null nếu bước đang chờ xử lý)
+* dossierStatus: Trạng thái xử lý hồ sơ hiện tại. Bình thường trạng thái của phiếu phải trùng với trạng thái của bước xử lý (bước đang chờ xử lý). Nếu ở trạng thái system tức là đang chờ hệ thống xử lý ngầm. Trạng thái error là xử lý bị lỗi. Khi đó người dùng không thể tác động xử lý trên hồ sơ. 
 * errorInfo: Thông báo lỗi xử lý của hệ thống
 * updateDatetime: Ngày cập nhật trạng thái xử lý hồ sơ cuối cùng
 
 Entity - actionhistory quản lý lịch sử của các phiếu xử lý hồ sơ (được sinh ra khi có chuyển dịch giữa các bước)
-* processOrderId: Tham chiếu phiếu xử lý   
+* processOrderId: Tham chiếu phiếu xử lý  
+* processWorkflowId: Tham chiếu luồng xử lý trong quy trình 
 * daysDoing: Số ngày đã chờ thực hiện xử lý 
 * daysDelay: Số ngày bị trễ hẹn so với quy định
 * actionDatetime: Ngày thực hiện xử lý 

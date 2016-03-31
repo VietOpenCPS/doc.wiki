@@ -63,26 +63,36 @@ Entity - processorder quản lý các phiếu xử lý hồ sơ
 Entity - actionhistory quản lý lịch sử của các phiếu xử lý hồ sơ (được sinh ra khi có chuyển dịch giữa các bước)
 * processOrderId: Tham chiếu phiếu xử lý  
 * processWorkflowId: Tham chiếu luồng xử lý trong quy trình 
-* daysDoing: Số ngày đã chờ thực hiện xử lý 
-* daysDelay: Số ngày bị trễ hẹn so với quy định
 * actionDatetime: Ngày thực hiện xử lý 
-* actionName: Tên hành động
+* stepName: Tên bước xử lý
+* actionName: Tên thao tác xử lý
 * actionNote: Ghi chú của người xử lý hồ sơ
 * actionUserId: Người xử lý hồ sơ
+* daysDoing: Số ngày đã thực hiện xử lý 
+* daysDelay: Số ngày bị trễ hẹn so với quy định 
 
 _Khi các action được thực hiện trong quy trình thì có thể tạo ra các log chuyển dịch trạng thái của hồ sơ tương ứng. Log này sẽ được đồng bộ với hệ thống frontoffice để công dân và tổ chức biết quá trình xử lý hồ sơ_
 
 ####Portlet ID 15 - Quản lý quy trình xử lý hồ sơ
 * Định nghĩa quy trình
-* Cấu hình các bước xử lý, chuyển dịch giữa các bước xử lý trong quy trình
+* Cấu hình các bước xử lý
+* Cấu hình thao tác chuyển dịch giữa các bước xử lý trong quy trình
+* Gắn quy trình cho các dịch vụ công đã được thiết lập
 
 Danh sách màn hình:
 
 ####Portlet ID 16 - Quản lý việc xử lý hồ sơ của cán bộ
-* Xem các phiếu xử lý hồ sơ cần thực hiện
-* Thực hiện xử lý hồ sơ theo phân công
+* Xem các phiếu hồ sơ chờ thực hiện xử lý
+* Xem nội dung hồ sơ với các thành phần kèm theo
+* Thực hiện xử lý hồ sơ theo phân công, xử lý các dữ liệu tại bước xử lý
+* Xem lịch sử xử lý hồ sơ
+* Xem danh sách hồ sơ vừa mới được cán bộ xử lý
 
-
+####Portlet ID 17 - Tra cứu, tìm kiếm kho lưu trữ hồ sơ, giấy tờ (backoffice)
+* Tìm kiếm và lọc hồ sơ theo trạng thái, lĩnh vực thủ tục
+* Xem chi tiết nội dung một hồ sơ 
+* Xem chi tiết toàn bộ quá trình xử lý hồ sơ 
+* Tra cứu, tìm kiếm các loại giấy tờ trong kho hồ sơ 
 
 
 

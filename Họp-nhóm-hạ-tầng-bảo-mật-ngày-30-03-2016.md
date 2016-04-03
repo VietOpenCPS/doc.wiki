@@ -29,4 +29,7 @@
 <h2>Công việc tiếp theo</h2>  
 * Mr. Khoa tìm hiểu, tính toán số lượng, tỉ lệ đọc/ghi record vào database  
 * Vẽ mô hình overview hệ thống: Cluster app, cluster db, share storage  
+
+![Mô hình overview cluster](https://farm2.staticflickr.com/1704/26122471932_e1f773f742_k.jpg)
+
 * FDS sẽ chủ động mời đại diện đi trình bày vào buổi Docker meetup thứ 7, ngày 09/04/2016.  

@@ -61,33 +61,29 @@ Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
 * submitDatetime: Ngày hồ sơ đã gửi thành công trên hệ thống online
 * receiveDatetime: Ngày tiếp nhận hồ sơ lần đầu
 * receptionNo: Số được tiếp nhận 
-* renewDatetime: Ngày đã bổ sung hồ sơ cuối cùng
-* estimateDatetime: Ngày hẹn trả hồ sơ mới nhất
-* processDatetime: Ngày chuyển giao cho bộ phận xử lý
-* finishDatetime: Ngày hoàn thành chuyển bộ phận tiếp nhận
-* returnDatetime: Ngày đã trả kết quả xử lý hồ sơ
-* archiveDatetime: Ngày chuyển kho lưu trữ hồ sơ (hệ thống online sẽ trùng với khi trả kết quả cuối cùng)
+* estimateDatetime: Ngày hẹn trả hồ sơ
+* closeDatetime: Ngày kết thúc đóng hồ sơ
 * statusInfo: Thông báo tình trạng mới nhất xử lý hồ sơ
 * messageInfo: Thông tin trao đổi xử lý hồ sơ
 * updateDatetime: Ngày cập nhật thông tin cuối cùng
 * dossierStatus: Trạng thái hiện tại của hồ sơ, tham chiếu danh mục DOSSIER_STATUS.Các trạng thái cơ bản của hồ sơ gồm:
    * new: hồ sơ được tạo mới bởi cá nhân, tổ chức trên hệ thống DVCTT
    * receiving: hồ sơ đang chờ được tiếp nhân trên hệ thống DVCTT
+   * waiting: hồ sơ đang được chờ bổ sung giấy tờ
+   * paying: hồ sơ đang được chờ thanh toán
+   * denied: hồ sơ bị từ chối tiếp nhận
    * received: hồ sơ đã được tiếp nhận
    * processing: hồ sơ đang được xử lý
-   * denied: hồ sơ bị từ chối tiếp nhận
-   * waiting: hồ sơ đang được chờ bổ sung giấy tờ
    * canceled: hồ sơ đã được rút bởi cá nhân, tổ chức
    * done: hồ sơ đã hoàn thành xử lý (nằm ở bộ phận một cửa)
-   * returned: hồ sơ đã trả kết quả
-   * archived: hồ sơ đã được cất vào kho lưu trữ (kết thúc hoàn toàn thủ tục)
+   * closed: kết thúc đóng hồ sơ (sau khi đã trả kết quả)
    * system: hồ sơ đang được hệ thống xử lý (khi trao đổi giữa frontoffice và backoffice)
    * error: hồ sơ đang có lỗi xử lí trong hệ thống
-* daysDelay: Số ngày xử lý trễ (được tính tự động) dựa trên estimateDatetime và finishDatetime
+* daysDelay: Hạn xử lý (được cập nhật từ backoffice). 0: đúng hạn, >0 là số ngày bị quá hạn.
 
 Entity - subdossierstatus quản lý trạng thái xử lý đối với các thành phần hồ sơ riêng
 * dossierId: Tham chiếu hồ sơ
-* fileGroupId: Tham chiếu thành phần hồ sơ riêng
+* fileGroupId: Tham chiếu thành phần hồ sơ được xử lý riêng
 * statusInfo: Thông báo tình trạng mới nhất xử lý hồ sơ
 * messageInfo: Thông tin trao đổi xử lý hồ sơ
 * updateDatetime: Ngày cập nhật thông tin cuối cùng

@@ -90,7 +90,7 @@ Entity - dossierstatus quản lý cập nhật trạng thái xử lý đối v�
 
 _Như vậy một hồ sơ có thể có nhiều trạng thái khác nhau phụ thuộc vào quá trình xử lý đối với thành phần hồ sơ riêng của nó._
 
-Chú ý: Đối với frontoffice, trạng thái hồ sơ chính có thể bị chuyển về trạng thái lỗi xử lý khi đang ở trạng thái system nếu phát hiện bất kì quá trình đồng bộ nào về hồ sơ, phiếu thanh toán gây ra lỗi. Lí do gây ra lỗi sẽ phải do người quản trị hệ thống xem chi tiết trong phân hệ ghi log xử lý hệ thống. Khi gặp lỗi thì người sử dụng có thể khôi phục hồ sơ về trạng thái trước đó.
+Chú ý: Đối với frontoffice, trạng thái hồ sơ có thể bị chuyển về trạng thái lỗi xử lý khi đang ở trạng thái system nếu phát hiện bất kì quá trình đồng bộ nào về hồ sơ, phiếu thanh toán gây ra lỗi. Lí do gây ra lỗi sẽ phải do người quản trị hệ thống xem chi tiết trong phân hệ ghi log xử lý hệ thống. Khi gặp lỗi thì người sử dụng có thể khôi phục hồ sơ về trạng thái trước đó.
 
 Entity - dossierlog ghi log toàn bộ quá trình xử lý hồ sơ (bao gồm cả thành phần hồ sơ riêng)
 * dossierId: Tham chiếu hồ sơ

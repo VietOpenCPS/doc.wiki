@@ -32,11 +32,11 @@ Nội dung buổi họp:
     - Hoàn thiện chức năng nộp hồ sơ dịch vụ công cấp 03. Chuyển hồ sơ cho cán bộ sử lý.
     - Cán bộ thụ lý và luân chuyển hồ sơ qua các bước cần xử lý.
 
-  - Deadline ngày 04/05 (realase RC0.5)
+  - Deadline ngày 04/05 (tiền realase RC0.5)
     - Tích hợp sử dụng form động vào trong việc nộp hồ sơ dịch vụ công. 
     - Tích hợp việc định nghĩa quản lý quy trình động cho việc giải quyết hồ sơ
     - Chạy hợp nhất quy trình của một dịch vụ công: 1.đăng ký tài khoản 2.tra cứu dịch vụ công (cấp 2) 3.nộp hồ sơ DVC (cấp 3) 4.Cán bộ tiếp nhận thụ lý hồ sơ 5.Chuyển xử lý theo quy trình 6.Trả kết quả 7.Tra cứu kết quả trên hệ thống.
-  - Deadline ngày 15/05 (realase RC1.0)
+  - Deadline ngày 15/05 (realase chính thức bản v1.0 lên nhánh master)
     - Hoàn thiện sản phẩm với các chức năng (đang cập nhật...)
 - Phân công công việc
   - Module quản lý dịch vụ công cấp 3 

@@ -13,12 +13,12 @@ Entity - dossierpart quản lý cấu trúc thành phần của mẫu hồ sơ
 * partNo: Mã số thành phần, phải tương đồng giữa 2 hệ thống để trao đổi hồ sơ
 * partName: Tên hiển thị của thành phần hồ sơ
 * partTip: Mô tả hướng dẫn cho thành phần hồ sơ
-* partType: Kiểu thành phần 1: giấy nộp vào, 2: nhóm giấy tờ khác, 3: nhóm tùy chọn, 4: hồ sơ riêng, 5: giấy xử lý trung gian, 6: giấy tờ kết quả.
+* partType: Kiểu thành phần 1: giấy nộp vào, 2: nhóm giấy tờ khác, 3: nhóm tùy chọn, 4: hồ sơ riêng, 5: giấy tờ kết quả.
 * parentId: Thành phần hồ sơ cha. 
 * sibling: Số thứ tự sắp xếp thành phần
 * treeIndex: Mã index sắp xếp thành phần hồ sơ trong cây thư mục
 * formScript: Mã nguồn tạo form trực tuyến theo alpacajs để khai báo đơn (chỉ áp dụng thành phần kiểu 1)
-* formData: Dữ liệu mẫu ngầm định cho form. Dùng để điền sẵn một số dữ liệu vào form khi tạo mới.
+* sampleData: Dữ liệu mẫu cho form (theo đúng schema). Dùng để điền sẵn một số dữ liệu vào form khi tạo mới.
 * required: Cờ đánh dấu thành phần phải được kiểm tra có dữ liệu hợp lệ khi submit hồ sơ
 * templateFileId: Mẫu đơn, tờ khai cho thành phân hồ sơ loại 1 (mẫu download về được)
 
@@ -29,7 +29,7 @@ Entity - serviceconfig quản lý cấu hình dịch vụ công thực hiện tr
 * dossierTemplateId: Tham chiếu mẫu hồ sơ thủ tục hành chính 
 * govAgencyCode: Mã cơ quan thực hiện thủ tục hành chính
 * govAgencyName: Tên cơ quan thực hiện thủ tục
-* govAgencyId: Mã organizationId trong Liferay (nếu cơ quan thực hiện là local)
+* govAgencyOrganizationId: Mã organizationId trong Liferay (nếu cơ quan thực hiện là local)
 * serviceMode: 0-inactive, 1-local, 2-remote (trường hợp local thì phải chọn cơ quan từ workingunit)
 * serviceProcessId: để dành tham chiếu quan hệ n-1 với quy trình xử lý thủ tục (serviceprocess)
 
@@ -37,16 +37,16 @@ Việc cấu hình thành phần hồ sơ và cấu hình dịch vụ công ph�
 
 Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
 * uuid: mã duy nhất của hồ sơ được dùng trong trao đổi
-* organizationId: Ánh xạ tới tổ chức tạo ra hồ sơ (trường audit)
+* ownerOrganizationId: Ánh xạ tới tổ chức sở hữu hồ sơ (trường audit)
 * serviceInfoId: Tham chiếu thủ tục hành chính
 * serviceDomainIndex: Chuỗi tham chiếu lĩnh vực dùng để tìm kiếm theo cây danh mục           
 * dossierTemplateId: Tham chiếu mẫu hồ sơ sử dụng
 * govAgencyCode: Mã cơ quan thực hiện thủ tục hành chính    
 * govAgencyName: Tên cơ quan thực hiện thủ tục
-* govAgencyId: Mã organizationId trong Liferay ánh xạ tổ chức thực hiện thủ tục
+* govAgencyOrganizationId: Mã organizationId trong Liferay ánh xạ tổ chức thực hiện thủ tục
 * counter: Số đếm hồ sơ của cá nhân, tổ chức  
-* subjectId: Id của cá nhân, tổ chức đứng tên    
-* subjectName: Tên của cá nhân, tổ chức đứng tên        
+* subjectId: Id của cá nhân, tổ chức đứng tên chủ hồ sơ    
+* subjectName: Tên của cá nhân, tổ chức đứng tên chủ hồ sơ        
 * address: Địa chỉ liên lạc
 * cityCode: Mã thành phố 
 * cityName: Tên thành phố
@@ -62,10 +62,12 @@ Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
 * receiveDatetime: Ngày tiếp nhận hồ sơ lần đầu
 * receptionNo: Số được tiếp nhận 
 * estimateDatetime: Ngày hẹn trả hồ sơ
-* closeDatetime: Ngày kết thúc đóng hồ sơ
-* statusInfo: Thông báo tình trạng mới nhất xử lý hồ sơ
-* messageInfo: Thông tin trao đổi xử lý hồ sơ
-* updateDatetime: Ngày cập nhật thông tin cuối cùng
+* finishDatetime: Ngày hoàn thành xử lý hồ sơ
+* dossierStatus: Thông tin trạng thái hồ sơ (biến dư thừa dùng để đếm cho nhanh), xem chi tiết trong bảng dossierstatus
+
+Entity - dossierstatus quản lý cập nhật trạng thái xử lý đối với hồ sơ (bao gồm cả xử lý cho hồ sơ riêng)
+* dossierId: Tham chiếu hồ sơ
+* fileGroupId: Tham chiếu thành phần hồ sơ được xử lý riêng, = 0 thể hiện trạng thái cho thành phần hồ sơ chính
 * dossierStatus: Trạng thái hiện tại của hồ sơ, tham chiếu danh mục DOSSIER_STATUS.Các trạng thái cơ bản của hồ sơ gồm:
    * new: hồ sơ được tạo mới bởi cá nhân, tổ chức trên hệ thống DVCTT
    * receiving: hồ sơ đang chờ được tiếp nhân trên hệ thống DVCTT
@@ -75,32 +77,26 @@ Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
    * received: hồ sơ đã được tiếp nhận
    * processing: hồ sơ đang được xử lý
    * canceled: hồ sơ đã được rút bởi cá nhân, tổ chức
-   * done: hồ sơ đã hoàn thành xử lý (nằm ở bộ phận một cửa)
-   * closed: kết thúc đóng hồ sơ (sau khi đã trả kết quả)
+   * done: hồ sơ đã hoàn thành xử lý (sẵn sàng ở bộ phận một cửa nếu có)
+   * archived: kết thúc đóng hồ sơ và đưa vào kho lưu trữ (sau khi đã trả kết quả)
    * system: hồ sơ đang được hệ thống xử lý (khi trao đổi giữa frontoffice và backoffice)
    * error: hồ sơ đang có lỗi xử lí trong hệ thống
-* daysDelay: Hạn xử lý (được cập nhật từ backoffice). 0: đúng hạn, >0 là số ngày bị quá hạn.
-
-Entity - subdossierstatus quản lý trạng thái xử lý đối với các thành phần hồ sơ riêng
-* dossierId: Tham chiếu hồ sơ
-* fileGroupId: Tham chiếu thành phần hồ sơ được xử lý riêng
-* statusInfo: Thông báo tình trạng mới nhất xử lý hồ sơ
-* messageInfo: Thông tin trao đổi xử lý hồ sơ
+* actionInfo: Thông tin về thao tác xử lý hồ sơ
+* messageInfo: Nội dung dùng trong trao đổi xử lý hồ sơ
 * updateDatetime: Ngày cập nhật thông tin cuối cùng
-* dossierStatus: Trạng thái xử lý đối với thành phần hồ sơ riêng
+* mustSync: Dùng cho backoffice để đánh dấu trạng thái phải được đồng bộ với frontoffice (khi có thay đổi trạng thái hồ sơ) trước khi thực hiện bước tiếp theo. Nếu không thì phải báo lỗi quá trình xử lý.
+* syncDatetime: Ngày giờ đã đồng bộ thành công trạng thái từ backoffice tới frontoffice (tính từ thời điểm được update)
 
 _Như vậy một hồ sơ có thể có nhiều trạng thái khác nhau phụ thuộc vào quá trình xử lý đối với thành phần hồ sơ riêng của nó._
 
-Entity - dossierlog ghi log toàn bộ quá trình xử lý hồ sơ
+Entity - dossierlog ghi log toàn bộ quá trình xử lý hồ sơ (bao gồm cả thành phần hồ sơ riêng)
 * dossierId: Tham chiếu hồ sơ
+* fileGroupId: Tham chiếu xử lý cho hồ sơ riêng, =0 tương ứng hồ sơ chính 
 * dossierStatus: Trạng thái hồ sơ, tham chiếu danh mục DOSSIER_STATUS
-* statusInfo: Tình trạng mới nhất xử lý hồ sơ
+* actionInfo: Thông tin về thao tác xử lý hồ sơ
 * messageInfo: Thông tin trao đổi xử lý hồ sơ
 * updateDatetime: Ngày cập nhật thông tin xử lý trạng thái hồ sơ
-* syncDatetime: Ngày giờ đã đồng bộ thành công trạng thái từ backoffice tới frontoffice
 
-_Khi backoffice và frontoffice nằm cùng hệ thống thì syncDatetime luôn là updateDatetime thể hiện việc đồng bộ luôn thành công ngay tức khắc._
- 
 Entity filegroup quản lý nhóm giấy tờ trong một hồ sơ
 * uuid: mã duy nhất của nhóm hồ sơ được dùng trong trao đổi
 * dossierId: Tham chiếu hồ sơ chứa giấy tờ
@@ -120,14 +116,13 @@ Entity dossierfile quản lý các giấy tờ trong một hồ sơ
 * displayName: Tên hiển thị kèm theo (áp dụng cho giấy tờ khác)
 * formData: Dữ liệu form online (chỉ áp dụng giấy tờ loại đơn)
 * fileEntryId: attach file lưu trong CSDL (áp dụng cho giấy đơn và giấy khác)
-* dossierFileMark: 1-bản chính, 2-bản công chứng, 3-bản chụp. Bản điện tử có chữ kí được coi là bản chính, không có chữ kí được coi là bản chụp. Giá trị 0 là không rõ (không đánh dấu)
-* dossierFileType: 1-input (giấy tờ nộp); 2-output (giấy kết quả); 3-reference (giấy tham chiếu)
-* dossierFileNo: số hiệu giấy tờ dùng trong quản lý (ví dụ số biên bản, số giấy phép,...) 
+* dossierFileMark: 1-bản chính, 2-bản công chứng, 3-bản chụp (dùng để check hồ sơ trong một cửa điện tử). Giá trị 0 là không rõ (không đánh dấu)
+* dossierFileType: 1-input (giấy tờ nộp); 2-output (giấy kết quả);
+* dossierFileNo: số văn bản dùng trong quản lý (ví dụ số biên bản, số giấy phép,...)
+* dossierFileDate: ngày văn bản của giấy tờ 
 * removed: Cờ đánh dấu giấy tờ này đã bị xóa, không còn sử dụng (lưu lại để xem vết sửa đổi)
 * original: Cờ đánh dấu giấy tờ là giấy tờ gốc được tải lên hệ thống hoặc được trả về từ kết quả thủ tục
-* syncDatetime: Ngày giờ đã gửi đồng bộ dữ liệu giữa frontoffice và backoffice
-
-Tham khảo yêu cầu SRS [tại đây](https://github.com/VietOpenCPS/doc/tree/master/SRS/dossiermgt)
+* syncDatetime: Ngày giờ đã gửi đồng bộ dữ liệu giữa frontoffice và backoffice. Nếu là giấy tờ kết quả thì quá trình đồng bộ ngược Tham khảo yêu cầu SRS [tại đây](https://github.com/VietOpenCPS/doc/tree/master/SRS/dossiermgt)
 
 ####Portlet - ID 12: Quản lý cấu hình dịch vụ công trực tuyến (cấp 3)
 * Xem/thêm/sửa/xóa thành phần hồ sơ (giao diện tương tự quản lý cây thư mục)

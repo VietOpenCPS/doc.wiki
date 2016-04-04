@@ -85,9 +85,12 @@ Entity - dossierstatus quản lý cập nhật trạng thái xử lý đối v�
 * messageInfo: Nội dung dùng trong trao đổi xử lý hồ sơ
 * updateDatetime: Ngày cập nhật thông tin cuối cùng
 * mustSync: Dùng cho backoffice để đánh dấu trạng thái phải được đồng bộ với frontoffice (khi có thay đổi trạng thái hồ sơ) trước khi thực hiện bước tiếp theo. Nếu không thì phải báo lỗi quá trình xử lý.
+* syncStatus: trạng thái đồng bộ: 0-chưa đồng bộ, 1-đang thực hiện đồng bộ, 2-đồng bộ thành công, 3-đồng bộ bị lỗi.
 * syncDatetime: Ngày giờ đã đồng bộ thành công trạng thái từ backoffice tới frontoffice (tính từ thời điểm được update)
 
 _Như vậy một hồ sơ có thể có nhiều trạng thái khác nhau phụ thuộc vào quá trình xử lý đối với thành phần hồ sơ riêng của nó._
+
+Chú ý: Đối với frontoffice, trạng thái hồ sơ chính có thể bị chuyển về trạng thái lỗi xử lý khi đang ở trạng thái system nếu phát hiện bất kì quá trình đồng bộ nào về hồ sơ, phiếu thanh toán gây ra lỗi. Lí do gây ra lỗi sẽ phải do người quản trị hệ thống xem chi tiết trong phân hệ ghi log xử lý hệ thống. Khi gặp lỗi thì người sử dụng có thể khôi phục hồ sơ về trạng thái trước đó.
 
 Entity - dossierlog ghi log toàn bộ quá trình xử lý hồ sơ (bao gồm cả thành phần hồ sơ riêng)
 * dossierId: Tham chiếu hồ sơ
@@ -103,6 +106,7 @@ Entity filegroup quản lý nhóm giấy tờ trong một hồ sơ
 * dossierPartId: Tham chiếu thành phần của hồ sơ của nhóm (chỉ áp dụng cho thành phần hồ sơ con)
 * displayName: Tên hiển thị nhóm
 * removed: Cờ đánh dấu nhóm hồ sơ bị xóa
+* syncStatus: trạng thái đồng bộ: 0-chưa đồng bộ, 1-đang thực hiện đồng bộ, 2-đồng bộ thành công, 3-đồng bộ bị lỗi
 * syncDatetime: Ngày giờ đã gửi đồng bộ dữ liệu giữa frontoffice và backoffice
 
 Entity dossierfile quản lý các giấy tờ trong một hồ sơ
@@ -122,7 +126,10 @@ Entity dossierfile quản lý các giấy tờ trong một hồ sơ
 * dossierFileDate: ngày văn bản của giấy tờ 
 * removed: Cờ đánh dấu giấy tờ này đã bị xóa, không còn sử dụng (lưu lại để xem vết sửa đổi)
 * original: Cờ đánh dấu giấy tờ là giấy tờ gốc được tải lên hệ thống hoặc được trả về từ kết quả thủ tục
-* syncDatetime: Ngày giờ đã gửi đồng bộ dữ liệu giữa frontoffice và backoffice. Nếu là giấy tờ kết quả thì quá trình đồng bộ ngược Tham khảo yêu cầu SRS [tại đây](https://github.com/VietOpenCPS/doc/tree/master/SRS/dossiermgt)
+* syncStatus: trạng thái đồng bộ: 0-chưa đồng bộ, 1-đang thực hiện đồng bộ, 2-đồng bộ thành công, 3-đồng bộ bị lỗi
+* syncDatetime: Ngày giờ đã gửi đồng bộ dữ liệu giữa frontoffice và backoffice. Nếu là giấy tờ kết quả thì quá trình đồng bộ ngược lại
+
+Tham khảo yêu cầu SRS [tại đây](https://github.com/VietOpenCPS/doc/tree/master/SRS/dossiermgt)
 
 ####Portlet - ID 12: Quản lý cấu hình dịch vụ công trực tuyến (cấp 3)
 * Xem/thêm/sửa/xóa thành phần hồ sơ (giao diện tương tự quản lý cây thư mục)

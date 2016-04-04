@@ -71,6 +71,7 @@ Câu lạc bộ Phần mềm tự do nguồn mở Việt Nam (VFOSSA)
 5. Vũ Thảo | thao@vinades.vn | vuthao | Thành viên
 6. Nguyễn Thế Nghĩa | nghiant@fds.vn | | Chuyên gia quản trị CSDL 
 7. Vũ Đăng Khoa | khoavd@fds.vn | khoahp | Thành viên
+8. Mai Quốc Huy | huymq@fds.vn | huymq | Thành viên
 
 **NHÓM THIẾT KẾ ĐỒ HỌA:**
 

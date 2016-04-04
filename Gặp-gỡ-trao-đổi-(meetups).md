@@ -26,13 +26,13 @@ Nội dung buổi họp:
   - Deadline ngày 06/04 các công việc cần hoàn thiện:
     - Deploy phiên bản RC0.1 lên trên hệ thống QA với các chức năng đã hoàn thiện (như trong phần BCKQ ở trên) 
 
-  - Deadline ngày 20/04 (realase RC0.2)
+  - Deadline ngày 20/04 (realase RC 0.2)
     - Hoàn thiện giải pháp form động (định hướng sử dụng alpacajs), có thể test chức năng độc lập về giải pháp.
     - Hoàn thiện giải pháp quy trình động (định hướng sử dụng chuyển dịch trạng thái)
     - Hoàn thiện chức năng nộp hồ sơ dịch vụ công cấp 03. Chuyển hồ sơ cho cán bộ sử lý.
     - Cán bộ thụ lý và luân chuyển hồ sơ qua các bước cần xử lý.
 
-  - Deadline ngày 04/05 (tiền realase RC0.5)
+  - Deadline ngày 04/05 (tiền realase RC 1.0)
     - Tích hợp sử dụng form động vào trong việc nộp hồ sơ dịch vụ công. 
     - Tích hợp việc định nghĩa quản lý quy trình động cho việc giải quyết hồ sơ
     - Chạy hợp nhất quy trình của một dịch vụ công: 1.đăng ký tài khoản 2.tra cứu dịch vụ công (cấp 2) 3.nộp hồ sơ DVC (cấp 3) 4.Cán bộ tiếp nhận thụ lý hồ sơ 5.Chuyển xử lý theo quy trình 6.Trả kết quả 7.Tra cứu kết quả trên hệ thống.

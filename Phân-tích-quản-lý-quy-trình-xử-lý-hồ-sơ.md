@@ -12,7 +12,7 @@ Entity - processstep định nghĩa các bước xử lý trong quy trình
 * stepName: Tên bước trong quy trình
 * sequenceNo: Số thứ tự bước trong quy trình
 * dossierStatus: Tham chiếu trạng thái của hồ sơ theo danh mục DOSSIER_STATUS
-* daysDuration: Số ngày cần thiết để xử lý bước trong quy trình 
+* daysDuration: Số ngày cần thiết để xử lý bước trong quy trình (-1 nếu không quy định thời hạn xử lý)
 * referenceDossierPartId: Tham chiếu thành phần hồ sơ riêng được xử lý tại bước (null nếu là bước xử lý chung cho hồ sơ)
 * externalAppUrl: Đường dẫn truy cập ứng dụng ngoài để tra cứu dữ liệu tại bước xử lý. Đường dẫn được mô tả theo template, cần chi tiết hóa trong thiết kế 
 * hasDossierParts: Quan hệ 1-n với các thành phần hồ sơ kết quả 

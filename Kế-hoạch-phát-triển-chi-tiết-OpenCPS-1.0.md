@@ -1,3 +1,5 @@
+Nhấn [vào đây](https://docs.google.com/spreadsheets/d/1qlxiVK8fmfnOp8ya7O6YyKsiwzhtObwmX0Yadi4pv7A/edit?usp=sharing) để cập nhật kế hoạch chi tiết trên google docs 
+
 ####Phân tích và thiết kế
 Quá trình phân tích thiết kế theo các bước lập URS -> SRS -> SDD theo các mốc sau đây
 * Mô đun quản lý danh mục dữ liệu: URS (N/A) | SRS (9/3) | SDD (10/3)

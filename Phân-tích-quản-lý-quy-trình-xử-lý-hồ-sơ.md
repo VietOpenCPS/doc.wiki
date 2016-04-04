@@ -11,10 +11,11 @@ Entity - processstep định nghĩa các bước xử lý trong quy trình
 * serviceProcessId: Tham chiếu quy trình chứa bước xử lý        
 * stepName: Tên bước trong quy trình
 * sequenceNo: Số thứ tự bước trong quy trình
+* dossierStatus: Tham chiếu trạng thái của hồ sơ theo danh mục DOSSIER_STATUS
 * daysDuration: Số ngày cần thiết để xử lý bước trong quy trình 
 * referenceDossierPartId: Tham chiếu thành phần hồ sơ riêng được xử lý tại bước (null nếu là bước xử lý chung cho hồ sơ)
-* updateDossierPartId: Tham chiếu thành phần hồ sơ (giấy tờ ra) được cập nhật xử lý tại bước 
-* dossierStatus: Tham chiếu trạng thái của hồ sơ theo danh mục DOSSIER_STATUS
+* externalAppUrl: Đường dẫn truy cập ứng dụng ngoài để tra cứu dữ liệu tại bước xử lý. Đường dẫn được mô tả theo template, cần chi tiết hóa trong thiết kế 
+* hasDossierParts: Quan hệ 1-n với các thành phần hồ sơ kết quả 
 
 _Cần phân biệt trạng thái hồ sơ là góc nhìn của công dân và tổ chức; bước xử lý là góc nhìn quy trình của cán bộ xử lý hồ sơ. Có thể có rất nhiều bước xử lý trong quy trình nhưng số trạng thái hồ sơ là hữu hạn đối với người làm thủ tục_
 
@@ -23,41 +24,51 @@ Entity - stepallowance định nghĩa các vai trò được xử lý trên hồ
 * roleId: Tham chiếu role được phân quyền. Các role này phải tương ứng với các chức vụ trong cơ quan thực hiện.
 * readOnly: Chỉ được xem không được thực hiện các thao tác 
 
-Entity - processworkflow định nghĩa luồng dịch chuyển giữa các bước
+Entity - processworkflow định nghĩa thao tác xử lý tại các bước trong quy trình
 * serviceProcessId: Tham chiếu quy trình xử lý          
 * preProcessStepId: Trạng thái nguồn = 0 là trạng thái bắt đầu của quy trình (khi hồ sơ chưa có)      
 * postProcessStepId: Trạng thái đích = 0 là trạng thái kết thúc của quy trình xử lý (khi hồ sơ đã đóng, không còn xử lý nữa)
-* autoCondition: Mã điều kiện để tự động chuyển dịch bước sang bước tiếp theo (xử lý ngầm bởi hệ thống). Bằng null nếu thao tác phải được thực hiện thủ công bởi cán bộ xử lý.
-   * new: hồ sơ được tạo mới bằng hệ thống một cửa
-   * send: hồ sơ được nhận mới bằng hệ thống online 
-   * renew: hồ sơ bổ sung mới trên hệ thống một cửa
-   * resend: hồ sơ bổ sung mới trên hệ thống online
-   * delay mm: dịch chuyển tự động sau một thời gian mm phút
-   * newpay: hồ sơ có phiếu thanh toán gửi tới hê thống
-   * payok: hồ sơ được xác nhận đã thanh toán hợp lệ
-   * cancel: hồ sơ có yêu cầu rút gửi tới hệ thống
-   * tag label: hồ sơ được đánh tag với giá trị label
+* autoEvent: Mã sự kiện kích hoạt tự động chuyển dịch bước sang bước tiếp theo (xử lý ngầm bởi hệ thống). Bằng null nếu thao tác phải được thực hiện thủ công bởi cán bộ xử lý.
+   * new: hồ sơ mới được nhận từ xa
+   * renew: hồ sơ được bổ sung thêm kết quả từ xa
+   * newpay: nhận phiếu thanh toán từ xa
+   * cancel: nhận yêu cầu rút hồ sơ từ xa
+   * delay mm: đồng hồ được dịch chuyển tự động sau một thời gian mm phút
+   * payok: kiểm tra hồ sơ được xác nhận đã thanh toán hợp lệ
+   * tag label: kiểm tra hồ sơ được đánh tag với giá trị label
 * actionName: Tên mô tả hành động xử lý hồ sơ (đươc hiển thị trên nút của form xử lý)     
-* userAssignment: Đánh dấu bước này phải có phân công cụ thể người xử lý cho bước tiếp theo. Chỉ dùng cho trường hợp thao tác thủ 
-* dataValidation: Cờ đánh dấu chỉ cho phép chuyển dịch sau khi đã có dữ liệu mới sinh ra tại bước xử lý (có nhập form hoặc attach file kết quả). Chỉ dùng cho trường hợp thao tác thủ công
+* assignUser: Cờ đánh dấu bước này phải có phân công cụ thể người xử lý cho bước tiếp theo. 
+* actionUserId: Người được lựa chọn xử lý ngầm định
+* requestPayment: Cờ đánh dấy phát sinh yêu cầu thanh toán
+* paymentFee: Số phí phải thanh toán, = 0 thì số phí phải được nhập bởi người dùng
+* generateReceptionNo: Cờ đánh dấu tạo số tiếp nhận hồ sơ
+* receptionNoPattern: Chuỗi mẫu tạo mã số tiếp nhận, nếu trắng thì lấy theo một mẫu tạo mã số ngầm định chung
+* generateDeadline: Cờ đánh dấu tạo ngày hẹn trả hồ sơ
+* deadlinePattern: Chuỗi mẫu quy định cách tính ngày hẹn trả deadline
+ 
+Entity - workflowoutput định nghĩa kết quả xử lý cho các thao tác xử lý  
+* processWorkflowId: tham chiếu bước xử lý hồ sơ 
+* dossierPartId: tham chiếu thành phần kết quả hồ sơ
+* required: đánh dấu kết quả kiểm tra bắt buộc phải có
+* esign: đánh dấu kết quả được kí điện tử
+* postback: đánh dấu kết quả được trả lại cho người dùng
           
 Entity - processorder quản lý các phiếu xử lý hồ sơ
 * serviceInfoId: Tham chiếu thủ tục hành chính của hồ sơ
 * dossierTemplateId: Tham chiếu mẫu hồ sơ thủ tục hành chính
 * govAgencyCode: Mã cơ quan thực hiện thủ tục hành chính
 * govAgencyName: Tên cơ quan thực hiện thủ tục
-* govAgencyId: Mã organizationId trong Liferay của cơ quan thực hiện
+* govAgencyOrganizationId: Mã organizationId trong Liferay của cơ quan thực hiện
 * serviceProcessId: Tham chiếu quy trình thực hiện thủ tục 
 * dossierId: Tham chiếu hồ sơ được thực hiện xử lý
 * fileGroupId: Tham chiếu thành phần hồ sơ riêng được xử lý (null nếu là phiếu xử lý cho hồ sơ chính)
-* processStepId: Tham chiếu bước xử lý hiện tại của phiếu (=0 kết thúc xử lý phiếu)
-* dossierFileId: Tham chiếu tài liệu được tạo ra hoặc tham chiếu tại bước xử lý. (Chú ý một tài liệu tạo ra thì chắc chắn phải có dữ liệu form hoặc file attach kèm theo)
+* processStepId: Tham chiếu bước hiện tại trong quy trình của phiếu xử lý
 * actionUserId: Người xử lý hồ sơ cuối cùng
 * actionDatetime: Thời điểm xử lý hồ sơ cuối cùng
 * actionNote: Ghi chú xử lý hồ sơ kèm theo
-* assignToUserId: Cán bộ được phân công xử lý hồ sơ hiện tại
-* processWorkflowId: Tham chiếu luồng xử lý đã lựa chọn thực hiện tại bước (null nếu bước đang chờ xử lý)
-* dossierStatus: Trạng thái xử lý hồ sơ hiện tại. Bình thường trạng thái của phiếu phải trùng với trạng thái của bước xử lý (bước đang chờ xử lý). Nếu ở trạng thái system tức là đang chờ hệ thống xử lý ngầm. Trạng thái error là xử lý bị lỗi. Khi đó người dùng không thể tác động xử lý trên hồ sơ. 
+* assignToUserId: Cán bộ đã được phân công xử lý cho hồ sơ hiện tại
+* processWorkflowId: Tham chiếu luồng xử lý đang được lựa chọn thực hiện tại bước (null nếu bước đang chờ xử lý)
+* dossierStatus: Trạng thái xử lý hồ sơ hiện tại. Bình thường trạng thái của phiếu phải trùng với trạng thái của bước xử lý (bước đang chờ xử lý). Nếu ở trạng thái system tức là đang chờ hệ thống xử lý ngầm. Trạng thái error là xử lý bị lỗi. Khi đó người dùng không thể tác động xử lý trên hồ sơ.
 * errorInfo: Thông báo lỗi xử lý của hệ thống
 
 Entity - actionhistory quản lý lịch sử của các phiếu xử lý hồ sơ (được sinh ra khi có chuyển dịch giữa các bước)
@@ -69,7 +80,7 @@ Entity - actionhistory quản lý lịch sử của các phiếu xử lý hồ s
 * actionNote: Ghi chú của người xử lý hồ sơ
 * actionUserId: Người xử lý hồ sơ
 * daysDoing: Số ngày đã thực hiện xử lý 
-* daysDelay: Số ngày bị trễ hẹn so với quy định 
+* daysDelay: Số ngày bị trễ hẹn so với quy định (trường hợp không có hạn xử lý thì daysDelay = 0)
 
 _Khi các action được thực hiện trong quy trình thì có thể tạo ra các log chuyển dịch trạng thái của hồ sơ tương ứng. Log này sẽ được đồng bộ với hệ thống frontoffice để công dân và tổ chức biết quá trình xử lý hồ sơ_
 
@@ -80,6 +91,20 @@ _Khi các action được thực hiện trong quy trình thì có thể tạo ra
 * Gắn quy trình cho các dịch vụ công đã được thiết lập
 
 Danh sách màn hình:
+* Màn hình quản lý danh sách các quy trình
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/15processmgtserviceprocesslist.png)
+* Màn hình cập nhật thông tin một quy trình
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/15processmgtserviceprocessedit.png)
+* Màn hình quản lý danh sách các bước xử lý trong một quy trình
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/15processmgtprocesssteplist.png)
+* Màn hình cập nhật thông tin một bước xử lý
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/15processmgtprocessstepedit.png)
+* Màn hình quản lý danh sách các thao tác (chuyển dịch) trong một quy trình
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/15processmgtprocessworkflowlist.png)
+* Màn hình cập nhật thông tin một thao tác xử lý
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/15processmgtprocessworkflowedit.png)
+* Màn hình quản lý danh sách các dịch vụ công được gắn với quy trình
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/15processmgtprocessserviceserviceconfig.png)
 
 ####Portlet ID 16 - Quản lý việc xử lý hồ sơ của cán bộ
 * Xem các phiếu hồ sơ chờ thực hiện xử lý
@@ -88,11 +113,39 @@ Danh sách màn hình:
 * Xem lịch sử xử lý hồ sơ
 * Xem danh sách hồ sơ vừa mới được cán bộ xử lý
 
-####Portlet ID 17 - Tra cứu, tìm kiếm kho lưu trữ hồ sơ, giấy tờ (backoffice)
+Danh sách màn hình:
+* Màn hình quản lý danh sách các phiếu quy trình chờ xử lý cho người dùng cán bộ
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/16processmgtprocessordertodolist.png)
+* Màn hình thông tin chung hồ sơ chờ xử lý
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/16processmgtprocessorderdossier.png)
+* Màn hình liệt kê danh sách giấy tờ có trong hồ sơ xử lý
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/16processmgtprocessorderdossierfile.png)
+* Màn hình xử lý cho hồ sơ
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/16processmgtprocessorderdoing.png)
+* Màn hình khẳng định lại cho các thao tác xử lý hồ sơ 
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/16processmgtprocessorderconfirm.png)
+* Màn hình theo dõi diễn biến lịch sử xử lý hồ sơ 
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/16processmgtprocessorderactionhistory.png)
+* Màn hình theo dõi các hồ sơ mới được xử lý bởi người dùng cán bộ
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/16processmgtprocessorderdonelist.png)
+
+####Portlet ID 17 - Menu danh mục các phiếu hồ sơ chờ xử lý
+* Menu cùng số lượng hồ sơ được phân theo các bước chờ xử lý của cán bộ
+
+Danh sách màn hình:
+* Màn hình menu các bước của hồ sơ chờ xử lý
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/17processmgtprocessordermenu.png)
+
+####Portlet ID 18 - Tra cứu, tìm kiếm kho lưu trữ hồ sơ, giấy tờ (backoffice)
 * Tìm kiếm và lọc hồ sơ theo trạng thái, lĩnh vực thủ tục
 * Xem chi tiết nội dung một hồ sơ 
 * Xem chi tiết toàn bộ quá trình xử lý hồ sơ 
 * Tra cứu, tìm kiếm các loại giấy tờ trong kho hồ sơ 
 
-
-
+Danh sách màn hình:
+* Màn hình quản lý tra cứu hồ sơ lưu trữ (backoffice)
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/18processmgtbackofficedossierlist.png)
+* Màn hình xem chi tiết hồ sơ được xử lý (backoffice)
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/18processmgtbackofficedossierview.png)
+* Màn hình quản lý tìm kiếm giấy tờ lưu trữ (backoffice)
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/18processmgtbackofficedossierfilelist.png)

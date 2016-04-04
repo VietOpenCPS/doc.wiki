@@ -26,25 +26,32 @@ _Khi đánh số các thành phần hồ sơ, luôn luôn đặt các loại gi�
 
 Entity - serviceconfig quản lý cấu hình dịch vụ công thực hiện trong cơ quan nhà nước
 * serviceInfoId: Tham chiếu thủ tục hành chính
+* serviceDomainIndex: Chuỗi tham chiếu lĩnh vực dùng để tìm kiếm theo cây danh mục (lấy theo serviceInfo)
+* serviceAdministrationIndex: Chuỗi tham chiếu cấp hành chính dùng để tìm kiếm theo cây danh mục (lấy theo serviceInfo) 
 * dossierTemplateId: Tham chiếu mẫu hồ sơ thủ tục hành chính 
 * govAgencyCode: Mã cơ quan thực hiện thủ tục hành chính
 * govAgencyName: Tên cơ quan thực hiện thủ tục
-* govAgencyOrganizationId: Mã organizationId trong Liferay (nếu cơ quan thực hiện là local)
-* serviceMode: 0-inactive, 1-local, 2-remote (trường hợp local thì phải chọn cơ quan từ workingunit)
+* govAgencyOrganizationId: Mã organizationId trong Liferay (nếu có backoffice)
+* serviceMode: 0-inactive, 1-frontoffice, 2-backoffice, 3-front&backoffice (trường hợp backoffice, có giá trị 2 hoặc 3, thì kiểm tra govAgencyOrganizationId phải khác null)
 * serviceProcessId: để dành tham chiếu quan hệ n-1 với quy trình xử lý thủ tục (serviceprocess)
 
 Việc cấu hình thành phần hồ sơ và cấu hình dịch vụ công phải giống nhau về dữ liệu giữa hệ thống backoffice và frontoffice
 
 Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
 * uuid: mã duy nhất của hồ sơ được dùng trong trao đổi
-* ownerOrganizationId: Ánh xạ tới tổ chức sở hữu hồ sơ (trường audit)
+* externalRefNo: Số tham chiếu hồ sơ được thu thập thông tin từ hệ thống ngoài
+* externalRefUrl: Địa chỉ truy cập xem hồ sơ tại hệ thống bên ngoài
+* ownerOrganizationId: Ánh xạ tới tổ chức sở hữu hồ sơ (null nếu là của cá nhân)
+* serviceConfigId: Dùng để tìm kiếm danh mục các dịch vụ công được người dùng gần nhất
 * serviceInfoId: Tham chiếu thủ tục hành chính
-* serviceDomainIndex: Chuỗi tham chiếu lĩnh vực dùng để tìm kiếm theo cây danh mục           
+* serviceDomainIndex: Chuỗi tham chiếu lĩnh vực dùng để tìm kiếm theo cây danh mục
+* serviceAdministrationIndex: Chuỗi tham chiếu cấp hành chính dùng để tìm kiếm theo cây danh mục  
 * dossierTemplateId: Tham chiếu mẫu hồ sơ sử dụng
-* govAgencyCode: Mã cơ quan thực hiện thủ tục hành chính    
+* govAgencyCode: Mã cơ quan thực hiện thủ tục hành chính
 * govAgencyName: Tên cơ quan thực hiện thủ tục
-* govAgencyOrganizationId: Mã organizationId trong Liferay ánh xạ tổ chức thực hiện thủ tục
-* counter: Số đếm hồ sơ của cá nhân, tổ chức  
+* govAgencyOrganizationId: Mã Id của cơ quan thực hiện thủ tục
+* serviceMode: 1-frontoffice, 2-backoffice, 3-front&backoffice
+* counter: Số đếm hồ sơ của kho cá nhân, tổ chức
 * subjectId: Id của cá nhân, tổ chức đứng tên chủ hồ sơ    
 * subjectName: Tên của cá nhân, tổ chức đứng tên chủ hồ sơ        
 * address: Địa chỉ liên lạc
@@ -64,6 +71,8 @@ Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
 * estimateDatetime: Ngày hẹn trả hồ sơ
 * finishDatetime: Ngày hoàn thành xử lý hồ sơ
 * dossierStatus: Thông tin trạng thái hồ sơ (biến dư thừa dùng để đếm cho nhanh), xem chi tiết trong bảng dossierstatus
+
+_Thiết kế này cho phép quản lý trạng thái các hồ sơ được hình từ hệ thống bên ngoài. Ví dụ một cá nhân tổ chức đã cấp tài khoản trên OpenCPS có thể đăng nhập qua OAuth vào hệ thống khác để thực hiện làm thủ tục. Khi đó thông tin hồ sơ được tạo từ hệ thống ngoài sẽ được cập nhật vào hệ thống chứa tài khoản kèm theo thông tin về externalRefNo và externalRefUrl. Như vậy một hồ sơ có giá trị externalRefNo sẽ là hồ sơ được tạo từ hệ thống ngoài_
 
 Entity - dossierstatus quản lý cập nhật trạng thái xử lý đối với hồ sơ (bao gồm cả xử lý cho hồ sơ riêng)
 * dossierId: Tham chiếu hồ sơ
@@ -92,13 +101,14 @@ _Như vậy một hồ sơ có thể có nhiều trạng thái khác nhau phụ 
 
 Chú ý: Đối với frontoffice, trạng thái hồ sơ có thể bị chuyển về trạng thái lỗi xử lý khi đang ở trạng thái system nếu phát hiện bất kì quá trình đồng bộ nào về hồ sơ, phiếu thanh toán gây ra lỗi. Lí do gây ra lỗi sẽ phải do người quản trị hệ thống xem chi tiết trong phân hệ ghi log xử lý hệ thống. Khi gặp lỗi thì người sử dụng có thể khôi phục hồ sơ về trạng thái trước đó.
 
-Entity - dossierlog ghi log toàn bộ quá trình xử lý hồ sơ (bao gồm cả thành phần hồ sơ riêng)
+Entity - dossierlog ghi log toàn bộ quá trình xử lý hồ sơ (bao gồm cả cho thành phần hồ sơ riêng)
 * dossierId: Tham chiếu hồ sơ
 * fileGroupId: Tham chiếu xử lý cho hồ sơ riêng, =0 tương ứng hồ sơ chính 
 * dossierStatus: Trạng thái hồ sơ, tham chiếu danh mục DOSSIER_STATUS
 * actionInfo: Thông tin về thao tác xử lý hồ sơ
 * messageInfo: Thông tin trao đổi xử lý hồ sơ
 * updateDatetime: Ngày cập nhật thông tin xử lý trạng thái hồ sơ
+* level: Mức độ ghi log 0-normal (màu thường), 1-warning (màu cam), 2-error (màu đỏ)
 
 Entity filegroup quản lý nhóm giấy tờ trong một hồ sơ
 * uuid: mã duy nhất của nhóm hồ sơ được dùng trong trao đổi
@@ -115,7 +125,7 @@ Entity dossierfile quản lý các giấy tờ trong một hồ sơ
 * dossierPartId: Tham chiếu thành phần của hồ sơ
 * templateFileId: Tham chiếu biểu mẫu của giấy tờ (lấy theo thành phần hồ sơ)
 * groupFileId: Tham chiếu nhóm giấy tờ trong hồ sơ
-* ownerUserId: Tham chiếu người sở hữu hồ sơ (kho cá nhân)
+* : Tham chiếu người sở hữu hồ sơ (kho cá nhân)
 * ownerOrganizationId: Tham chiếu tổ chức/doanh nghiệp sở hữu hồ sơ (kho tổ chức)
 * displayName: Tên hiển thị kèm theo (áp dụng cho giấy tờ khác)
 * formData: Dữ liệu form online (chỉ áp dụng giấy tờ loại đơn)
@@ -178,6 +188,8 @@ Danh mục hình vẽ:
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/13dossiermgtfrontofficedossieraction.png)
 * Hình giao diện tra cứu giấy tờ
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/13dossiermgtfrontofficedossierfilelist.png)
+* Hình giao diện tra cứu hồ sơ được xử lý hệ thống ngoài
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/13dossiermgtfrontofficeexternaldossierlist.png)
 
 ####Portlet - ID 14: Menu phân loại trạng thái hồ sơ
 * Thống kê phân loại số hồ sơ theo trạng thái hồ sơ
@@ -186,3 +198,21 @@ Danh mục hình vẽ:
 * Hình menu danh mục trạng thái hồ sơ
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/14dossiermgtdossiermenu.png)
   
+####Portlet - ID 19: Tra cứu theo dõi kết quả xử lý hồ sơ
+* Tab tra cứu kết quả xử lý hồ sơ theo mã số tiếp nhận hồ sơ
+* Tab theo dõi hồ sơ mới nhận, hồ sơ hoàn thành mới nhất
+* Tab theo dõi realtime log xử lý hồ sơ dành cho admin
+* Tab tìm kiếm hồ sơ và xem log hồ sơ dành cho admin
+* Cấu hình lựa chọn tab được hiển thị trên portlet
+
+Danh mục hình vẽ:
+* Màn hình tra cứu kết quả xử lý hồ sơ theo mã số tiếp nhận hồ sơ
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/19dossiermgtdossiermonitoringsearch.png)
+* Màn hình theo dõi hồ sơ mới nhận, hồ sơ hoàn thành mới nhất
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/19dossiermgtdossiermonitoringnewupdate.png)
+* Màn hình theo dõi realtime log xử lý hồ sơ dành cho admin
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/19dossiermgtdossiermonitoringnewlog.png)
+* Màn hình tìm kiếm hồ sơ theo từ khóa danh cho admin
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/19dossiermgtdossiermonitoringlist.png)
+* Màn hình xem log xử lý hồ sơ dành cho admin
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/19dossiermgtdossiermonitoringhistory.png)

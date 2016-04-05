@@ -178,6 +178,8 @@ Danh mục hình vẽ:
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/13dossiermgtfrontofficedossierinfo.png)
 * Hình giao diện chuẩn bị giấy tờ trong thành phần hồ sơ
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/13dossiermgtfrontofficedossierpart.png)
+* Hình giao diện nhập dữ liệu trên form động
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/13dossiermgtfrontofficedossierfileform.png)
 * Hình giao diện tải và nạp giấy tờ trong hồ sơ
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/13dossiermgtfrontofficedossierfile.png)
 * Hình giao diện xem kết quả hồ sơ

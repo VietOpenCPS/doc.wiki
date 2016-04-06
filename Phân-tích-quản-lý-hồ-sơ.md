@@ -20,7 +20,7 @@ Entity - dossierpart quản lý cấu trúc thành phần của mẫu hồ sơ
 * formScript: Mã nguồn tạo form trực tuyến theo alpacajs để khai báo đơn (chỉ áp dụng thành phần kiểu 1)
 * sampleData: Dữ liệu mẫu cho form (theo đúng schema). Dùng để điền sẵn một số dữ liệu vào form khi tạo mới.
 * required: Cờ đánh dấu thành phần phải được kiểm tra có dữ liệu hợp lệ khi submit hồ sơ
-* templateFileId: Mẫu đơn, tờ khai cho thành phân hồ sơ loại 1 (mẫu download về được)
+* templateFileNo: Mã kí hiệu mẫu đơn, tờ khai cho thành phân hồ sơ loại 1
 
 _Khi đánh số các thành phần hồ sơ, luôn luôn đặt các loại giấy nộp lên trước các loại giấy trung gian và kết quả để thể hiện thứ tự sinh ra trong quá trình xử lý hồ sơ_
 
@@ -123,9 +123,9 @@ Entity dossierfile quản lý các giấy tờ trong một hồ sơ
 * uuid: mã duy nhất của tài liệu được dùng trong trao đổi
 * dossierId: Tham chiếu hồ sơ chứa giấy tờ
 * dossierPartId: Tham chiếu thành phần của hồ sơ
-* templateFileId: Tham chiếu biểu mẫu của giấy tờ (lấy theo thành phần hồ sơ)
+* templateFileNo: Mã kí hiệu của mẫu giấy tờ (lấy theo thành phần hồ sơ)
 * groupFileId: Tham chiếu nhóm giấy tờ trong hồ sơ
-* : Tham chiếu người sở hữu hồ sơ (kho cá nhân)
+* ownerUserId: Tham chiếu người sở hữu hồ sơ (kho cá nhân)
 * ownerOrganizationId: Tham chiếu tổ chức/doanh nghiệp sở hữu hồ sơ (kho tổ chức)
 * displayName: Tên hiển thị kèm theo (áp dụng cho giấy tờ khác)
 * formData: Dữ liệu form online (chỉ áp dụng giấy tờ loại đơn)

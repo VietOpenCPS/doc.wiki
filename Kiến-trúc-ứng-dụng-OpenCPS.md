@@ -52,6 +52,7 @@ Trong ứng dụng OpenCPS có các nhóm dữ liệu chính sau:
    - dossiermgt: quản lý hồ sơ trực tuyến (dịch vụ công cấp độ 3 - frontoffice)
    - processmgt: quản lý quy trình xử lý hồ sơ (backoffice)
    - paymentmgt: quản lý thanh toán điện tử (dịch vụ công cấp độ 4)
+
 Khi thiết kế các đối tượng dữ liệu cần lưu ý tới yêu cầu kế thừa của từng đối tượng dữ liệu. Ví dụ các hồ sơ cần được quản lý để có thể đánh dấu tags, thống kê số view, bổ sung thêm trường tùy biến theo yêu cầu của người dùng, tìm kiếm theo fulltext, quản lý theo quy trình. Tuy nhiên phần quản lý theo quy trình có thể có những đặc thù khác với mô hình hiện có của kaleo và cần phải bổ sung thêm.
 
 **Frontend**

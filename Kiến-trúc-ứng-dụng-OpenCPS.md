@@ -7,7 +7,7 @@ OpenCPS được phát triển trên nền tảng Liferay. Cấu trúc ứng d�
 * **Frontend**: là tầng trình diễn cung cấp giao diện tới người dùng
    * *Admin UI*: cung cấp giao diện web cho người dùng quản trị hệ thống
    * *Backoffice UI*: cung cấp giao diện cho người dùng cán bộ trong cơ quan nhà nước. Backoffice được phân tách thành module nghiệp vụ dùng cho cán bộ xử lý hồ sơ và module một cửa dùng cho cán bộ tiếp nhận hồ sơ 
-   * *Portal UI*: cung cấp giao diện cho người dùng là công dân, doanh nghiệp tiếp nhận hồ sơ
+   * *Frontoffice UI*: cung cấp giao diện cho người dùng là công dân, doanh nghiệp tiếp nhận hồ sơ
    * *Mobile UI*: cung cấp giao diện native trên thiết bị mobile (gồm cả backoffice và portal) 
    * *Plugin UI*: cung cấp giao diện web cho thành phần portal được nhúng vào các cổng thông tin sử dụng các nền các nền tảng web khác như Sharepoint, Nukeviet, Joomla,...
 
@@ -25,7 +25,7 @@ OpenCPS hỗ trợ 2 phương án triển khai tùy thuộc vào nhu cầu của
 Ứng dụng dành cho công dân, doanh nghiệp được triển khai độc lập với ứng dụng dành cho cán bộ trên CSDL khác nhau. Khi đó cho phép triển khai nhiều ứng dụng nghiệp vụ (dành cho cán bộ) theo các chuyên ngành khác nhau nhưng luôn chỉ có 1 giao diện thống nhất dành cho công dân và doanh nghiệp. Khi đó sẽ có nhiều thành phần backend được triển khai phân tán tương ứng với các frontend của người dùng. Ưu điểm của phương án triển khai này là linh hoạt theo mô hình tổ chức phân cấp của cơ quan của bộ ngành và địa phương.
 
 ####Tích hợp với phần mềm quản lý dữ liệu chuyên ngành
-OpenCPS là phần mềm lõi quản lý hồ sơ và quy trình xử lý cho mọi thủ tục hành chính. Phần mềm này chỉ quản lý về mặt hồ sơ mà không quản lý được dữ liệu chuyên ngành có trong hồ sơ. Trong thực tế, khi kết thúc hoặc trong quá trình xử lý hồ sơ, các dữ liệu chuyên ngành có nhu cầu được cập nhật vào một CSDL chuyên ngành để quản. Việc cập nhật dữ liệu chuyên ngành này sẽ được xử lý bởi một ứng dụng chuyên ngành độc lập với OpenCPS.
+OpenCPS là phần mềm lõi quản lý hồ sơ và quy trình xử lý cho mọi thủ tục hành chính. Phần mềm này chỉ quản lý về mặt hồ sơ mà không quản lý được dữ liệu chuyên ngành có trong hồ sơ. Trong thực tế, khi kết thúc hoặc trong quá trình xử lý hồ sơ, các dữ liệu chuyên ngành có nhu cầu được cập nhật vào một CSDL chuyên ngành để quản lý. Việc cập nhật dữ liệu chuyên ngành này sẽ được xử lý bởi một ứng dụng chuyên ngành độc lập với OpenCPS.
 
 Có 2 phương án phát triển và tích hợp ứng dụng chuyên ngành với OpenCPS:
 * **Phát triển trên nền tảng Liferay.** Khi đó ứng dụng chuyên ngành được triển khai trên cùng hệ thống máy chủ với thành phần backend của OpenCPS và chia sẻ dùng chung nền tảng Liferay trong đó có các tài khoản người dùng. Đây là phương án tích hợp chặt phù hợp với các ứng dụng được phát triển mới trên cùng một nền tảng thống nhất
@@ -44,11 +44,14 @@ Thành phần backend được sinh ra bởi Liferay gồm 3 phần model – se
 - Kế thừa khả năng đánh chỉ mục và tìm kiếm đối tượng theo fulltext sử dụng mô tơ lucence
 - Kế thừa khả năng quản lý trạng thái của đối tượng được gắn kết với một workflow sử dụng mô tơ kaleo.
 Đây là những tính năng rất quan trọng trong một hệ thống ứng dụng có thể kế thừa mà không cần phải xây dựng lại.
-Trong ứng dụng OpenCPS có 4 nhóm dữ liệu chính sau:
+Trong ứng dụng OpenCPS có các nhóm dữ liệu chính sau:
    - datamgt: quản lý dữ liệu danh mục
-   - usermgt: quản lý dữ liệu cán bộ, công dân, doanh nghiệp
-   - dossiermgt: quản lý thủ tục hành chính, hồ sơ và biểu mẫu
-   - processmgt: quản lý quy trình xử lý hồ sơ
+   - usermgt: quản lý dữ liệu cán bộ 
+   - accountmgt: quản lý tài khoản công dân, doanh nghiệp
+   - servicemgt: quản lý thông tin thủ tục hành chính (dịch vụ công cấp độ 2)
+   - dossiermgt: quản lý hồ sơ trực tuyến (dịch vụ công cấp độ 3 - frontoffice)
+   - processmgt: quản lý quy trình xử lý hồ sơ (backoffice)
+   - paymentmgt: quản lý thanh toán điện tử (dịch vụ công cấp độ 4)
 Khi thiết kế các đối tượng dữ liệu cần lưu ý tới yêu cầu kế thừa của từng đối tượng dữ liệu. Ví dụ các hồ sơ cần được quản lý để có thể đánh dấu tags, thống kê số view, bổ sung thêm trường tùy biến theo yêu cầu của người dùng, tìm kiếm theo fulltext, quản lý theo quy trình. Tuy nhiên phần quản lý theo quy trình có thể có những đặc thù khác với mô hình hiện có của kaleo và cần phải bổ sung thêm.
 
 **Frontend**

@@ -29,13 +29,13 @@
 
 * Đưa ra 4 phương án xây dựng hệ thống và phân công nhiệm vụ tìm hiểu cho từng đơn vị, cá nhân  
  * Hệ thống không có HA, không có backup 
- * Hệ thống không có HA nhưng có backup (replicate) master-slave → Anh Nghĩa sẽ tìm hiểu và xây dựng giải pháp
+ * Hệ thống không có HA nhưng có backup (replicate) master-slave → Anh Nghĩa sẽ tìm hiểu và xây dựng giải pháp  
  * Hệ thống có HA (A-S) nhưng không share tải  
-  * HA ở hạ tầng: Openstack, Proxmox   → Netnam sẽ tìm hiểu và xây dựng giải pháp  
-  * HA ở tầng dịch vụ: Peace Maker (Cần Mastering):  → Anh Thắng iWay sẽ tìm hiểu và xây dựng giải pháp  
-    * Active-Active (Cân bằng tải)  
-    * Active-Standby  
+    * HA ở hạ tầng: Openstack, Proxmox   → Netnam sẽ tìm hiểu và xây dựng giải pháp  
+    * HA ở tầng dịch vụ: Peace Maker (Cần Mastering):  → Anh Thắng iWay sẽ tìm hiểu và xây dựng giải pháp  
+      * Active-Active (Cân bằng tải)  
+      * Active-Standby  
  * Hệ thống sử dụng giải pháp Cluster (chia sẻ tải cho phần cứng)  → Anh Nghĩa tìm hiểu  
-  * Chia sẻ tải trên DB sử dụng MySQL cluster  
+   * Chia sẻ tải trên DB sử dụng MySQL cluster  
 
 * Trình bày về buổi meetup Docker vào ngày 09/04/2016 --> Mr. Khoa (FDS) sẽ trình bày, Mr. Tuấn iWay sẽ hỗ trợ  

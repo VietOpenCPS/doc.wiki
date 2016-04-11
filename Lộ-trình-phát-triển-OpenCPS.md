@@ -10,4 +10,4 @@
   * Doanh nghiệp khai báo nộp hồ sơ trên mạng, xem nội dung hồ sơ, trạng thái xử lý
   * Cán bộ tiếp nhận xử lý và trả kết quả
 
-_Xem kế hoạch chi tiết [[tại đây|Kế hoạch phát triển chi tiết OpenCPS 1.0]]_
+_Nhấn [vào đây](https://docs.google.com/spreadsheets/d/1qlxiVK8fmfnOp8ya7O6YyKsiwzhtObwmX0Yadi4pv7A/edit?usp=sharing) để cập nhật kế hoạch chi tiết trên google docs_ 

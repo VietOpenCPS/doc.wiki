@@ -4,6 +4,7 @@ Entity - serviceprocess quản lý các quy trình giải quyết thủ tục h�
 * processNo: Số hiệu quy trình
 * processName: Tên quy trình tạo ra
 * description: Mô tả hướng dẫn áp dụng quy trình
+* dossierTemplateId: Tham chiếu mẫu hồ sơ xử lý bởi quy trình 
 
 Quan hệ 1-n với serviceconfig trong định nghĩa dịch vụ công cấp 3.
 

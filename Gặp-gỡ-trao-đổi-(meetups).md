@@ -12,7 +12,7 @@ Thành phần tham gia:
 
 Nội dung buổi họp: Tổng kết đựa ra quy trình phù hợp với giai đoạn phát triển. Định hướng và lập kế hoạch cho đến 15/05.
 
-_Xem nội dung chi tiết [tại đây|Biên bản họp ngày 04/04/2016]
+_Xem nội dung chi tiết [[tại đây|Biên bản họp ngày 04/04/2016]]
 
 **30/03/2016**
 Buổi họp thứ 3 của nhóm hạ tầng + bảo mật.  ... [Chi tiết nội dung buổi họp](https://github.com/VietOpenCPS/doc/wiki/H%E1%BB%8Dp-nh%C3%B3m-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-m%E1%BA%ADt-ng%C3%A0y-30-03-2016)

@@ -67,6 +67,7 @@ Entity - processorder quản lý các phiếu xử lý hồ sơ
 * actionUserId: Người xử lý hồ sơ cuối cùng
 * actionDatetime: Thời điểm xử lý hồ sơ cuối cùng
 * actionNote: Ghi chú xử lý hồ sơ kèm theo
+* actionStepId: Bước đã được thực hiện xử lý cuối cùng
 * assignToUserId: Cán bộ đã được phân công xử lý cho hồ sơ hiện tại
 * processWorkflowId: Tham chiếu luồng xử lý đang được lựa chọn thực hiện tại bước (null nếu bước đang chờ xử lý)
 * dossierStatus: Trạng thái xử lý hồ sơ hiện tại. Bình thường trạng thái của phiếu phải trùng với trạng thái của bước xử lý (bước đang chờ xử lý). Nếu ở trạng thái system tức là đang chờ hệ thống xử lý ngầm. Trạng thái error là xử lý bị lỗi. Khi đó người dùng không thể tác động xử lý trên hồ sơ.

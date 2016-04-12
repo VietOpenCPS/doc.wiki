@@ -1,3 +1,8 @@
+**06/04/2016**
+
+Buổi họp thứ 4 của nhóm hạ tầng + bảo mật. Chủ đề liên quan đến DB cluster và buổi meetup Docker Hà Nội.
+... [Chi tiết nội dung buổi họp](https://github.com/VietOpenCPS/doc/wiki/Họp-nhóm-hạ-tầng-bảo-mật-ngày-06-04-2016)
+
 **04/04/2016**
 
 Thành phần tham gia:

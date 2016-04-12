@@ -1,3 +1,19 @@
+**11/04/2016**
+
+Thành phần tham gia:
+
+* FDS:
+  - Anh Tạ Tuấn Anh : anhtt@fds.vn
+  - Anh Trương Anh Tuấn : tuanta@fds.vn  
+  - Anh Vũ Đăng Khoa : khoavd@fds.vn
+  - Vũ Minh Cương: cuongvm@fds.vn
+  - Lê Tiến Dũng : dunglt@fds.vn
+  - Trần Thị Hoa : hoatt@fds.vn
+
+Nội dung buổi họp: Rà soát lại những chức năng đã làm được và chưa làm được, đưa ra kế hoạch chuẩn cho việc test và kế hoạch cho Code giai đoạn tiếp theo.
+
+Xem nội dung chi tiết [tại đây](https://github.com/VietOpenCPS/doc/blob/master/Meetups/20160411/OpenCPS_MOM_11042016.odt)
+
 **06/04/2016**
 
 Buổi họp thứ 4 của nhóm hạ tầng + bảo mật. Chủ đề liên quan đến DB cluster và buổi meetup Docker Hà Nội.

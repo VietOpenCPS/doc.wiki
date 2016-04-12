@@ -13,9 +13,10 @@ Câu lạc bộ Phần mềm tự do nguồn mở Việt Nam (VFOSSA)
 3. Công ty Cổ phần EcoIT
 4. Công ty Cổ phần Phát triển nguồn mở và dịch vụ FDS  
 5. Công ty Cổ phần iWay  
-6. Công ty Cổ phần Netnam  
-7. Công ty TNHH Việt Nam Đan Mạch (VidaGIS)
-8. Công ty Cổ phần phát triển nguồn mở Việt Nam (VINADES)
+6. Công ty Cổ phần Công nghệ NCS
+7. Công ty Cổ phần Netnam  
+8. Công ty TNHH Việt Nam Đan Mạch (VidaGIS)
+9. Công ty Cổ phần phát triển nguồn mở Việt Nam (VINADES)
 
 **BAN ĐIỀU HÀNH LÂM THỜI**
 

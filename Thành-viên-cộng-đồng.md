@@ -8,13 +8,15 @@ Câu lạc bộ Phần mềm tự do nguồn mở Việt Nam (VFOSSA)
 
 **THÀNH VIÊN LÀ DOANH NGHIỆP VÀ TỔ CHỨC:**
 
-1. Công ty Cổ phần Phát triển nguồn mở và dịch vụ FDS  
-1. Công ty Cổ phần Netnam  
-1. Công ty Cổ phần iWay  
-1. Công ty TNHH Việt Nam Đan Mạch (VidaGIS)
-1. Công ty Cổ phần phát triển nguồn mở Việt Nam (VINADES)
-1. Công ty Cổ phần EcoIT
 1. Công ty Cổ phần Bitsco
+2. Công ty Cổ phần EcoIT
+3. Công ty Cổ phần Phát triển nguồn mở và dịch vụ FDS  
+4. Công ty Cổ phần iWay  
+5. Công ty Cổ phần Netnam  
+6. Công ty TNHH Việt Nam Đan Mạch (VidaGIS)
+7. Công ty Cổ phần phát triển nguồn mở Việt Nam (VINADES)
+
+
 1. Công ty Cổ phần CNTT và Viễn thông BSC (BSCSoft)
 
 **BAN ĐIỀU HÀNH LÂM THỜI**

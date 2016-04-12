@@ -30,8 +30,9 @@ Entity - processworkflow định nghĩa thao tác xử lý tại các bước tr
 * preProcessStepId: Trạng thái nguồn = 0 là trạng thái bắt đầu của quy trình (khi hồ sơ chưa có)      
 * postProcessStepId: Trạng thái đích = 0 là trạng thái kết thúc của quy trình xử lý (khi hồ sơ đã đóng, không còn xử lý nữa)
 * autoEvent: Mã sự kiện kích hoạt tự động chuyển dịch bước sang bước tiếp theo (xử lý ngầm bởi hệ thống). Bằng null nếu thao tác phải được thực hiện thủ công bởi cán bộ xử lý.
-   * new: hồ sơ mới được nhận từ xa
-   * renew: hồ sơ được bổ sung thêm kết quả từ xa
+   * new: hồ sơ tạo mới từ cổng trực tuyến
+   * receive: hồ sơ đã được tiếp nhận trên một cửa điện tử  
+   * renew: hồ sơ đã được bổ sung thêm kết quả
    * newpay: nhận phiếu thanh toán từ xa
    * cancel: nhận yêu cầu rút hồ sơ từ xa
    * delay mm: đồng hồ được dịch chuyển tự động sau một thời gian mm phút

@@ -71,6 +71,7 @@ Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
 * estimateDatetime: Ngày hẹn trả hồ sơ
 * finishDatetime: Ngày hoàn thành xử lý hồ sơ
 * dossierStatus: Thông tin trạng thái hồ sơ (biến dư thừa dùng để đếm cho nhanh), xem chi tiết trong bảng dossierstatus
+* dossierSource: Cờ đánh dấu nguồn tạo hồ sơ, 0- nguồn tiếp nhận trực tuyến, 1- nguồn tiếp nhận mốt cửa. Khi hồ sơ được tạo ra trên hệ thống trực tuyến thì việc đồng bộ dữ liệu hồ sơ là bắt buộc. Nếu việc đồng bộ không thành công thì hệ thống phải báo lỗi.
 
 _Thiết kế này cho phép quản lý trạng thái các hồ sơ được hình từ hệ thống bên ngoài. Ví dụ một cá nhân tổ chức đã cấp tài khoản trên OpenCPS có thể đăng nhập qua OAuth vào hệ thống khác để thực hiện làm thủ tục. Khi đó thông tin hồ sơ được tạo từ hệ thống ngoài sẽ được cập nhật vào hệ thống chứa tài khoản kèm theo thông tin về externalRefNo và externalRefUrl. Như vậy một hồ sơ có giá trị externalRefNo sẽ là hồ sơ được tạo từ hệ thống ngoài_
 
@@ -93,9 +94,7 @@ Entity - dossierstatus quản lý cập nhật trạng thái xử lý đối v�
 * actionInfo: Thông tin về thao tác xử lý hồ sơ
 * messageInfo: Nội dung dùng trong trao đổi xử lý hồ sơ
 * updateDatetime: Ngày cập nhật thông tin cuối cùng
-* mustSync: Dùng cho backoffice để đánh dấu trạng thái phải được đồng bộ với frontoffice (khi có thay đổi trạng thái hồ sơ) trước khi thực hiện bước tiếp theo. Nếu không thì phải báo lỗi quá trình xử lý.
-* syncStatus: trạng thái đồng bộ: 0-chưa đồng bộ, 1-đang thực hiện đồng bộ, 2-đồng bộ thành công, 3-đồng bộ bị lỗi.
-* syncDatetime: Ngày giờ đã đồng bộ thành công trạng thái từ backoffice tới frontoffice (tính từ thời điểm được update)
+* syncStatus: trạng thái đồng bộ: 0-chưa cần đồng bộ, 1-yêu cầu đồng bộ, 2-đồng bộ thành công, 3-đồng bộ bị lỗi.
 
 _Như vậy một hồ sơ có thể có nhiều trạng thái khác nhau phụ thuộc vào quá trình xử lý đối với thành phần hồ sơ riêng của nó._
 
@@ -116,8 +115,7 @@ Entity filegroup quản lý nhóm giấy tờ trong một hồ sơ
 * dossierPartId: Tham chiếu thành phần của hồ sơ của nhóm (chỉ áp dụng cho thành phần hồ sơ con)
 * displayName: Tên hiển thị nhóm
 * removed: Cờ đánh dấu nhóm hồ sơ bị xóa
-* syncStatus: trạng thái đồng bộ: 0-chưa đồng bộ, 1-đang thực hiện đồng bộ, 2-đồng bộ thành công, 3-đồng bộ bị lỗi
-* syncDatetime: Ngày giờ đã gửi đồng bộ dữ liệu giữa frontoffice và backoffice
+* syncStatus: trạng thái đồng bộ: 0-chưa cần đồng bộ, 1-yêu cầu đồng bộ, 2-đồng bộ thành công, 3-đồng bộ bị lỗi.
 
 Entity dossierfile quản lý các giấy tờ trong một hồ sơ
 * uuid: mã duy nhất của tài liệu được dùng trong trao đổi
@@ -136,8 +134,7 @@ Entity dossierfile quản lý các giấy tờ trong một hồ sơ
 * dossierFileDate: ngày văn bản của giấy tờ 
 * removed: Cờ đánh dấu giấy tờ này đã bị xóa, không còn sử dụng (lưu lại để xem vết sửa đổi)
 * original: Cờ đánh dấu giấy tờ là giấy tờ gốc được tải lên hệ thống hoặc được trả về từ kết quả thủ tục
-* syncStatus: trạng thái đồng bộ: 0-chưa đồng bộ, 1-đang thực hiện đồng bộ, 2-đồng bộ thành công, 3-đồng bộ bị lỗi
-* syncDatetime: Ngày giờ đã gửi đồng bộ dữ liệu giữa frontoffice và backoffice. Nếu là giấy tờ kết quả thì quá trình đồng bộ ngược lại
+* syncStatus: trạng thái đồng bộ: 0-chưa cần đồng bộ, 1-yêu cầu đồng bộ, 2-đồng bộ thành công, 3-đồng bộ bị lỗi.
 
 Tham khảo yêu cầu SRS [tại đây](https://github.com/VietOpenCPS/doc/tree/master/SRS/dossiermgt)
 

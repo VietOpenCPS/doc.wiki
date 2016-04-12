@@ -5,6 +5,9 @@ Cộng đồng phát triển OpenCPS sử dụng một số kênh liên lạc tr
 Địa chỉ đăng kí hoặc hủy đăng kí khỏi mailling list
 http://lists.opencps.vn/mailman/listinfo/opencps
 
+Ngoài ra các cá nhân cũng có thể đăng kí tham gia vào mailling list của các nhóm chuyên đề về phân tích thiết kế, phát triển và hạ tầng theo hướng dẫn tại địa chỉ
+http://lists.opencps.vn/mailman/listinfo  
+
 ### Qui tắc chung khi gửi thư trên các mailing lists @lists.opencps.vn
   * Không trả lời bên trên trích dẫn (top-posting): trích dẫn phần quan tâm và trả lời ngay phía dưới trích dẫn, xóa những nội dung không liên quan (có thể thay bằng cụm "<cắt-bớt>")
   * Hạn chế gửi thư định dạng HTML (xem tại sao không nên ở đây: http://www.georgedillon.com/web/html_email_is_evil.shtml)

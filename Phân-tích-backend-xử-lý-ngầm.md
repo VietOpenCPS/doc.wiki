@@ -1,6 +1,8 @@
 ####Nguyên tắc chung
 Thành phần này cung cấp tất cả các loại tác vụ ngầm + tiện ích xử lý dữ liệu cho OpenCPS.
-Mọi quá trình ghi log, chuyển trạng thái hồ sơ phải được thực hiện bởi hệ thống ngầm. Không thực hiện ghi log bởi UI. UI chỉ được phép chuyển trạng thái thông thường sang trạng thái system.  
+
+Mọi quá trình ghi log, chuyển trạng thái hồ sơ phải được thực hiện bởi hệ thống ngầm. Không thực hiện ghi log bởi UI. UI chỉ được phép chuyển trạng thái thông thường sang trạng thái system.
+  
 Frontoffice có trách nhiệm cập nhật log đối với hồ sơ. Backoffice chỉ cập nhật log của phiếu xử lý hồ sơ (actionhistory)
 
 ####Mô đun đồng bộ hồ sơ giữa frontoffice và backoffice trong cùng hệ thống (org.opencps.backend.sync)
@@ -23,9 +25,9 @@ Frontoffice có trách nhiệm cập nhật log đối với hồ sơ. Backoffic
 ####Mô đun engine xử lý hồ sơ theo quy trình thủ tục (org.opencps.backend.engine)
 
 * Tác vụ xử lý chuyển dịch trạng thái phía backoffice (BackOfficeProcessEngine)*
+
 * Là một Listener để nghe kênh có id "opencps/backoffice/engine/destination"
-* Nhận và xử lý các thông điệp liên quan đến một event được kích hoạt. Nguồn nhận event sẽ từ UI của backoffice, backend của frontoffice và mô đun sinh sự kiện tự động
-* Tạo phiếu xử lý cho các hồ sơ mới hoặc hồ sơ riêng được tạo ra
+* Nhận và xử lý các thông điệp liên quan đến một event được kích hoạt. Nguồn nhận event sẽ từ UI của backoffice, backend của frontoffice và mô đun sinh sự kiện tự * Tạo phiếu xử lý cho các hồ sơ mới hoặc hồ sơ riêng được tạo ra
 * Chuyển dịch bước của phiếu xử lý theo quy trình với thao tác đã được lựa chọn 
 * Gọi thực hiện các công việc ngầm của thao tác như cấp mã số hồ sơ, định ngày hẹn trả, 
 * Câp nhật log của phiếu xử lý hồ sơ

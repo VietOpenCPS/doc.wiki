@@ -36,6 +36,11 @@ Frontoffice có trách nhiệm cập nhật log đối với hồ sơ. Backoffic
 * Nhận trả lời cho kết quả xử lý đồng bộ trên kênh "opencps/backoffice/engine/callback"
 * Chuyển trạng thái của phiếu xử lý sau khi đã được đồng bộ hồ sơ thành công (nếu có)
 
+*Tác vụ xử lý kết quả của việc đồng bộ hồ sơ (BackOfficeProcessCallback)*
+
+* Là một Listener để nghe kênh có id "opencps/backoffice/engine/callback"
+* Căn cứ kết quả đồng bộ thực hiện chuyển dịch trạng thái hồ sơ phù hợp 
+
 *Tác vụ sinh các sự kiện tự động xử lý hồ sơ (AutoEventGenerator)*
 
 * Là một Listener hoạt động theo chế độ cron job. Được đặt lịch ngầm định một phút kiểm tra một lần tất cả các phiếu xử lý chưa kết thúc.

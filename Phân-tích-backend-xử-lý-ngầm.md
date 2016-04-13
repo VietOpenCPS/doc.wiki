@@ -1,21 +1,28 @@
 ####Nguyên tắc chung
+Thành phần này cung cấp tất cả các loại tác vụ ngầm + tiện ích xử lý dữ liệu cho OpenCPS.
 Mọi quá trình ghi log, chuyển trạng thái hồ sơ phải được thực hiện bởi hệ thống ngầm. Không thực hiện ghi log bởi UI. UI chỉ được phép chuyển trạng thái thông thường sang trạng thái system.  
 Frontoffice có trách nhiệm cập nhật log đối với hồ sơ. Backoffice chỉ cập nhật log của phiếu xử lý hồ sơ (actionhistory)
 
-####Tác vụ đồng bộ hồ sơ phía frontoffice chạy ở chế độ local (SyncFromFrontOffice)
+####Mô đun đồng bộ hồ sơ giữa frontoffice và backoffice trong cùng hệ thống (org.opencps.backend.sync)
+
+*Tác vụ đồng bộ hồ sơ phía frontoffice chạy ở chế độ local (SyncFromFrontOffice)*
+
 * Là một Listener để nghe kênh có id "opencps/frontoffice/out/destination"
 * Nhận và xử lý các thông điệp liên quan đến các thao tác của cá nhân và tổ chức như gửi hồ sơ tạo mới, gửi bổ sung hồ sơ, gửi thông tin thanh toán 
 * Cập nhật thông tin hồ sơ trên CSDL để nhìn thấy bên phía backoffice
 * Gửi thông điệp yêu cầu xử lý hồ sơ lên kênh "opencps/backoffice/engine/destination"  
 * Ghi log cho quá trình xử lý phía frontoffice đối với hồ sơ
 
-####Tác vụ đồng bộ hồ sơ phía backoffice chạy ở chế độ local (SyncFromBackOffice)
+*Tác vụ đồng bộ hồ sơ phía backoffice chạy ở chế độ local (SyncFromBackOffice)*
+
 * Là một Listener để nghe kênh có id "opencps/backoffice/out/destination"
 * Cập nhật trạng thái và log thay đổi trạng thái hồ sơ
 * Cập nhật quyền sở hữu tài liệu đối với các hồ sơ được trả kết quả
 * Phản hồi lại kết quả đồng bộ về kênh có địa chỉ id "opencps/backoffice/engine/callback" 
 
-####Tác vụ xử lý hồ sơ phía backoffice (BackOfficeProcessEngine)
+####Mô đun engine xử lý hồ sơ theo quy trình thủ tục (org.opencps.backend.engine)
+
+* Tác vụ xử lý chuyển dịch trạng thái phía backoffice (BackOfficeProcessEngine)*
 * Là một Listener để nghe kênh có id "opencps/backoffice/engine/destination"
 * Nhận và xử lý các thông điệp liên quan đến một event được kích hoạt. Nguồn nhận event sẽ từ UI của backoffice, backend của frontoffice và mô đun sinh sự kiện tự động
 * Tạo phiếu xử lý cho các hồ sơ mới hoặc hồ sơ riêng được tạo ra
@@ -27,18 +34,28 @@ Frontoffice có trách nhiệm cập nhật log đối với hồ sơ. Backoffic
 * Nhận trả lời cho kết quả xử lý đồng bộ trên kênh "opencps/backoffice/engine/callback"
 * Chuyển trạng thái của phiếu xử lý sau khi đã được đồng bộ hồ sơ thành công (nếu có)
 
-####Tác vụ sinh các sự kiện tự động xử lý hồ sơ (AutoEventGenerator)
+*Tác vụ sinh các sự kiện tự động xử lý hồ sơ (AutoEventGenerator)*
+
 * Là một Listener hoạt động theo chế độ cron job. Được đặt lịch ngầm định một phút kiểm tra một lần tất cả các phiếu xử lý chưa kết thúc.
 * Nếu phiếu xử lý nào có điều kiện thỏa mãn lựa chọn của autoevent thì gửi thông điệp xử lý đên kênh có id "opencps/backoffice/engine/destination"
 * Các điều kiện kiểm tra gồm: thời gian xử lý, tag của hồ sơ, hồ sơ đã có các phiếu thanh toán hợp lệ 
 
+####Mô đun hỗ trợ trao đổi hồ sơ với hệ thống ngoài qua giao thức truyền thông (org.opencps.backend.exc)
 
-####Tác vụ gửi thông điệp đồng bộ hồ sơ phía frontoffice (MsgOutFrontOffice)
+*Tác vụ gửi thông điệp đồng bộ hồ sơ phía frontoffice (MsgOutFrontOffice)*
+
 * Là một Listener để nghe kênh có id "opencps/frontoffice/out/destination"
 
-####Tác vụ nhận thông điệp đồng bộ hồ sơ phía backoffice (MsgInBackOffice)
+*Tác vụ nhận thông điệp đồng bộ hồ sơ phía backoffice (MsgInBackOffice)*
 
-####Tác vụ gửi thông điệp đồng bộ hồ sơ phía backoffice (MsgOutBackOffice)
+*Tác vụ gửi thông điệp đồng bộ hồ sơ phía backoffice (MsgOutBackOffice)*
+
 * Là một Listener để nghe kênh có id "opencps/backoffice/out/destination"
 
-####Tác vụ nhận thông điệp đồng bộ hồ sơ phía frontoffice (MsgInFrontOffice)
+*Tác vụ nhận thông điệp đồng bộ hồ sơ phía frontoffice (MsgInFrontOffice)*
+
+####Mô đun chứa các tiện ích xử lý dữ liệu (org.opencps.backend.util)
+
+*Tiện ích sinh mã số hồ sơ theo mẫu (DossierNoGenerator)*
+
+*Tiện ích sinh ngày hẹn trả theo mẫu (BookingDateGenerator)* 

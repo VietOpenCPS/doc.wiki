@@ -26,7 +26,7 @@
 * [[Mô tả SRS|Phân tích quản lý quy trình xử lý hồ sơ]] 
 * [[Mô tả SDD|Thiết kế quản lý quy trình xử hồ sơ]] 
 
-####Mô đun backend xử lý ngầm - backendmgt
+####Mô đun backend xử lý ngầm - backend
 * [[Mô tả URS|Mô đun backend xử lý ngầm]]
 * [[Mô tả SRS|Phân tích backend xử lý ngầm]] 
 * [[Mô tả SDD|Thiết kế backend xử lý ngầm]] 

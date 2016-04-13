@@ -24,7 +24,7 @@ Frontoffice có trách nhiệm cập nhật log đối với hồ sơ. Backoffic
 
 ####Mô đun engine xử lý hồ sơ theo quy trình thủ tục (org.opencps.backend.engine)
 
-* Tác vụ xử lý chuyển dịch trạng thái phía backoffice (BackOfficeProcessEngine)*
+*Tác vụ xử lý chuyển dịch trạng thái phía backoffice (BackOfficeProcessEngine)*
 
 * Là một Listener để nghe kênh có id "opencps/backoffice/engine/destination"
 * Nhận và xử lý các thông điệp liên quan đến một event được kích hoạt. Nguồn nhận event sẽ từ UI của backoffice, backend của frontoffice và mô đun sinh sự kiện tự * Tạo phiếu xử lý cho các hồ sơ mới hoặc hồ sơ riêng được tạo ra

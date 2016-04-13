@@ -1,3 +1,8 @@
+**13/04/2016**
+
+Buổi họp thứ 5 của nhóm hạ tầng + bảo mật. Chủ đề tiếp tục trao đổi đến DB cluster và xây dựng hệ thống Demo.
+... [Chi tiết nội dung buổi họp](https://github.com/VietOpenCPS/doc/wiki/Họp-nhóm-hạ-tầng-bảo-mật-ngày-13-04-2016)
+
 **11/04/2016**
 
 Thành phần tham gia:

@@ -66,3 +66,7 @@ Frontoffice có trách nhiệm cập nhật log đối với hồ sơ. Backoffic
 *Tiện ích sinh mã số hồ sơ theo mẫu (DossierNoGenerator)*
 
 *Tiện ích sinh ngày hẹn trả theo mẫu (BookingDateGenerator)* 
+
+*Tiện ích sinh mẫu in dạng báo cáo dựa trên thiết kế jasper (JasperReportExporter)*
+
+*Tiện ích hỗ trợ điền dữ liệu tự động cho form động của hồ sơ (AutoFillFormData)*

@@ -41,6 +41,6 @@
 * Đề xuất tạo thêm nhóm thứ 2 để nghiên cứu về cluster trong file system  
 
 **Công việc tiếp theo:**  
-* Giải quyết vấn đề về file lưu bên ngoài DB  
+* Giải quyết vấn đề về file lưu bên ngoài DB => Dùng các công nghệ Cluster filesystem/Storage như Cept, Swift ... (Chưa có người lead)  
 * Load balancing: Nghiên cứu về Docker Consul → Tan.NV  
 * Xây dựng hệ thống Database cluster Demo: Mr.Nghĩa, Mr.Thảo  

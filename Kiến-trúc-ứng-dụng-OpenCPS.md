@@ -1,3 +1,4 @@
+![ảnh3](https://github.com/vuminhcuong/doc/blob/master/URS/kien%20truc%20cong%20nghe%201.jpg)
 ####Kiến trúc thành phần
 OpenCPS được phát triển trên nền tảng Liferay. Cấu trúc ứng dụng bao gồm backend và frontend
 * **Backend**: bao gồm các thành phần

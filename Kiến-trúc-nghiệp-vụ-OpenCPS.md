@@ -1,6 +1,9 @@
 KIẾN TRÚC NGHIỆP VỤ 
 
 **OpenCPS giải quyết các miền nghiệp vụ chính sau:**
+
+![ảnh](https://github.com/vuminhcuong/doc/blob/master/URS/openCPS%20giai%20quyet.jpg)
+
 - Quản lý tài khoản công dân, doanh nghiệp, tổ chức và cán bộ
 - Quản lý và công bố thủ tục hành chính (DVC mức độ 2)
 - Một cửa điện tử và Một cửa điện tử liên thông (Người làm thủ tục nộp hồ sơ trực tiếp tại Cơ quan quản lý nhà nước)

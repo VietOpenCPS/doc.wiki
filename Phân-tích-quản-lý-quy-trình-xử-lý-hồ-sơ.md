@@ -1,4 +1,4 @@
-####Các entity dữ liệu
+####Các  entity dữ liệu
 
 Entity - serviceprocess quản lý các quy trình giải quyết thủ tục hành chính
 * processNo: Số hiệu quy trình

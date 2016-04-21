@@ -10,8 +10,11 @@
   * Doanh nghiệp khai báo nộp hồ sơ trên mạng, xem nội dung hồ sơ, trạng thái xử lý
   * Cán bộ tiếp nhận xử lý và trả kết quả
 
-_Nhấn [vào đây](https://docs.google.com/spreadsheets/d/1iRGnWPa-nLg8fNMtJ8los62SZFhIEKXkpozSYLoqVdA/edit#gid=1926786251) xem các chức năng được release bản ver 0.1_
 
-_Nhấn [vào đây](https://docs.google.com/spreadsheets/d/1qlxiVK8fmfnOp8ya7O6YyKsiwzhtObwmX0Yadi4pv7A/edit?usp=sharing) để cập nhật kế hoạch chi tiết trên google docs_ 
+**Kế hoạch release**  
 
-_Nhấn [vào đây](https://docs.google.com/spreadsheets/d/1FXhEMzoBsL05JAOgzBmeaO51TpXe5RwVzSsAb3_dL24/edit#gid=537949632) cập nhật kế hoạch release tiếp theo_
+Nhấn [vào đây](https://docs.google.com/spreadsheets/d/1iRGnWPa-nLg8fNMtJ8los62SZFhIEKXkpozSYLoqVdA/edit#gid=1926786251) xem các chức năng được release bản ver 0.1
+
+Nhấn [vào đây](https://docs.google.com/spreadsheets/d/1qlxiVK8fmfnOp8ya7O6YyKsiwzhtObwmX0Yadi4pv7A/edit?usp=sharing) để cập nhật kế hoạch chi tiết trên google docs
+
+Nhấn [vào đây](https://docs.google.com/spreadsheets/d/1FXhEMzoBsL05JAOgzBmeaO51TpXe5RwVzSsAb3_dL24/edit#gid=537949632) cập nhật kế hoạch release tiếp theo

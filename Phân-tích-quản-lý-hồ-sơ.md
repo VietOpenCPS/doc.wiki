@@ -126,6 +126,7 @@ Entity dossierfile quản lý các giấy tờ trong một hồ sơ
 * groupFileId: Tham chiếu nhóm giấy tờ trong hồ sơ
 * ownerUserId: Tham chiếu người sở hữu hồ sơ (kho cá nhân)
 * ownerOrganizationId: Tham chiếu tổ chức/doanh nghiệp sở hữu hồ sơ (kho tổ chức)
+* govAgencyOrganizationId: Mã Id của cơ quan thực hiện thủ tục
 * displayName: Tên hiển thị kèm theo (áp dụng cho giấy tờ khác)
 * formData: Dữ liệu form online (chỉ áp dụng giấy tờ loại đơn)
 * fileEntryId: attach file lưu trong CSDL (áp dụng cho giấy đơn và giấy khác)

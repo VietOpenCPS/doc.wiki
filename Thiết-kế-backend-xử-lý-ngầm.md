@@ -34,4 +34,11 @@ Cấu trúc message gửi đến kênh opencps/backoffice/out/destination
 * Trường "fileGroupId": chứa thông tin resubmit cho phần hồ sơ riêng nào (ngầm định = 0 là cho hồ sơ chính)
 
 Trình tự xử lý trong opencps.listener.SyncFromBackOffice
-* Trường 
+* Trường dossierId: hồ sơ được xử lý
+* Trường fileGroupId: xử lý cho thành phần hồ sơ riêng 
+* Trường dossierStatus: trạng thái mới của hồ sơ => null nếu ko có cập nhật trạng thái mới
+* Trường actionInfo: hành động thay đổi trạng thái
+* Trường messageInfo: thông điệp gửi kèm theo
+* Trường sendResult: cờ đánh dấu có trả kết quả
+* Trường requestPayment: cờ đánh dấu có yêu cầu thanh toán
+ 

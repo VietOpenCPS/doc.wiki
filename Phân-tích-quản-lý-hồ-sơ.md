@@ -110,10 +110,10 @@ Entity - dossierlog ghi log toàn bộ quá trình xử lý hồ sơ (bao gồm 
 * updateDatetime: Ngày cập nhật thông tin xử lý trạng thái hồ sơ
 * level: Mức độ ghi log 0-normal (màu thường), 1-warning (màu cam), 2-error (màu đỏ)
 
-Entity filegroup quản lý nhóm giấy tờ trong một hồ sơ
+Entity filegroup quản lý nhóm giấy tờ trong một hồ sơ riêng
 * uuid: mã duy nhất của nhóm hồ sơ được dùng trong trao đổi
 * dossierId: Tham chiếu hồ sơ chứa giấy tờ
-* dossierPartId: Tham chiếu thành phần của hồ sơ của nhóm (chỉ áp dụng cho thành phần hồ sơ con)
+* dossierPartId: Tham chiếu thành phần của hồ sơ của nhóm (chỉ áp dụng cho thành phần hồ sơ riêng)
 * displayName: Tên hiển thị nhóm
 * removed: Cờ đánh dấu nhóm hồ sơ bị xóa
 * syncStatus: trạng thái đồng bộ: 0-chưa cần đồng bộ, 1-yêu cầu đồng bộ, 2-đồng bộ thành công, 3-đồng bộ bị lỗi.

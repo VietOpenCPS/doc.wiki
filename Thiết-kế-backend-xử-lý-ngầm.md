@@ -29,11 +29,6 @@ Trình tự xử lý trong opencps.listener.SyncFromFrontOffice
 _Chú ý khi nhấn các nút submit hay resubmit phải kiểm tra trước điều kiện gửi hồ sơ có thỏa mãn hay không. Nếu thỏa mãn thì mới cập nhật trạng thái hồ sơ sang system và gửi thông điệp lên kênh opencps/frontoffice/out/destination_
 
 Cấu trúc message gửi đến kênh opencps/backoffice/out/destination
-* Trường "action": submit - gửi hồ sơ lần đầu, resubmit - gửi hồ sơ bổ sung, pay - gửi thông tin thanh toán, cancel - rút hồ sơ, close - yêu cầu đóng hồ sơ, change - yêu cầu sửa kết quả
-* Trường "dossierId": chứa mã số hồ sơ mục tiêu thực hiện action
-* Trường "fileGroupId": chứa thông tin resubmit cho phần hồ sơ riêng nào (ngầm định = 0 là cho hồ sơ chính)
-
-Trình tự xử lý trong opencps.listener.SyncFromBackOffice
 * Trường dossierId: hồ sơ được xử lý
 * Trường fileGroupId: xử lý cho thành phần hồ sơ riêng 
 * Trường dossierStatus: trạng thái mới của hồ sơ => null nếu ko có cập nhật trạng thái mới
@@ -41,4 +36,7 @@ Trình tự xử lý trong opencps.listener.SyncFromBackOffice
 * Trường messageInfo: thông điệp gửi kèm theo
 * Trường sendResult: cờ đánh dấu có trả kết quả
 * Trường requestPayment: cờ đánh dấu có yêu cầu thanh toán
- 
+
+Trình tự xử lý trong opencps.listener.SyncFromBackOffice
+* 
+*  

@@ -43,9 +43,12 @@ Entity - employee quản lý danh sách cán bộ công tác trong một cơ qua
 * mobile: số di động
 * email: địa chỉ email
 * workingStatus: 0: đang làm việc, 1: thôi làm việc
+* managerRole: cán bộ có vai trò quản lý dữ liệu hệ thống
 * mappingUserId: ánh xạ 1-1 với tài khoản được cấp trong Liferay
 * hasJobPos: quan hệ n-n với vị trí việc làm trong cơ quan
 * mainJobPosId: vị trí công việc đảm nhiệm chính
+
+_Tất cả các user tạo ra mặc định có role "employee". Nếu lựa chon managerRole thì gắn thêm role "manager" cho cán bộ_
 
 ####Portlet - ID 2: Quản lý danh bạ người dùng cán bộ (trang backoffice)
 * Xem/thêm/sửa/xóa cơ quan. Một cơ quan là workingunit có giá trị isEmployer = 1

@@ -14,7 +14,9 @@ I. Thành phần tham dự
 9. Đại diện Công ty TNHH VELATEK – anh Định- họp qua skype
 10. Đại diện Công ty TNHH Việt Nam Đan Mạch (VidaGIS) – anh Thành
 11. Đại diện Công ty Cổ phần phát triển nguồn mở Việt Nam (VINADES) – anh Hùng
+
 II. Nội dung
+
 1. Giới thiệu Cộng đồng OpenCPS
 
 2, Thống nhất một số việc chuẩn bị Lễ ra mắt
@@ -269,3 +271,4 @@ Thảo luận về kiến trúc OpenCPS, cách thức tổ chức dự án và p
 
 **22/02/2016**  
 Khởi động dự án với commit đầu tiên. Thảo luận và hướng dẫn sử dụng công cụ cộng tác phát triển dự án phần mềm trên github. Các thành viên tự nghiên cứu, lập repo cá nhân để làm quen với github. `tuanta` lập trang wiki đặc tả [[nguyên tắc quản lý kho code OpenCPS trên Github]]. `khoahp` lập trang wiki [[hướng dẫn phát triển phần mềm]] cho các thành viên và [[quy tắc viết mã OpenCPS]].  
+

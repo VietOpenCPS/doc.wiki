@@ -73,6 +73,12 @@ Sử dụng các chữ cái để đại diện cho việc sinh mã số:
 
 *Tiện ích sinh ngày hẹn trả theo mẫu (BookingDateGenerator)* 
 
+Xác định ngày hẹn trả +d hh:mm. Trong đó d là số ngày, hh là giờ, mm là phút
+
 *Tiện ích sinh mẫu in dạng báo cáo dựa trên thiết kế jasper (JasperReportExporter)*
 
+Sử dụng datasource là json cho các mẫu report sinh ra
+
 *Tiện ích hỗ trợ điền dữ liệu tự động cho form động của hồ sơ (AutoFillFormData)*
+
+Mẫu dữ liệu là json data. Trong đó thay thế các pattern

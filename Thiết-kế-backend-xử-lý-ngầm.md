@@ -36,15 +36,31 @@ Cấu trúc message gửi đến kênh opencps/backoffice/out/destination
 * Trường messageInfo: thông điệp gửi kèm theo
 * Trường sendResult: cờ đánh dấu có trả kết quả 
 * Trường requestPayment: cờ đánh dấu có yêu cầu thanh toán cần đồng bộ
+* Trường updateDatetime: thời gian được cập nhật trạng thái hồ sơ
+* Trường receptionNo: mã tiếp nhận hồ sơ đã lựa chọn
+* Trường receiveDatetime: ngày tiếp nhận hồ sơ 
+* Trường estimateDatetime: ngày hẹn trả hồ sơ đã lựa chọn
+* Trường finishDatetime: ngày kết thúc hồ sơ 
  
 Trình tự xử lý trong opencps.listener.SyncFromBackOffice
+* Cập nhật các giá trị của hồ sơ gồm receptionNo, estimateDatetime, receiveDatetime, finishDatetime (nếu có giá trị)
 * Đồng bộ trạng thái mới của hồ sơ (theo như yêu cầu), cập nhật log hồ sơ
-* Đối với hồ sơ có serviceMode = 3 (hồ sơ được tạo bởi frontoffice) thì đồng bộ các kết quả và yêu cầu thanh toán có syncStatus = 1 bằng cách cập nhật ownerUserId và ownerOrganizationId
+* Riêng đối với hồ sơ có serviceMode = 3 (hồ sơ được tạo bởi frontoffice) thì đồng bộ các kết quả và yêu cầu thanh toán có syncStatus = 1 bằng cách cập nhật ownerUserId và ownerOrganizationId
 * Gửi kết quả xử lý đồng bộ hồ sơ (trạng thái ok) về kênh opencps/backoffice/engine/callback 
 
 _Chú ý khi khai báo các listener trên kênh opencps/backoffice/out/destination thì phải luôn khai báo SyncFromBackOffice là listener được xử lý đầu tiên (dùng SerialDestination)_
 
 Cấu trúc message gửi đến kênh opencps/backoffice/engine/destination
-* Trường "action": submit - gửi hồ sơ lần đầu, resubmit - gửi hồ sơ bổ sung, pay - gửi thông tin thanh toán, cancel - rút hồ sơ, close - đóng hồ sơ, change - yêu cầu sửa đổi hồ sơ
 * Trường "dossierId": chứa mã số hồ sơ mục tiêu thực hiện action
-* Trường "fileGroupId": chứa thông tin resubmit cho phần hồ sơ riêng nào (ngầm định = 0 là cho hồ sơ 
+* Trường "fileGroupId": chứa thông tin thành phần hồ sơ riêng cần xử lý
+* Trường "event": sự kiện kích hoạt, vd: submit, resubmit,...
+* Trường "processOrderId": phiếu xử lý hồ sơ (nếu có)
+* Trường "processWorkflowId": thao tác được lựa chọn (nếu có)
+* Trường "actionUserId": người thực hiện action
+* Trường "assignToUserId": người được lựa chọn tiếp theo (nếu có)
+* Trường "receptionNo": mã tiếp nhận hồ sơ đã lựa chọn
+* Trường "estimateDatetime": ngày hẹn trả hồ sơ đã lựa chọn
+* Trường "paymentValue": phí thanh toán được yêu cầu
+* Trường "signature": chữ kí điện tử (để dành nghiên cứu sau) 
+
+Trình tự xử lý trong opencps.listener.BackOfficeProcessEngine

@@ -16,8 +16,9 @@ Câu lạc bộ Phần mềm tự do nguồn mở Việt Nam (VFOSSA)
 6. Công ty Cổ phần iWay  
 7. Công ty Cổ phần Công nghệ NCS
 8. Công ty Cổ phần Netnam  
-9. Công ty TNHH Việt Nam Đan Mạch (VidaGIS)
-10. Công ty Cổ phần phát triển nguồn mở Việt Nam (VINADES)
+9. Công ty TNHH VELATEK
+10. Công ty TNHH Việt Nam Đan Mạch (VidaGIS)
+11. Công ty Cổ phần phát triển nguồn mở Việt Nam (VINADES)
 
 **BAN ĐIỀU HÀNH LÂM THỜI**
 

@@ -30,6 +30,7 @@ Trình tự xử lý trong opencps.listener.SyncFromFrontOffice
 _Chú ý khi nhấn các nút submit hay resubmit phải kiểm tra trước điều kiện gửi hồ sơ có thỏa mãn hay không. Nếu thỏa mãn thì mới cập nhật trạng thái hồ sơ sang system và gửi thông điệp lên kênh opencps/frontoffice/out/destination_
 
 Cấu trúc message gửi đến kênh opencps/backoffice/out/destination
+* Trường processOrderId: phiếu được xử lý
 * Trường dossierId: hồ sơ được xử lý
 * Trường fileGroupId: xử lý cho thành phần hồ sơ riêng
 * Trường dossierStatus: trạng thái mới của hồ sơ => null nếu ko có cập nhật trạng thái mới
@@ -75,6 +76,15 @@ Trình tự xử lý trong opencps.listener.BackOfficeProcessEngine
 * Nếu tạo phiếu xử lý phụ mới, thì gửi thông báo cập nhật trạng thái cho phần hồ sơ chính qua kênh opencps/backoffice/out/destination (giữ nguyên trạng thái hồ sơ hiện tại nhưng có thông báo mới)
 * Cập nhật trạng thái phiếu xử lý là system
 * Cập nhật các thông tin của phiếu xử lý theo quy trình gồm: processStepId, actionUserId, actionDatetime, actionNote, assignToUserId
-* Thực hiện kí điện tử hồ sơ, tạo mới
+* Thực hiện kí điện tử hồ sơ, tạo phiếu thanh toán, đánh dấu hồ sơ cần trả về theo cấu hình của workflow
+* Gửi yêu cầu update trạng thái của hồ sơ tương ứng phiếu xử lý tới opencps/backoffice/out/destination. Cập nhật receiveDatetime nếu hồ sơ chính được cấp mã số tiếp nhận, cập nhật finishDatetime lần đầu nếu hồ sơ chính có trả kết quả hoặc chuyển sang một trong các trạng thái: canceled, done, archived.    
 
+Cấu trúc message gửi đến kênh opencps/backoffice/engine/callback
+* Trường "processOrderId": phiếu xử lý hồ sơ
+* Trường "syncStatus": kết quả đồng bộ hồ sơ, ok hoặc error
+
+Trình tự xử lý trong opencps.listener.BackOfficeProcessCallback
+* Cập nhật trạng thái của phiếu xử lý theo kết quả đồng bộ. Nếu ok thì chuyển trạng thái đúng trạng thái theo bước xử lý. Nếu là bước kết thúc thì trạng thái là "closed". Nếu kết quả error thì chuyển trạng thái phiếu xử lý là error.
+
+_Khi phiếu xử lý có trạng thái error (do không đồng bộ được dữ liệu) thì người quản trị phải có trách nhiệm thực hiện khôi phục lỗi bằng công cụ chuyên dụng_
    

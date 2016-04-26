@@ -19,7 +19,8 @@ Cấu trúc message gửi đến kênh opencps/frontoffice/out/destination
 
 Trình tự xử lý trong opencps.listener.SyncFromFrontOffice
 * Kiểm tra serviceMode của hồ sơ, chỉ xử lý khi có giá trị là 3; nếu không thì bỏ qua
-* Nếu là submit cho hồ sơ chưa gửi, kiểm tra govAgencyOrganizationId = 0, nếu khác null chuyển trạng thái hồ sơ sang error và ghi log (khi hồ sơ được tạo mới bởi cá nhân, tổ chức thì thiết lập govAgencyOrganizationId = 0)
+* Kiểm tra trạng thái (lấy theo dossierId, fileGroupId) cho phép hồ sơ để thực hiện action. Nếu ko phù hợp thì bỏ qua, ví dụ chỉ submit khi ở trạng thái new, resubmit khi ở trạng thái wait,...
+* Chuyển trạng thái hồ sơ thành system;
 * Trường hợp submit lần đầu, thiết lập govAgencyOrganizationId với giá trị tổ chức tương ứng lấy qua serviceConfigId. Kiểm tra tất cả các filegroup và dossierfile (không bị xóa) thuộc hồ sơ để thiết lập govAgencyOrganizationId cơ quan thực hiện thủ tục và đặt cờ syncStatus = 2 đánh dấu việc đồng bộ thành công.
 * Sau khi cập nhật trạng thái thành công hồ sơ cho submit lần đầu, gửi một msg tới kênh opencps/backoffice/engine/destination để kích hoạt quy trình với action: submit và mã hồ sơ tương ứng.
 * Trường hợp resubmit (govAgencyOrganizationId <> 0), kiểm tra các dossierfile nằm trong filegroup tương ứng (nếu có) để cập nhật govAgencyOrganizationId + syncStatus = 2.
@@ -57,6 +58,7 @@ Cấu trúc message gửi đến kênh opencps/backoffice/engine/destination
 * Trường "processOrderId": phiếu xử lý hồ sơ (nếu có)
 * Trường "processWorkflowId": thao tác được lựa chọn (nếu có)
 * Trường "actionUserId": người thực hiện action
+* Trường "actionNote": thông tin xử lý
 * Trường "assignToUserId": người được lựa chọn tiếp theo (nếu có)
 * Trường "receptionNo": mã tiếp nhận hồ sơ đã lựa chọn
 * Trường "estimateDatetime": ngày hẹn trả hồ sơ đã lựa chọn
@@ -64,3 +66,15 @@ Cấu trúc message gửi đến kênh opencps/backoffice/engine/destination
 * Trường "signature": chữ kí điện tử (để dành nghiên cứu sau) 
 
 Trình tự xử lý trong opencps.listener.BackOfficeProcessEngine
+* Nếu processOrderId ko xác định thì tìm phiếu xử lý dựa trên dossierId, fileGroupId;
+* Kiểm tra trạng thái hiện tại của phiếu xử lý, nếu là trạng thái system thì kết thúc không xử lý nữa
+* Xác định bước hiện tại trên cơ sở processOrderId, nếu ko có phiếu thì bước hiện tại = 0  
+* Nếu processWorkflowId ko xác định thì tìm flow theo bước hiện tại với event đưa ra thuộc process gắn với hồ sơ
+* Nếu ko có processWorkflowId tương ứng và căn cứ vào các event khác nhau gửi thông điệp thông báo lỗi về hệ thống frontoffice thông qua kênh opencps/backoffice/out/destination (giữ nguyên trạng thái hồ sơ hiện tại nhưng có thông báo mới)
+* Căn cứ processWorkflowId thực hiện, tạo phiếu xử lý chính trong trường hợp bước trước đó là 0, hoặc phiếu xử lý phụ nếu bước trước là áp dụng cho hồ sơ chính còn bước sau là áp dụng cho thành phần hồ sơ riêng.
+* Nếu tạo phiếu xử lý phụ mới, thì gửi thông báo cập nhật trạng thái cho phần hồ sơ chính qua kênh opencps/backoffice/out/destination (giữ nguyên trạng thái hồ sơ hiện tại nhưng có thông báo mới)
+* Cập nhật trạng thái phiếu xử lý là system
+* Cập nhật các thông tin của phiếu xử lý theo quy trình gồm: processStepId, actionUserId, actionDatetime, actionNote, assignToUserId
+* Thực hiện kí điện tử hồ sơ, tạo mới
+
+   

@@ -18,6 +18,8 @@ Entity - Citizen quản lý danh sách công dân làm thủ tục
 
 Quy trình kích hoạt, thay đổi mật khẩu tài khoản cá nhân dùng theo chuẩn quản lý tài khoản của Liferay. Tất cả tài khoản công dân phải được xác nhận bởi người quản trị trước khi được kích hoạt sử dụng.
 
+_Tất cả người dùng công dân được tạo ra phải gắn ngầm định với role "citizen"_
+
 Entity - Business quản lý thông tin các tổ chức/doanh nghiệp
 * uuid: số định danh duy nhất dùng để xác nhận qua email
 * name: Tên tổ chức/doanh nghiệp 
@@ -52,6 +54,8 @@ Entity - businessAccount quản lý các tài khoản phụ cấp cho nhân viê
 * accountStatus: 0: registered; 1: confirmed; 2: locked
 
 Quy trình kích hoạt, thay đổi mật khẩu tài khoản tổ chức dùng theo chuẩn quản lý tài khoản của Liferay. Tài khoản phụ được kích hoạt tự động mà không cần xác thực của người quản trị.
+
+_Tất cả tài khoản người dùng tổ chức tạo ra phải gắn ngầm định với role "business"_
 
 Download toàn bộ màn hình giao diện các portlet [tại đây](https://github.com/VietOpenCPS/doc/tree/master/SRS/accountmgt)
 

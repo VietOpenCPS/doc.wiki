@@ -65,6 +65,12 @@ Frontoffice có trách nhiệm cập nhật log đối với hồ sơ. Backoffic
 
 *Tiện ích sinh mã số hồ sơ theo mẫu (DossierNoGenerator)*
 
+Sử dụng các chữ cái để đại diện cho việc sinh mã số:
+  - YYYY: năm tiếp nhận hồ sơ
+  - MM: tháng tiếp nhận hồ sơ
+  - DD: ngày tiếp nhận hồ sơ
+  - NNNNN: số serial hồ sơ được sinh ra (chú ý có độ dài chuỗi số tự sinh). Số serial được cấu hình để lưu trữ. 
+
 *Tiện ích sinh ngày hẹn trả theo mẫu (BookingDateGenerator)* 
 
 *Tiện ích sinh mẫu in dạng báo cáo dựa trên thiết kế jasper (JasperReportExporter)*

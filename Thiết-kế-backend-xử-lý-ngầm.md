@@ -33,7 +33,7 @@ Cấu trúc message gửi đến kênh opencps/backoffice/out/destination
 * Trường processOrderId: phiếu được xử lý
 * Trường dossierId: hồ sơ được xử lý
 * Trường fileGroupId: xử lý cho thành phần hồ sơ riêng
-* Trường dossierStatus: trạng thái mới của hồ sơ => null nếu ko có cập nhật trạng thái mới
+* Trường dossierStatus: trạng thái mới của hồ sơ
 * Trường actionInfo: hành động thay đổi trạng thái
 * Trường messageInfo: thông điệp gửi kèm theo
 * Trường sendResult: cờ đánh dấu có trả kết quả 
@@ -77,7 +77,7 @@ Trình tự xử lý trong opencps.listener.BackOfficeProcessEngine
 * Cập nhật trạng thái phiếu xử lý là system
 * Cập nhật các thông tin của phiếu xử lý theo quy trình gồm: processStepId, actionUserId, actionDatetime, actionNote, assignToUserId
 * Thực hiện kí điện tử hồ sơ, tạo phiếu thanh toán, đánh dấu hồ sơ cần trả về theo cấu hình của workflow
-* Gửi yêu cầu update trạng thái của hồ sơ tương ứng phiếu xử lý tới opencps/backoffice/out/destination. Cập nhật receiveDatetime nếu hồ sơ chính được cấp mã số tiếp nhận, cập nhật finishDatetime lần đầu nếu hồ sơ chính có trả kết quả hoặc chuyển sang một trong các trạng thái: canceled, done, archived.    
+* Gửi yêu cầu update trạng thái của hồ sơ tương ứng phiếu xử lý tới opencps/backoffice/out/destination. Cập nhật receiveDatetime nếu hồ sơ chính được cấp mã số tiếp nhận, cập nhật finishDatetime lần đầu nếu hồ sơ chính có trả kết quả hoặc chuyển sang một trong các trạng thái: canceled, done, archived. actionInfo được lấy theo actionName, messageInfo được lấy giá trị là actionNote. 
 
 Cấu trúc message gửi đến kênh opencps/backoffice/engine/callback
 * Trường "processOrderId": phiếu xử lý hồ sơ

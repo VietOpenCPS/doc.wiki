@@ -1,3 +1,22 @@
+**27/04/2016**
+
+**Họp nhóm giải pháp**
+
+Thành phần tham gia:
+
+* FDS: 
+ - Anh Vũ Minh Cương
+* VidaGIS:
+ - Anh Tạ Duy Mạnh
+ - Anh Nguyễn Hồng Phương
+
+Nội dung cuộc họp:
+
+ - Thảo luận về việc chuẩn bị dữ liệu test OpenCPS (Master Data)
+ - Thống nhất lịch họp nhóm Giải pháp - Cộng đồng OpenCPS
+
+ [Chi tiết nội dung buổi họp]( https://github.com/vuminhcuong/doc/blob/master/Meetups/20160427/OpenCPS_MOM_27042016.odt )
+
 
 **20/04/2016**
 

@@ -1,5 +1,6 @@
 Tạo form động bằng alpacajs: http://www.alpacajs.org/  
-Dữ liệu form được lưu theo định dạng của json
+Dữ liệu form được lưu theo định dạng của json.
+[Vào đây](http://www.bmsoft.de/sites/default/files/downloads/zeiterfassung/alpaca/index.html) để tìm hiểu và sử dụng các cộng cụ làm việc với alpacajs
 
 ####Các entity dữ liệu
 

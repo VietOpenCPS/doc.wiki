@@ -66,10 +66,10 @@ Frontoffice có trách nhiệm cập nhật log đối với hồ sơ. Backoffic
 *Tiện ích sinh mã số hồ sơ theo mẫu (DossierNoGenerator)*
 
 Sử dụng các chữ cái để đại diện cho việc sinh mã số:
-  - YYYY: năm tiếp nhận hồ sơ
-  - MM: tháng tiếp nhận hồ sơ
-  - DD: ngày tiếp nhận hồ sơ
-  - NNNNN: số serial hồ sơ được sinh ra (chú ý có độ dài chuỗi số tự sinh). Số serial được cấu hình để lưu trữ. 
+  - {YYYY} hoặc {YY}: năm tiếp nhận hồ sơ
+  - {MM}: tháng tiếp nhận hồ sơ
+  - {DD}: ngày tiếp nhận hồ sơ
+  - {NNNNN}: số serial hồ sơ được sinh ra (chú ý số kí tự N thể hiện độ dài chuỗi số tự sinh). Phải có tối thiểu 2 kí tự trong chuỗi số serial. Nếu số serial được reset lại theo ngày, tháng, năm thì thêm đuôi chữ như sau {NNNNN-D}, {NNNNN-M}, {NNNNN-Y}
 
 *Tiện ích sinh ngày hẹn trả theo mẫu (BookingDateGenerator)* 
 

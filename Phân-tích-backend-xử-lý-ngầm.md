@@ -73,12 +73,31 @@ Sử dụng các chữ cái để đại diện cho việc sinh mã số:
 
 *Tiện ích sinh ngày hẹn trả theo mẫu (BookingDateGenerator)* 
 
-Xác định ngày hẹn trả +d hh:mm. Trong đó d là số ngày, hh là giờ, mm là phút
+- Xác định ngày hẹn trả +d hh:mm. Trong đó d là số ngày, hh là giờ, mm là phút
 
 *Tiện ích sinh mẫu in dạng báo cáo dựa trên thiết kế jasper (JasperReportExporter)*
 
-Sử dụng datasource là json cho các mẫu report sinh ra
+- Sử dụng datasource là json cho các mẫu report sinh ra. Lược đồ dữ liệu được định nghĩa bởi alpaca.
 
 *Tiện ích hỗ trợ điền dữ liệu tự động cho form động của hồ sơ (AutoFillFormData)*
 
-Mẫu dữ liệu là json data. Trong đó thay thế các pattern
+Mẫu dữ liệu là json data. Trong đó thay thế các chuỗi dữ liệu bằng các mẫu sau đây:
+- Giá trị trắng: là một chuỗi null ""
+- Giá trị ngầm định theo mong muốn
+- Giá trị tĩnh theo hồ sơ với tên biến bắt đầu bằng dấu _
+   * _subjectName: tên cá nhân, tổ chức làm thủ tục hành chính
+   * _subjectId: mã cá nhân, tổ chức 
+   * _address: địa chỉ liên lạc
+   * _cityCode: mã thành phố
+   * _cityName: tên thành phố
+   * _districtCode: mã quận
+   * _districtName: tên quận
+   * _wardCode: mã phường
+   * _wardName: tên phường
+   * _contactName: tên người liên lạc
+   * _contactTelNo: số điện thoại liên lạc
+   * _contactEmail: địa chỉ email
+- Lấy theo giá trị đã có trong hồ sơ từ một giấy tờ khác. Cú pháp để thể hiện như sau: #variable@paper
+   * variable: tên biến trong hồ sơ
+   * paper: số hiệu giấy tờ
+ 

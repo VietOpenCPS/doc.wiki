@@ -30,3 +30,15 @@
 * [[Mô tả URS|Mô đun backend xử lý ngầm]]
 * [[Mô tả SRS|Phân tích backend xử lý ngầm]] 
 * [[Mô tả SDD|Thiết kế backend xử lý ngầm]] 
+
+####Mô đun quản lý thanh toán & hóa đơn điện tử
+
+####Mô đun chữ kí số điện tử
+
+####Tích hợp quản lý file kích thước lớn
+
+####Mô đun tiếp nhận và trả hồ sơ bộ phận một cửa
+
+####
+
+

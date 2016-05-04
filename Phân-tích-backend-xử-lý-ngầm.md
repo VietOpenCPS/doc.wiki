@@ -100,4 +100,6 @@ Mẫu dữ liệu là json data. Trong đó thay thế các chuỗi dữ liệu 
 - Lấy theo giá trị đã có trong hồ sơ từ một giấy tờ khác. Cú pháp để thể hiện như sau: #variable@paper
    * variable: tên biến object trong json. Một biến có thể 
    * paper: số hiệu của giấy tờ chứa dữ liệu để copy. Chú ý cùng một số hiệu paper có thể có nhiều giấy khác nhau trong CSDL. Chỉ sử dụng các paper trong context và thứ tự ưu tiên như sau: nằm trong cùng hồ sơ riêng, nằm trong cùng hồ sơ chính, nằm ở hồ sơ khác của cùng tác giả và có thời gian mới nhất (chỉ áp dụng đối với loại giấy tờ input)
+- Giá trị được lấy từ một nguồn chia sẻ thông tin (dùng url template). Cú pháp bắt đầu bằng http:// hay https://
+   * Trước khi gửi câu url đi, thay thế các biến $variable$ bằng giá trị có trong biến
  

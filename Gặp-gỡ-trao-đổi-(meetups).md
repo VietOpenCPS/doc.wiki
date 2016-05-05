@@ -1,3 +1,7 @@
+**05/05/2016**
+Cộng đồng OpenCPS tổ chức Hội thảo Hợp tác xây dựng dịch vụ công trực tuyến.
+[Các bài trình bày trong hội thảo] (https://github.com/VietOpenCPS/doc/tree/master/Meetups/20160505_ra%20mat%20OpenCPS)
+
 **28/04/2016**
 
 Buổi họp thứ 7 của nhóm hạ tầng + bảo mật. Chủ đề tiếp tục trao đổi đến Docker cluster để áp dụng cho bài toán Database Cluster, trao đổi, giao lưu các vấn đề về bảo mật với công ty thành viên mới Velatex .

@@ -32,13 +32,20 @@
 * [[Mô tả SDD|Thiết kế backend xử lý ngầm]] 
 
 ####Mô đun quản lý thanh toán & hóa đơn điện tử
+* [[Mô tả URS|Mô đun quản lý thanh toán và hóa đơn điện tử]]
+* [[Mô tả SRS|Phân tích quản lý thanh toán và hóa đơn điện tử]]
+* [[Mô tả SDD|Thiết kế quản lý thanh toán và hóa đơn điện tử]]
 
-####Mô đun chữ kí số điện tử
-
-####Tích hợp quản lý file kích thước lớn
+####Mô đun chứng thực chữ kí số điện tử
+* [[Mô tả URS|Mô đun chứng thực chữ kí điện tử]]
+* [[Mô tả SRS|Phân tích chứng thực chữ kí điện tử]]
+* [[Mô tả SDD|Thiết kế chứng thực chữ kí điện tử]]
 
 ####Mô đun tiếp nhận và trả hồ sơ bộ phận một cửa
+* [[Mô tả URS|Mô đun một cửa điện tử]]
+* [[Mô tả SRS|Phân tích một cửa điện tử]]
+* [[Mô tả SDD|Thiết kế một cửa điện tử]]
 
-####
+####Tích hợp quản lý file kích thước lớn
 
 

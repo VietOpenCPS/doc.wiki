@@ -42,7 +42,7 @@ Entity - processworkflow định nghĩa thao tác xử lý tại các bước tr
 * assignUser: Cờ đánh dấu bước này phải có phân công cụ thể người xử lý cho bước tiếp theo. 
 * actionUserId: Người được lựa chọn xử lý ngầm định
 * requestPayment: Cờ đánh dấy phát sinh yêu cầu thanh toán
-* paymentFee: Số phí phải thanh toán, = 0 thì số phí phải được nhập bởi người dùng
+* paymentFee: Chuỗi pattern tính phí phải trả: có thể được chia thành các phí net, ship, tax. Có thể đặt công thức tính phí ở đây theo các giá trị có trên hồ sơ (kiểu công thức bảng tính excel)
 * generateReceptionNo: Cờ đánh dấu tạo số tiếp nhận hồ sơ
 * receptionNoPattern: Chuỗi mẫu tạo mã số tiếp nhận, nếu trắng thì lấy theo một mẫu tạo mã số ngầm định chung
 * generateDeadline: Cờ đánh dấu tạo ngày hẹn trả hồ sơ

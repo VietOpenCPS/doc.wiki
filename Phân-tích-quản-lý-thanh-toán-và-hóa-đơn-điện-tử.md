@@ -7,7 +7,7 @@ Entity - paymentfile quản lý các thông tin thanh toán
 * ownerUserId: Tham chiếu người sở hữu hồ sơ (kho cá nhân)
 * ownerOrganizationId: Tham chiếu tổ chức/doanh nghiệp sở hữu hồ sơ (kho tổ chức)
 * govAgencyOrganizationId: Mã Id của cơ quan thực hiện thủ tục
-* paymentStatus: 0 - requested; 1 - confirmed; 2 - approved
+* paymentStatus: 0 - on processing; 1 - requested; 1 - confirmed; 2 - approved
 * requestDatetime: ngày giờ lập yêu cầu
 * requestNote: nội dung yêu cầu thanh toán
 * amount: tổng số tiền thanh toán
@@ -21,3 +21,12 @@ Entity - paymentfile quản lý các thông tin thanh toán
 * accountUserId: người xác nhận thanh toán (null nếu xác nhận tự động bởi hệ thống)
 
 Entity - hóa đơn điện tử 
+
+
+####Portlet ID 20 - Quản lý thanh toán cho cá nhân và tổ chức
+
+* Xem danh sách các yêu cầu thanh toán và trạng thái thanh toán
+* Thực hiện thanh toán qua keypay
+* Khẳng định thông tin thanh toán bằng chuyển khoản
+
+

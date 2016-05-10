@@ -13,12 +13,15 @@ Entity - paymentfile quản lý các thông tin thanh toán
 * amount: tổng số tiền thanh toán
 * keypayUrl: địa chỉ trả qua keypay (null nếu không có)
 * bankInfo: thông tin trả qua chuyển khoản (null nếu không có)
-* cashInfo: thông tin hướng dẫn trả tiền bằng tiền mặt (null nếu không có)
+* cashInfo: thông tin hướng dẫn trả tiền bằng tiền mặt hoặc hình thức khác (null nếu không có)
 * confirmDatetime: ngày giờ được phản hồi (từ cổng dịch vụ)
-* keypayResponse: thông tin được trả về thành công bởi keypay
-* bankTransfer: thông tin đã được chuyển khoản
+* confirmNote: thông tin báo nộp đã được thực hiện (đã thanh toán trực tuyến, đã thanh toán chuyển khoản ngày ....)
+* confirmFileEntryId: file chứa thông tin chứng từ nộp (quét hoặc file text chứa thông tin trả về bởi keypay 
 * approveDatetime: ngày giờ xác nhận thanh toán
 * accountUserId: người xác nhận thanh toán (null nếu xác nhận tự động bởi hệ thống)
+* approveNote: thông tin xác nhận nộp thanh toán
+
+Entity - paymentconfig cấu hình thanh toán cho dịch vụ công
 
 Entity - hóa đơn điện tử 
 
@@ -28,5 +31,3 @@ Entity - hóa đơn điện tử
 * Xem danh sách các yêu cầu thanh toán và trạng thái thanh toán
 * Thực hiện thanh toán qua keypay
 * Khẳng định thông tin thanh toán bằng chuyển khoản
-
-

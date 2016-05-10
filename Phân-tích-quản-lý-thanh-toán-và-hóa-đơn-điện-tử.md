@@ -9,13 +9,15 @@ Entity - paymentfile quản lý các thông tin thanh toán
 * govAgencyOrganizationId: Mã Id của cơ quan thực hiện thủ tục
 * paymentStatus: 0 - requested; 1 - confirmed; 2 - approved
 * requestDatetime: ngày giờ lập yêu cầu
-* requestNote:d địa chỉ trả qua keypay (null nếu không có)
+* requestNote: nội dung yêu cầu thanh toán
+* amount: tổng số tiền thanh toán
+* keypayUrl: địa chỉ trả qua keypay (null nếu không có)
 * bankInfo: thông tin trả qua chuyển khoản (null nếu không có)
 * cashInfo: thông tin hướng dẫn trả tiền bằng tiền mặt (null nếu không có)
 * confirmDatetime: ngày giờ được phản hồi (từ cổng dịch vụ)
 * keypayResponse: thông tin được trả về thành công bởi keypay
 * bankTransfer: thông tin đã được chuyển khoản
-* approveDatetime: ngày giờ xác nhận thanht toán
-
+* approveDatetime: ngày giờ xác nhận thanh toán
+* accountUserId: người xác nhận thanh toán (null nếu xác nhận tự động bởi hệ thống)
 
 Entity - hóa đơn điện tử 

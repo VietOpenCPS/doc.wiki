@@ -30,4 +30,14 @@ Entity - hóa đơn điện tử
 
 * Xem danh sách các yêu cầu thanh toán và trạng thái thanh toán
 * Thực hiện thanh toán qua keypay
-* Khẳng định thông tin thanh toán bằng chuyển khoản
+* Báo nộp thanh toán bằng chuyển khoản
+
+
+####Portlet ID 21 - Quản lý thu phí cho cán bộ
+
+* Xem danh sách các yêu cầu thanh toán cần thu phí
+* Xác nhận các yêu cầu thanh toán đã báo nộp và xuất hóa đơn (tự in/điện tử)
+* Thực hiện thu phí bằng tiền mặt
+* Quản lý hóa đơn tự in/điện tử
+
+

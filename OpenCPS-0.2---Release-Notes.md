@@ -90,3 +90,9 @@
 
 # Demo
 * http://qa.opencps.vn/
+
+# Download
+* https://github.com/VietOpenCPS/opencps/releases/tag/0.2
+
+# Report bugs
+* https://github.com/VietOpenCPS/opencps/issues

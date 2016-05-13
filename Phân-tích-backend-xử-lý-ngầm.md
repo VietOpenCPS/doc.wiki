@@ -75,9 +75,23 @@ Sử dụng các chữ cái để đại diện cho việc sinh mã số:
 
 - Xác định ngày hẹn trả +d hh:mm. Trong đó d là số ngày, hh là giờ, mm là phút
 
-*Tiện ích sinh mẫu in dạng báo cáo dựa trên thiết kế jasper (JasperReportExporter)*
+*Tiện ích sinh phiếu yêu cầu thanh toán (PaymentRequestGenerator)* 
 
-- Sử dụng datasource là json cho các mẫu report sinh ra. Lược đồ dữ liệu được định nghĩa bởi alpaca.
+Mẫu pattern cho nội dung yêu cầu thanh toán tại một bước trong quy trình được đặt theo cú pháp phân cách nhau bởi dấu trắng [bank] [cash] [keypay] [net=] [ship=] [tax=] [$msg1$] [$msg2$] ...
+- bank: trả bằng hình thức chuyển khoản
+- keypay: trả qua cổng trực tuyến keypay
+- cash: trả bằng tiền mặt
+- net= công thức tính tiền phí hàng hóa, bắt buộc phải có
+- ship= tiền vận chuyển hàng hóa, ngầm định giá trị = 0
+- tax= tiền thuế dịch vụ
+- $msg1$ thông điệp thứ 1 đặt trong cặp dấu $
+- $msg2$ thông điệp thứ 2 đặt trong cặp dấu $
+
+Phải có ít nhất một trong ba hình thức thanh toán. Nếu không có hình thức nào thì ngầm định lấy hình thức thanh toán cash. Tổng tiền amount của yêu cầu thanh toán là =net+ship+tax.
+
+* Tiện ích sinh đường dẫn yêu cầu thanh toán cho keypay*
+
+Khi sinh đường dẫn keypay cần căn cứ vào cấu hình thanh toán với mã bảo mật để sử dụng theo hướng dẫn
 
 *Tiện ích hỗ trợ điền dữ liệu tự động cho form động của hồ sơ (AutoFillFormData)*
 
@@ -102,4 +116,8 @@ Mẫu dữ liệu là json data. Trong đó thay thế các chuỗi dữ liệu 
    * paper: số hiệu của giấy tờ chứa dữ liệu để copy. Chú ý cùng một số hiệu paper có thể có nhiều giấy khác nhau trong CSDL. Chỉ sử dụng các paper trong context và thứ tự ưu tiên như sau: nằm trong cùng hồ sơ riêng, nằm trong cùng hồ sơ chính, nằm ở hồ sơ khác của cùng tác giả và có thời gian mới nhất (chỉ áp dụng đối với loại giấy tờ input)
 - Giá trị được lấy từ một nguồn chia sẻ thông tin (dùng url template). Cú pháp bắt đầu bằng http:// hay https://
    * Trước khi gửi câu url đi, thay thế các biến $variable$ bằng giá trị có trong biến
+
+*Tiện ích sinh mẫu in dạng báo cáo dựa trên thiết kế jasper (JasperReportExporter)*
+
+- Sử dụng datasource là json cho các mẫu report sinh ra. Lược đồ dữ liệu được định nghĩa bởi alpaca.
  

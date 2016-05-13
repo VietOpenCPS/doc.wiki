@@ -7,14 +7,15 @@ Entity - paymentfile quản lý các thông tin thanh toán
 * ownerUserId: Tham chiếu người sở hữu hồ sơ (kho cá nhân)
 * ownerOrganizationId: Tham chiếu tổ chức/doanh nghiệp sở hữu hồ sơ (kho tổ chức)
 * govAgencyOrganizationId: Mã Id của cơ quan thực hiện thủ tục
-* paymentStatus: 0 - on processing; 1 - requested; 1 - confirmed; 2 - approved
+* paymentName: tên phí thanh toán
 * requestDatetime: ngày giờ lập yêu cầu
-* requestNote: nội dung yêu cầu thanh toán
 * amount: tổng số tiền thanh toán
+* requestNote: nội dung yêu cầu thanh toán
 * payMethods: hình thức thanh toán &1: cash; &2:keypay; &4:bank 
 * keypayUrl: địa chỉ trả qua keypay (null nếu không có)
 * bankInfo: thông tin tài khoản ngân hàng (null nếu không có)
 * placeInfo: thông tin địa điểm thanh toán (tiền mặt)
+* paymentStatus: 0 - on processing; 1 - requested; 1 - confirmed; 2 - approved
 * confirmDatetime: ngày giờ được phản hồi (từ cổng dịch vụ)
 * confirmNote: thông tin báo nộp đã được thực hiện (đã thanh toán trực tuyến, đã thực hiện chuyển khoản ngày ....)
 * confirmFileEntryId: file chứa thông tin chứng từ nộp (quét hoặc file text chứa thông tin trả về bởi keypay 

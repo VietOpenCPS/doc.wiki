@@ -55,14 +55,39 @@ Entity - paymentconfig cấu hình thanh toán cho dịch vụ công cho dịch 
 * Thực hiện thanh toán qua keypay
 * Báo nộp thanh toán bằng chuyển khoản
 
+Các màn hình:
+* Danh sách các yêu cầu thanh toán
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/paymentmgt/20paymentmgtfrontofficepaymentlist.png)
+* Xem chi tiết yêu cầu thanh toán
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/paymentmgt/20paymentmgtfrontofficepaymentdetail.png)
+* Báo nộp chuyển khoản thanh toán
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/paymentmgt/20paymentmgtfrontofficeconfirmbank.png)
+* Báo kết quả thanh toán qua keypay
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/paymentmgt/20paymentmgtfrontofficeconfirmkeypay.png)
+
+
 ####Portlet ID 21 - Quản lý thông tin cấu hình cho việc thanh toán
 
-
+* Cấu hình các tham số hỗ trợ thanh toán
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/paymentmgt/21paymentmgtpaymentconfig.png)
 
 ####Portlet ID 22 - Quản lý thu phí cho cán bộ
 
 * Xem danh sách các yêu cầu thanh toán cần thu phí
 * Xác nhận các yêu cầu thanh toán đã báo nộp và xuất hóa đơn (tự in/điện tử)
 * Thực hiện thu phí bằng tiền mặt
-* Quản lý hóa đơn tự in/điện tử
+* In biên lai thu phí
+
+Các màn hình:
+* Danh sách các yêu cầu thu phí
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/paymentmgt/22paymentmgtbackofficepaymentlist.png)
+* Xem chi tiết thông tin thu phí
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/paymentmgt/22paymentmgtbackofficepaymentdetail.png)
+* Xác nhận thu phí tiền mặt
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/paymentmgt/22paymentmgtbackofficecashpayment.png)
+* Xác nhận báo nộp phí
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/paymentmgt/22paymentmgtbackofficeapprovepayment.png)
+* In biên lai thu phí
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/paymentmgt/22paymentmgtbackofficepaymentprint.png)
+
 

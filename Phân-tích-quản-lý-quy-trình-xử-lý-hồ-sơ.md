@@ -30,10 +30,10 @@ Entity - processworkflow định nghĩa thao tác xử lý tại các bước tr
 * preProcessStepId: Trạng thái nguồn = 0 là trạng thái bắt đầu của quy trình (khi hồ sơ chưa có)      
 * postProcessStepId: Trạng thái đích = 0 là trạng thái kết thúc của quy trình xử lý (khi hồ sơ đã đóng, không còn xử lý nữa)
 * autoEvent: Mã sự kiện kích hoạt tự động chuyển dịch bước sang bước tiếp theo (xử lý ngầm bởi hệ thống). Bằng null nếu thao tác phải được thực hiện thủ công bởi cán bộ xử lý.
-   * submit: hồ sơ được gửi từ cổng trực tuyến
-   * create: hồ sơ đã được tiếp nhận trên một cửa điện tử  
+   * submit: hồ sơ được gửi từ cổng trực tuyến (chỉ áp dụng khi bước trước = 0)
+   * create: hồ sơ đã được tiếp nhận trên một cửa điện tử (chỉ áp dụng khi bước trước = 0)  
    * resubmit: hồ sơ đã được bổ sung thêm kết quả
-   * pay: nhận phiếu thanh toán từ xa
+   * pay: nhận phiếu báo nộp thanh toán từ xa
    * cancel: nhận yêu cầu rút hồ sơ từ xa
    * delay mm: đồng hồ được dịch chuyển tự động sau một thời gian mm phút
    * payok: kiểm tra hồ sơ được xác nhận đã thanh toán hợp lệ
@@ -149,3 +149,10 @@ Danh sách màn hình:
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/18processmgtbackofficedossierview.png)
 * Màn hình quản lý tìm kiếm giấy tờ lưu trữ (backoffice)
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/18processmgtbackofficedossierfilelist.png)
+
+####Portlet ID 23 - Tiếp nhận và trả hồ sơ tại bộ phận một cửa
+Một hồ sơ được tiếp nhận tại bộ phận một cửa chỉ áp dụng với những thủ tục nào có quy trình với thao tác "create" khi hồ sơ ở trạng thái new. Trong thao tác create cần đặt tham số cấp mã tiếp nhận và ngày hẹn trả.
+Một hồ sơ đã được tiếp nhận qua bộ phận một cửa thì cũng có thể được tiếp nhận bổ sung lại tại bộ phận một cửa khi ở trạng thái chờ bổ sung.
+Có 
+
+

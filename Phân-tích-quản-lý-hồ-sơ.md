@@ -18,7 +18,7 @@ Entity - dossierpart quản lý cấu trúc thành phần của mẫu hồ sơ
 * parentId: Thành phần hồ sơ cha. 
 * sibling: Số thứ tự sắp xếp thành phần
 * treeIndex: Mã index sắp xếp thành phần hồ sơ trong cây thư mục
-* formScript: Mã nguồn tạo form trực tuyến theo alpacajs để khai báo đơn (chỉ áp dụng thành phần kiểu 1)
+* formScript: Mã nguồn tạo form trực tuyến theo alpacajs để khai báo đơn (chỉ áp dụng thành phần kiểu 1). Trường đa ngôn ngữ để cho phép nhập mã nguồn form thuộc ngôn ngữ khác nhau.
 * formReport: Mã thiết kế xml jasper để sinh report từ dữ liệu nhập trong form
 * sampleData: Dữ liệu mẫu cho form (theo đúng schema). Dùng để điền sẵn một số dữ liệu vào form khi tạo mới.
 * required: Cờ đánh dấu thành phần phải được kiểm tra có dữ liệu hợp lệ khi submit hồ sơ

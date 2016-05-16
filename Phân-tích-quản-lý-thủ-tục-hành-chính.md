@@ -2,8 +2,8 @@
 
 Entity - serviceinfo quản lý danh sách các thủ tục hành chính (dịch vụ công cấp độ 2)
 * serviceNo: Số hiệu thủ tục
-* serviceName: Tên đầy đủ thủ tục
-* shortName: Tên ngắn gọn của thủ tục
+* serviceName: Tên thủ tục (viết dưới dạng ngắn gọn)
+* fullName: Tên đầy đủ của thủ tục (mô tả đầy đủ) 
 * serviceProcess: Mô tả trình tự thực hiện
 * serviceMethod: Mô tả cách thức thực hiện
 * serviceDossier: Mô tả thành phần, số lượng hồ sơ

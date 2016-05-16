@@ -31,10 +31,10 @@ Entity - processworkflow định nghĩa thao tác xử lý tại các bước tr
 * postProcessStepId: Trạng thái đích = 0 là trạng thái kết thúc của quy trình xử lý (khi hồ sơ đã đóng, không còn xử lý nữa)
 * autoEvent: Mã sự kiện kích hoạt tự động chuyển dịch bước sang bước tiếp theo (xử lý ngầm bởi hệ thống). Bằng null nếu thao tác phải được thực hiện thủ công bởi cán bộ xử lý.
    * submit: hồ sơ được gửi từ cổng trực tuyến (chỉ áp dụng khi bước trước = 0)
-   * create: hồ sơ đã được tiếp nhận trên một cửa điện tử (chỉ áp dụng khi bước trước = 0)  
-   * resubmit: hồ sơ đã được bổ sung thêm kết quả
+   * process: hồ sơ được chuyển quy trình xử lý  
+   * change: hồ sơ đã được bổ sung thêm dữ liệu
    * pay: nhận phiếu báo nộp thanh toán từ xa
-   * cancel: nhận yêu cầu rút hồ sơ từ xa
+   * cancel: người xử lý đồng ý rút hồ sơ (đây không phải sự kiện tự động, mà sẽ phải click bởi người dùng)
    * delay mm: đồng hồ được dịch chuyển tự động sau một thời gian mm phút
    * payok: kiểm tra hồ sơ được xác nhận đã thanh toán hợp lệ
    * tag label: kiểm tra hồ sơ được đánh tag với giá trị label
@@ -136,12 +136,12 @@ Danh sách màn hình:
 * Màn hình menu các bước của hồ sơ chờ xử lý
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/17processmgtprocessordermenu.png)
 
-####Portlet ID 18 - Tra cứu, tìm kiếm kho lưu trữ hồ sơ, giấy tờ (backoffice)
+####Portlet ID 18 - Tra cứu, tìm kiếm kho lưu trữ hồ sơ, giấy tờ
 * Tìm kiếm và lọc hồ sơ theo trạng thái, lĩnh vực thủ tục
 * Xem chi tiết nội dung một hồ sơ 
 * Xem chi tiết toàn bộ quá trình xử lý hồ sơ 
 * Tra cứu, tìm kiếm các loại giấy tờ trong kho hồ sơ 
-
+ 
 Danh sách màn hình:
 * Màn hình quản lý tra cứu hồ sơ lưu trữ (backoffice)
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/18processmgtbackofficedossierlist.png)
@@ -150,9 +150,25 @@ Danh sách màn hình:
 * Màn hình quản lý tìm kiếm giấy tờ lưu trữ (backoffice)
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/18processmgtbackofficedossierfilelist.png)
 
-####Portlet ID 23 - Tiếp nhận và trả hồ sơ tại bộ phận một cửa
-Một hồ sơ được tiếp nhận tại bộ phận một cửa chỉ áp dụng với những thủ tục nào có quy trình với thao tác "create" khi hồ sơ ở trạng thái new. Trong thao tác create cần đặt tham số cấp mã tiếp nhận và ngày hẹn trả.
-Một hồ sơ đã được tiếp nhận qua bộ phận một cửa thì cũng có thể được tiếp nhận bổ sung lại tại bộ phận một cửa khi ở trạng thái chờ bổ sung.
-Có 
 
+####Portlet ID 23 - Quản lý hồ sơ tiếp nhận tại bộ phận một cửa
+* Quản lý danh sách hồ sơ được tiếp nhận tại bộ phận một cửa
+* Thêm mới hồ sơ tiếp nhận tại bộ phận một cửa
+* Quản lý danh sách hồ sơ được tiếp nhận bổ sung tại bộ phận một cửa
+* Quản lý trả hồ sơ tại bộ phận một cửa
 
+Chú ý:
+* Việc tiếp nhận trả hồ sơ tại bộ phận một cửa phải được coi như một đầu cuối tiếp nhận, độc lập với quy trình xử lý.
+* Một cửa gửi các tín hiệu sau đến quy trình xử lý: chuyển hồ sơ xử lý, có bổ sung mới hồ sơ.
+* Thông qua một cử, người dùng có thể đưa ra yêu cầu xin rút hồ sơ.
+* Một cửa sẽ nhận được các tín hiệu từ quy trình gửi ra đối với hồ sơ như yêu cầu bổ sung, yêu cầu trả kết quả, yêu cầu trả kết quả và đối chiếu hồ sơ, yêu cầu thanh toán.
+* Khi hồ sơ chưa được chuyển xử lý thì có thể việc rút hồ sơ được làm trực tiếp mà không cần phải thông qua quy trình xử lý.
+* Việc trả kết quả và trả tiền thanh toán phí có thể kết hợp thực hiện tại bộ phận một cửa trên một form.
+
+Các màn hình
+* Danh sách hồ sơ đã tiếp nhận, chờ chuyển xử lý
+* Danh sách hồ sơ chờ bổ sung
+* Danh sách hồ sơ chờ trả kết quả
+* Danh sách hồ sơ đang xử lý, rút hồ sơ
+* Nhập bổ sung hồ sơ, đối chiếu kết quả
+* 

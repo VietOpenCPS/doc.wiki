@@ -138,7 +138,22 @@ Entity dossierfile quản lý các giấy tờ trong một hồ sơ
 * dossierFileDate: ngày văn bản của giấy tờ 
 * removed: Cờ đánh dấu giấy tờ này đã bị xóa, không còn sử dụng (lưu lại để xem vết sửa đổi)
 * original: Cờ đánh dấu giấy tờ là giấy tờ gốc được tải lên hệ thống hoặc được trả về từ kết quả thủ tục
+* renewDatetime: Ngày giờ hồ sơ được bổ sung sau khi submit lần đầu
 * syncStatus: trạng thái đồng bộ: 0-chưa cần đồng bộ, 1-yêu cầu đồng bộ, 2-đồng bộ thành công, 3-đồng bộ bị lỗi.
+
+Entity - cancelrequest quản lý các yêu cầu xin rút hồ sơ
+* uuid: mã duy nhất của tài liệu được dùng trong trao đổi
+* dossierId: Tham chiếu hồ sơ chứa giấy tờ
+* dossierPartId: Tham chiếu thành phần của hồ sơ
+* templateFileNo: Mã kí hiệu của mẫu giấy tờ (lấy theo thành phần hồ sơ)
+* groupFileId: Tham chiếu nhóm giấy tờ trong hồ sơ
+* ownerUserId: Tham chiếu người sở hữu hồ sơ (kho cá nhân)
+* ownerOrganizationId: Tham chiếu tổ chức/doanh nghiệp sở hữu hồ sơ (kho tổ chức)
+* govAgencyOrganizationId: Mã Id của cơ quan thực hiện thủ tục
+* displayName: Tên hiển thị kèm theo (áp dụng cho giấy tờ khác)
+* syncStatus: trạng thái đồng bộ: 0-chưa cần đồng bộ, 1-yêu cầu đồng bộ, 2-đồng bộ thành công, 3-đồng bộ bị lỗi.
+* kết quả đồng ý cho rút hay không 
+* trạng thái sync...
 
 Tham khảo yêu cầu SRS [tại đây](https://github.com/VietOpenCPS/doc/tree/master/SRS/dossiermgt)
 

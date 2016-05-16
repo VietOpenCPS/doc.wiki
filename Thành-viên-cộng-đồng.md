@@ -13,13 +13,14 @@ Câu lạc bộ Phần mềm tự do nguồn mở Việt Nam (VFOSSA)
 3. Công ty TNHH Giải pháp Phần mềm CMC (CMCSoft)
 4. Công ty Cổ phần EcoIT
 5. Trung tâm phát triển thương mại điện tử (ECOMVIET)
-6. Công ty Cổ phần Phát triển nguồn mở và dịch vụ FDS  
-7. Công ty Cổ phần iWay  
-8. Công ty Cổ phần Công nghệ NCS
-9. Công ty Cổ phần Netnam  
-10. Công ty TNHH VELATEK
-11. Công ty TNHH Việt Nam Đan Mạch (VidaGIS)
-12. Công ty Cổ phần phát triển nguồn mở Việt Nam (VINADES)
+6. Công ty ePacific
+7. Công ty Cổ phần Phát triển nguồn mở và dịch vụ FDS  
+8. Công ty Cổ phần iWay  
+9. Công ty Cổ phần Công nghệ NCS
+10. Công ty Cổ phần Netnam  
+11. Công ty TNHH VELATEK
+12. Công ty TNHH Việt Nam Đan Mạch (VidaGIS)
+13. Công ty Cổ phần phát triển nguồn mở Việt Nam (VINADES)
 
 **BAN ĐIỀU HÀNH LÂM THỜI**
 

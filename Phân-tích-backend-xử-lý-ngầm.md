@@ -89,9 +89,9 @@ Mẫu pattern cho nội dung yêu cầu thanh toán tại một bước trong qu
 
 Phải có ít nhất một trong ba hình thức thanh toán. Nếu không có hình thức nào thì ngầm định lấy hình thức thanh toán cash. Tổng tiền amount của yêu cầu thanh toán là =net+ship+tax.
 
-*Tiện ích sinh đường dẫn yêu cầu thanh toán cho keypay*
+*Tiện ích sinh đường dẫn yêu cầu thanh toán cho keypay (KeypayUrlGenerator)*
 
-Khi sinh đường dẫn keypay cần căn cứ vào cấu hình thanh toán với mã bảo mật để sử dụng theo hướng dẫn
+Khi sinh đường dẫn keypay cần căn cứ vào cấu hình thanh toán với mã bảo mật để sử dụng theo hướng dẫn. Xem tài liệu hướng dẫn của keypay để xem cách sinh url với các thông số đầu vào theo mong muốn.
 
 *Tiện ích hỗ trợ điền dữ liệu tự động cho form động của hồ sơ (AutoFillFormData)*
 

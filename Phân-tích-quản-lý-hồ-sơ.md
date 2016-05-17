@@ -225,13 +225,16 @@ Danh mục hình vẽ:
 * Cấu hình lựa chọn tab được hiển thị trên portlet
 
 Danh mục hình vẽ:
-* Màn hình tra cứu kết quả xử lý hồ sơ theo mã số tiếp nhận hồ sơ
+* Màn hình tìm kiếm nhanh hồ sơ, giấy kết quả và thủ tục
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/19dossiermgtdossiermonitoringsearch.png)
-* Màn hình theo dõi hồ sơ mới nhận, hồ sơ hoàn thành mới nhất
-![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/19dossiermgtdossiermonitoringnewupdate.png)
-* Màn hình theo dõi realtime log xử lý hồ sơ dành cho admin
-![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/19dossiermgtdossiermonitoringnewlog.png)
-* Màn hình tìm kiếm hồ sơ theo từ khóa danh cho admin
-![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/19dossiermgtdossiermonitoringlist.png)
+* Màn hình tìm kiếm hồ sơ
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/19dossiermgtdossiermonitoringdossierlist.png)
+* Màn hình tra cứu kết quả xử lý hồ sơ
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/19dossiermgtdossiermonitoringresult.png)
+* Màn hình tìm kiếm giấy tờ kết quả
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/19dossiermgtdossiermonitoringdossierfilelist.png)
+
+####Portlet - ID 24: Tra cứu xem log xử lý hồ sơ dành cho admin
 * Màn hình xem log xử lý hồ sơ dành cho admin
-![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/19dossiermgtdossiermonitoringhistory.png)
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/24dossiermgtdossierloglist.png)
+

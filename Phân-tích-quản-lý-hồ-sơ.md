@@ -105,10 +105,11 @@ Chú ý: Đối với frontoffice, trạng thái hồ sơ có thể bị chuyể
 
 Entity - dossierlog ghi log toàn bộ quá trình xử lý hồ sơ (bao gồm cả cho thành phần hồ sơ riêng)
 * dossierId: Tham chiếu hồ sơ
-* fileGroupId: Tham chiếu xử lý cho hồ sơ riêng, =0 tương ứng hồ sơ chính 
-* dossierStatus: Trạng thái hồ sơ, tham chiếu danh mục DOSSIER_STATUS
+* fileGroupId: Tham chiếu xử lý cho hồ sơ riêng, =0 tương ứng với hồ sơ chính
+* actor: Đối tượng thực hiện action: 0-hệ thống (xử lý tự động), 1-người làm thủ tục, 2-cán bộ xử lý 
 * actionInfo: Thông tin về thao tác xử lý hồ sơ
 * messageInfo: Thông tin trao đổi xử lý hồ sơ
+* dossierStatus: Trạng thái hồ sơ sau khi thực hiện action, tham chiếu danh mục DOSSIER_STATUS
 * updateDatetime: Ngày cập nhật thông tin xử lý trạng thái hồ sơ
 * level: Mức độ ghi log 0-normal (màu thường), 1-warning (màu cam), 2-error (màu đỏ)
 

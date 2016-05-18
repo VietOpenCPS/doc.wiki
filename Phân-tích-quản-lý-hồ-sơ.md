@@ -72,17 +72,7 @@ Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
 * receptionNo: Số được tiếp nhận 
 * estimateDatetime: Ngày hẹn trả hồ sơ
 * finishDatetime: Ngày hoàn thành xử lý hồ sơ
-* dossierStatus: Thông tin trạng thái hồ sơ (biến dư thừa dùng để đếm cho nhanh), xem chi tiết trong bảng dossierstatus
-* dossierSource: Cờ đánh dấu nguồn tạo hồ sơ, 0- nguồn tiếp nhận trực tuyến, 1- nguồn tiếp nhận mốt cửa. Khi hồ sơ được tạo ra trên hệ thống trực tuyến thì việc đồng bộ dữ liệu hồ sơ là bắt buộc. Nếu việc đồng bộ không thành công thì hệ thống phải báo lỗi.
-* keypayRedirectUrl: địa chỉ url dùng để báo kết quả thanh toán trực tuyến. Nếu null thì hệ thống không hỗ trợ việc báo thanh toán trực tuyến. Địa chỉ này phải lấy từ tham số cấu hình dịch vụ của cổng.
-* delayStatus: xác lập tình trạng trễ hẹn của hồ sơ 0-chưa đến hạn, 1-quá hạn, 2-sớm hạn, 3-đúng hạn, 4-trễ hạn. Khi thay đổi trường finishDatetime thì phải tính lại giá trị này. Nếu = 0 thì phải kiểm tra lại mỗi lần hiển thị.
-
-_Thiết kế này cho phép quản lý trạng thái các hồ sơ được hình từ hệ thống bên ngoài. Ví dụ một cá nhân tổ chức đã cấp tài khoản trên OpenCPS có thể đăng nhập qua OAuth vào hệ thống khác để thực hiện làm thủ tục. Khi đó thông tin hồ sơ được tạo từ hệ thống ngoài sẽ được cập nhật vào hệ thống chứa tài khoản kèm theo thông tin về externalRefNo và externalRefUrl. Như vậy một hồ sơ có giá trị externalRefNo sẽ là hồ sơ được tạo từ hệ thống ngoài_
-
-Entity - dossierstatus quản lý cập nhật trạng thái xử lý đối với hồ sơ (bao gồm cả xử lý cho hồ sơ riêng)
-* dossierId: Tham chiếu hồ sơ
-* fileGroupId: Tham chiếu thành phần hồ sơ được xử lý riêng, = 0 thể hiện trạng thái cho thành phần hồ sơ chính
-* dossierStatus: Trạng thái hiện tại của hồ sơ, tham chiếu danh mục DOSSIER_STATUS.Các trạng thái cơ bản của hồ sơ gồm:
+* dossierStatus: Thông tin trạng thái của hồ sơ chính
    * new: hồ sơ được tạo mới bởi cá nhân, tổ chức trên hệ thống DVCTT
    * receiving: hồ sơ đang chờ được tiếp nhân trên hệ thống DVCTT
    * waiting: hồ sơ đang được chờ bổ sung giấy tờ
@@ -95,24 +85,36 @@ Entity - dossierstatus quản lý cập nhật trạng thái xử lý đối v�
    * archived: kết thúc đóng hồ sơ và đưa vào kho lưu trữ (sau khi đã trả kết quả)
    * system: hồ sơ đang được hệ thống xử lý (khi trao đổi giữa frontoffice và backoffice)
    * error: hồ sơ đang có lỗi xử lí trong hệ thống
-* actionInfo: Thông tin về thao tác xử lý hồ sơ
-* messageInfo: Nội dung dùng trong trao đổi xử lý hồ sơ
-* updateDatetime: Ngày cập nhật thông tin cuối cùng
-* syncStatus: trạng thái đồng bộ: 0-chưa cần đồng bộ, 1-yêu cầu đồng bộ, 2-đồng bộ thành công, 3-đồng bộ bị lỗi.
+* dossierSource: Cờ đánh dấu nguồn tạo hồ sơ, 0- nguồn tiếp nhận trực tuyến, 1- nguồn tiếp nhận mốt cửa. Khi hồ sơ được tạo ra trên hệ thống trực tuyến thì việc đồng bộ dữ liệu hồ sơ là bắt buộc. Nếu việc đồng bộ không thành công thì hệ thống phải báo lỗi.
+* keypayRedirectUrl: địa chỉ url dùng để báo kết quả thanh toán trực tuyến. Nếu null thì hệ thống không hỗ trợ việc báo thanh toán trực tuyến. Địa chỉ này phải lấy từ tham số cấu hình dịch vụ của cổng.
+* delayStatus: xác lập tình trạng trễ hẹn của hồ sơ 0-chưa đến hạn, 1-quá hạn, 2-sớm hạn, 3-đúng hạn, 4-trễ hạn. Khi thay đổi trường finishDatetime thì phải tính lại giá trị này. Nếu = 0 thì phải kiểm tra lại mỗi lần hiển thị.
 
-_Như vậy một hồ sơ có thể có nhiều trạng thái khác nhau phụ thuộc vào quá trình xử lý đối với thành phần hồ sơ riêng của nó._
+_Thiết kế này cho phép quản lý trạng thái các hồ sơ được hình từ hệ thống bên ngoài. Ví dụ một cá nhân tổ chức đã cấp tài khoản trên OpenCPS có thể đăng nhập qua OAuth vào hệ thống khác để thực hiện làm thủ tục. Khi đó thông tin hồ sơ được tạo từ hệ thống ngoài sẽ được cập nhật vào hệ thống chứa tài khoản kèm theo thông tin về externalRefNo và externalRefUrl. Như vậy một hồ sơ có giá trị externalRefNo sẽ là hồ sơ được tạo từ hệ thống ngoài_
+
+> Sử dụng trực tiếp dossierlog, không sử dụng bảng này nữa
+> Entity - dossierstatus quản lý cập nhật trạng thái xử lý đối với hồ sơ (bao gồm cả xử lý cho hồ sơ riêng)
+> * dossierId: Tham chiếu hồ sơ
+> * fileGroupId: Tham chiếu thành phần hồ sơ được xử lý riêng, = 0 thể hiện trạng thái cho thành phần hồ sơ chính
+> * dossierStatus: Trạng thái hiện tại của hồ sơ, tham chiếu danh mục DOSSIER_STATUS.Các trạng thái cơ bản của hồ sơ gồm:
+> * actionInfo: Thông tin về thao tác xử lý hồ sơ
+> * messageInfo: Nội dung dùng trong trao đổi xử lý hồ sơ
+> * updateDatetime: Ngày cập nhật thông tin cuối cùng
+> * syncStatus: trạng thái đồng bộ: 0-chưa cần đồng bộ, 1-yêu cầu đồng bộ, 2-đồng bộ thành công, 3-đồng bộ bị lỗi.
+> _Như vậy một hồ sơ có thể có nhiều trạng thái khác nhau phụ thuộc vào quá trình xử lý đối với thành phần hồ sơ riêng của nó._
 
 Chú ý: Đối với frontoffice, trạng thái hồ sơ có thể bị chuyển về trạng thái lỗi xử lý khi đang ở trạng thái system nếu phát hiện bất kì quá trình đồng bộ nào về hồ sơ, phiếu thanh toán gây ra lỗi. Lí do gây ra lỗi sẽ phải do người quản trị hệ thống xem chi tiết trong phân hệ ghi log xử lý hệ thống. Khi gặp lỗi thì người sử dụng có thể khôi phục hồ sơ về trạng thái trước đó.
 
-Entity - dossierlog ghi log toàn bộ quá trình xử lý hồ sơ (bao gồm cả cho thành phần hồ sơ riêng)
+Entity - dossierlog ghi log toàn bộ quá trình xử lý hồ sơ (bao gồm cả phía người dùng lẫn 
 * dossierId: Tham chiếu hồ sơ
 * fileGroupId: Tham chiếu xử lý cho hồ sơ riêng, =0 tương ứng với hồ sơ chính
-* actor: Đối tượng thực hiện action: 0-hệ thống (xử lý tự động), 1-người làm thủ tục, 2-cán bộ xử lý 
+* actor: Đối tượng thực hiện action: 0-hệ thống (xử lý tự động), 1-người làm thủ tục, 2-cán bộ xử lý
+* commandType: loại yêu cầu thực hiện: 0-không có yêu cầu, 1-yêu cầu bổ sung, 2-yêu cầu thanh toán, 3-yêu cầu trả kết quả 4-yêu cầu rút hồ sơ, 5-yêu cầu chỉnh sửa kết quả 
 * actionInfo: Thông tin về thao tác xử lý hồ sơ
 * messageInfo: Thông tin trao đổi xử lý hồ sơ
 * dossierStatus: Trạng thái hồ sơ sau khi thực hiện action, tham chiếu danh mục DOSSIER_STATUS
 * updateDatetime: Ngày cập nhật thông tin xử lý trạng thái hồ sơ
-* level: Mức độ ghi log 0-normal (màu thường), 1-warning (màu cam), 2-error (màu đỏ)
+* level: Mức độ cảnh báo 0-normal (màu thường), 1-warning (màu cam), 2-error (màu đỏ)
+* syncStatus: trạng thái đồng bộ 0-không phải đồng bộ, 1-yêu cầu đồng bộ, 2-đồng bộ thành công, 3-đồng bộ bị lỗi.
 
 Entity filegroup quản lý nhóm giấy tờ trong một hồ sơ riêng
 * uuid: mã duy nhất của nhóm hồ sơ được dùng trong trao đổi
@@ -142,20 +144,6 @@ Entity dossierfile quản lý các giấy tờ trong một hồ sơ
 * original: Cờ đánh dấu giấy tờ là giấy tờ gốc được tải lên hệ thống hoặc được trả về từ kết quả thủ tục
 * renewDatetime: Ngày giờ hồ sơ được bổ sung sau khi submit lần đầu
 * syncStatus: trạng thái đồng bộ: 0-chưa cần đồng bộ, 1-yêu cầu đồng bộ, 2-đồng bộ thành công, 3-đồng bộ bị lỗi.
-
-Entity - cancelrequest quản lý các yêu cầu xin rút hồ sơ
-* uuid: mã duy nhất của tài liệu được dùng trong trao đổi
-* dossierId: Tham chiếu hồ sơ chứa giấy tờ
-* dossierPartId: Tham chiếu thành phần của hồ sơ
-* templateFileNo: Mã kí hiệu của mẫu giấy tờ (lấy theo thành phần hồ sơ)
-* groupFileId: Tham chiếu nhóm giấy tờ trong hồ sơ
-* ownerUserId: Tham chiếu người sở hữu hồ sơ (kho cá nhân)
-* ownerOrganizationId: Tham chiếu tổ chức/doanh nghiệp sở hữu hồ sơ (kho tổ chức)
-* govAgencyOrganizationId: Mã Id của cơ quan thực hiện thủ tục
-* displayName: Tên hiển thị kèm theo (áp dụng cho giấy tờ khác)
-* syncStatus: trạng thái đồng bộ: 0-chưa cần đồng bộ, 1-yêu cầu đồng bộ, 2-đồng bộ thành công, 3-đồng bộ bị lỗi.
-* kết quả đồng ý cho rút hay không 
-* trạng thái sync...
 
 Tham khảo yêu cầu SRS [tại đây](https://github.com/VietOpenCPS/doc/tree/master/SRS/dossiermgt)
 

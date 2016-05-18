@@ -75,7 +75,7 @@ Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
 * dossierStatus: Thông tin trạng thái hồ sơ (biến dư thừa dùng để đếm cho nhanh), xem chi tiết trong bảng dossierstatus
 * dossierSource: Cờ đánh dấu nguồn tạo hồ sơ, 0- nguồn tiếp nhận trực tuyến, 1- nguồn tiếp nhận mốt cửa. Khi hồ sơ được tạo ra trên hệ thống trực tuyến thì việc đồng bộ dữ liệu hồ sơ là bắt buộc. Nếu việc đồng bộ không thành công thì hệ thống phải báo lỗi.
 * keypayRedirectUrl: địa chỉ url dùng để báo kết quả thanh toán trực tuyến. Nếu null thì hệ thống không hỗ trợ việc báo thanh toán trực tuyến. Địa chỉ này phải lấy từ tham số cấu hình dịch vụ của cổng.
-* delayStatus: xác lập tình trạng trễ hẹn của hồ sơ được tính toán bởi công cụ ngầm chạy định kì theo thời gian. 0-chưa tính, 1-chưa đến hạn, 2-quá hạn, 3-sớm hạn, 4-đúng hạn, 5-trễ hạn.
+* delayStatus: xác lập tình trạng trễ hẹn của hồ sơ 0-chưa đến hạn, 1-quá hạn, 2-sớm hạn, 3-đúng hạn, 4-trễ hạn. Khi thay đổi trường finishDatetime thì phải tính lại giá trị này. Nếu = 0 thì phải kiểm tra lại mỗi lần hiển thị.
 
 _Thiết kế này cho phép quản lý trạng thái các hồ sơ được hình từ hệ thống bên ngoài. Ví dụ một cá nhân tổ chức đã cấp tài khoản trên OpenCPS có thể đăng nhập qua OAuth vào hệ thống khác để thực hiện làm thủ tục. Khi đó thông tin hồ sơ được tạo từ hệ thống ngoài sẽ được cập nhật vào hệ thống chứa tài khoản kèm theo thông tin về externalRefNo và externalRefUrl. Như vậy một hồ sơ có giá trị externalRefNo sẽ là hồ sơ được tạo từ hệ thống ngoài_
 

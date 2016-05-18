@@ -60,7 +60,7 @@ Entity - processorder quản lý các phiếu xử lý hồ sơ
 * dossierTemplateId: Tham chiếu mẫu hồ sơ thủ tục hành chính
 * govAgencyCode: Mã cơ quan thực hiện thủ tục hành chính
 * govAgencyName: Tên cơ quan thực hiện thủ tục
-* govAgencyOrganizationId: Mã organizationId trong Liferay của cơ quan thực hiện
+* govAgencyOrganizationId: Mã organizationId trong Liferay của cơ quan thực hiện
 * serviceProcessId: Tham chiếu quy trình thực hiện thủ tục 
 * dossierId: Tham chiếu hồ sơ được thực hiện xử lý
 * fileGroupId: Tham chiếu thành phần hồ sơ riêng được xử lý (null nếu là phiếu xử lý cho hồ sơ chính)
@@ -72,7 +72,8 @@ Entity - processorder quản lý các phiếu xử lý hồ sơ
 * dossierStatus: Trạng thái xử lý hồ sơ hiện tại. Bình thường trạng thái của phiếu phải trùng với trạng thái của bước xử lý (bước đang chờ xử lý). Nếu ở trạng thái system tức là đang chờ hệ thống xử lý ngầm. Trạng thái error là xử lý bị lỗi. Khi đó người dùng không thể tác động xử lý trên hồ sơ.
 
 Entity - actionhistory quản lý lịch sử của các phiếu xử lý hồ sơ (được sinh ra khi có chuyển dịch giữa các bước)
-* processOrderId: Tham chiếu phiếu xử lý  
+* dossierId: Tham chiếu hồ sơ của phiếu xử lý
+* processOrderId: Tham chiếu phiếu xử lý 
 * processWorkflowId: Tham chiếu luồng xử lý trong quy trình 
 * actionDatetime: Ngày thực hiện xử lý 
 * stepName: Tên bước xử lý

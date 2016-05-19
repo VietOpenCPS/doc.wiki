@@ -65,3 +65,4 @@
   * Những tồn đọng, các câu hỏi cần được giải đáp
     * Hiệu năng khi sử dụng Docker
     * Dữ liệu có bị mất sau khi update
+    * ...

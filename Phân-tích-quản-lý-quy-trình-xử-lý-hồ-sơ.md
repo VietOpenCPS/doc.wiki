@@ -16,9 +16,13 @@ Entity - processstep định nghĩa các bước xử lý trong quy trình
 * daysDuration: Số ngày cần thiết để xử lý bước trong quy trình (-1 nếu không quy định thời hạn xử lý)
 * referenceDossierPartId: Tham chiếu thành phần hồ sơ riêng được xử lý tại bước (null nếu là bước xử lý chung cho hồ sơ)
 * externalAppUrl: Đường dẫn truy cập ứng dụng ngoài để tra cứu dữ liệu tại bước xử lý. Đường dẫn được mô tả theo template, cần chi tiết hóa trong thiết kế 
-* hasDossierParts: Quan hệ 1-n với các thành phần hồ sơ kết quả 
 
 _Cần phân biệt trạng thái hồ sơ là góc nhìn của công dân và tổ chức; bước xử lý là góc nhìn quy trình của cán bộ xử lý hồ sơ. Có thể có rất nhiều bước xử lý trong quy trình nhưng số trạng thái hồ sơ là hữu hạn đối với người làm thủ tục_
+
+Entity ProcessStepDossierPart - định nghĩa quan hệ n-n giữa bước xử lý với các thành phần hồ sơ
+* processStepId: Tham chiếu bước xử lý        
+* dossierPartId: Tham chiếu thành phần hồ sơ
+* readOnly: Cờ đánh dấu chỉ cho phép xem mà không được sửa nội dung thành phần hồ sơ này trong quá trình xử lý         
 
 Entity - stepallowance định nghĩa các vai trò được xử lý trên hồ sơ 
 * processStepId: Tham chiếu bước xử lý        
@@ -31,13 +35,21 @@ Entity - processworkflow định nghĩa thao tác xử lý tại các bước tr
 * postProcessStepId: Trạng thái đích = 0 là trạng thái kết thúc của quy trình xử lý (khi hồ sơ đã đóng, không còn xử lý nữa)
 * autoEvent: Mã sự kiện kích hoạt tự động chuyển dịch bước sang bước tiếp theo (xử lý ngầm bởi hệ thống). Bằng null nếu thao tác phải được thực hiện thủ công bởi cán bộ xử lý.
    * submit: hồ sơ được gửi từ cổng trực tuyến (chỉ áp dụng khi bước trước = 0)
-   * process: hồ sơ được chuyển quy trình xử lý  
-   * change: hồ sơ đã được bổ sung thêm dữ liệu
-   * pay: nhận phiếu báo nộp thanh toán từ xa
-   * cancel: người xử lý đồng ý rút hồ sơ (đây không phải sự kiện tự động, mà sẽ phải click bởi người dùng)
-   * delay mm: đồng hồ được dịch chuyển tự động sau một thời gian mm phút
-   * payok: kiểm tra hồ sơ được xác nhận đã thanh toán hợp lệ
+   * process: hồ sơ được chuyển từ một cửa vào quy trình xử lý (chỉ áp dụng khi bước trước = 0)  
+   * repair: yêu cầu chỉnh sửa kết quả hồ sơ
+   * change: hồ sơ đã được bổ sung thêm dữ liệu mới
+   * minutely: thực hiện theo lịch phút (mỗi phút kiểm tra thực hiện một lần)
+   * 5-minutely: thực hiện theo lịch 5 phút/lần (mỗi phút kiểm tra thực hiện một lần)
+   * hourly: thực hiện theo lịch giờ (mỗi giờ kiểm tra thực hiện một lần)
+   * daily: thực hiện theo lịch ngày (giờ cụ thể được cấu hình trong hệ thống)
+   * weekly: thực hiện theo lịch tuần (giờ cụ thể được cấu hình trong hệ thống) 
+* preCondition: chuỗi điều kiện kiểm tra để thao tác có thể thực hiện. Có thể đưa ra nhiều điều kiện được phân cách nhau bởi dấu ,. Các nút thao tác manual trên giao diện chỉ hiển thị điều kiện là trắng hoặc được thỏa mã.
+   * payok: các yêu cầu phiếu thanh toán đã được xác nhận nộp đầy đủ bởi kế toán 
    * tag label: kiểm tra hồ sơ được đánh tag với giá trị label
+   * cancel: có yêu cầu rút hồ sơ đang trong quá trình xử lý
+   * service id: kiểm tra id của thủ tục hành chính
+   * onegate: hồ sơ được tiếp nhận tại bộ phận một cửa
+   * online: hồ sơ được tiếp nhận trực tuyến
 * actionName: Tên mô tả hành động xử lý hồ sơ (đươc hiển thị trên nút của form xử lý)     
 * assignUser: Cờ đánh dấu bước này phải có phân công cụ thể người xử lý cho bước tiếp theo. 
 * actionUserId: Người được lựa chọn xử lý ngầm định
@@ -53,7 +65,7 @@ Entity - workflowoutput định nghĩa kết quả xử lý cho các thao tác x
 * dossierPartId: tham chiếu thành phần kết quả hồ sơ
 * required: đánh dấu kết quả kiểm tra bắt buộc phải có
 * esign: đánh dấu kết quả được kí điện tử
-* postback: đánh dấu kết quả được trả lại cho người dùng
+* postback: đánh dấu kết quả được trả lại cho người dùng qua hệ thống trực tuyến
           
 Entity - processorder quản lý các phiếu xử lý hồ sơ
 * serviceInfoId: Tham chiếu thủ tục hành chính của hồ sơ

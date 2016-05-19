@@ -108,7 +108,7 @@ Entity - dossierlog ghi log toàn bộ quá trình xử lý hồ sơ (bao gồm 
 * dossierId: Tham chiếu hồ sơ
 * fileGroupId: Tham chiếu xử lý cho hồ sơ riêng, =0 tương ứng với hồ sơ chính
 * actor: Đối tượng thực hiện action: 0-hệ thống (xử lý tự động), 1-người làm thủ tục, 2-cán bộ xử lý
-* commandType: loại yêu cầu thực hiện: 0-không có yêu cầu, 1-yêu cầu bổ sung, 2-yêu cầu thanh toán, 3-yêu cầu rút hồ sơ, 4-yêu cầu chỉnh sửa kết quả 
+* requestCommand: các yêu cầu thực hiện: 0-không có yêu cầu, 1-yêu cầu bổ sung, 2-yêu cầu thanh toán, 3-yêu cầu rút hồ sơ, 4-yêu cầu chỉnh sửa kết quả
 * actionInfo: Thông tin về thao tác xử lý hồ sơ
 * messageInfo: Thông tin trao đổi xử lý hồ sơ
 * dossierStatus: Trạng thái hồ sơ sau khi thực hiện action, tham chiếu danh mục DOSSIER_STATUS

@@ -28,6 +28,7 @@
     * Sản phẩm đầu ra sẽ đóng gói thành file .exe hoặc image, được đóng gói theo 2 hình thức  
       * Tất cả các thành phần đóng gói trong một package (file image, .exe)  
       * Tách database và Liferay thành 2 package khác nhau  
+      * (**tuanta notes**: sau Docker image, có thể đóng gói thành VPS dùng Vagrant https://www.vagrantup.com/, đóng gói cho PaaS như OpenShift, đóng gói RPM/DEB (nhất quyết không đóng gói những dạng đóng & phụ thuộc như .exe)
     
     * Có sản phẩm demo online và demo offline và có thể tự động update hằng ngày  
     * Sản phẩm đầu ra của nhóm:  

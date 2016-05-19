@@ -35,8 +35,8 @@ Entity - processworkflow định nghĩa thao tác xử lý tại các bước tr
 * postProcessStepId: Trạng thái đích = 0 là trạng thái kết thúc của quy trình xử lý (khi hồ sơ đã đóng, không còn xử lý nữa)
 * autoEvent: Mã sự kiện kích hoạt tự động chuyển dịch bước sang bước tiếp theo (xử lý ngầm bởi hệ thống). Bằng null nếu thao tác phải được thực hiện thủ công bởi cán bộ xử lý.
    * submit: hồ sơ được gửi từ cổng trực tuyến (chỉ áp dụng khi bước trước = 0)
-   * process: hồ sơ được chuyển từ một cửa vào quy trình xử lý (chỉ áp dụng khi bước trước = 0)  
-   * repair: yêu cầu chỉnh sửa kết quả hồ sơ
+   * onegate: hồ sơ được tiếp nhận một cửa và chuyển vào quy trình xử lý (chỉ áp dụng khi bước trước = 0)  
+   * repair: yêu cầu chỉnh sửa kết quả hồ sơ (chỉ áp dụng với bước trước = 0)
    * change: hồ sơ đã được bổ sung thêm dữ liệu mới
    * minutely: thực hiện theo lịch phút (mỗi phút kiểm tra thực hiện một lần)
    * 5-minutely: thực hiện theo lịch 5 phút/lần (mỗi phút kiểm tra thực hiện một lần)
@@ -171,7 +171,7 @@ Danh sách màn hình:
 * Quản lý trả hồ sơ tại bộ phận một cửa
 
 Chú ý:
-* Việc tiếp nhận trả hồ sơ tại bộ phận một cửa phải được coi như một đầu cuối tiếp nhận, độc lập với quy trình xử lý.
+* Việc tiếp nhận trả hồ sơ tại bộ phận một cửa phải được coi như một đầu cuối tiếp nhận, độc lập với quy trình xử lý. Chỉ tiếp nhận đối với thủ tục có quy trình với thao tác "onegate". Mã số hồ sơ, ngày hẹn trả phải được cấu hình trong thao tác "onegate". Chú ý sau khi tiếp nhận, chỉ khi nào xác chuyển hồ sơ thì mới đưa vào quy trình xử lý. Sau khi đã đưa vào quy trình thì không được phép sửa hồ sơ nữa.   
 * Một cửa gửi các tín hiệu sau đến quy trình xử lý: chuyển hồ sơ xử lý, có bổ sung mới hồ sơ.
 * Thông qua một cử, người dùng có thể đưa ra yêu cầu xin rút hồ sơ.
 * Một cửa sẽ nhận được các tín hiệu từ quy trình gửi ra đối với hồ sơ như yêu cầu bổ sung, yêu cầu trả kết quả, yêu cầu trả kết quả và đối chiếu hồ sơ, yêu cầu thanh toán.

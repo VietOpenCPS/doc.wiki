@@ -1,5 +1,5 @@
 **18/05/2016**
-Buổi họp thứ 8 của nhóm hạ tầng + bảo mật. Chủ đề tiếp tục trao đổi về ứng dụng của Docker swarm trong việc triển khai database cluster, chia sẻ định hướng, đầu ra của nhóm hạ tầng, ... [Chi tiết nội dung buổi họp](https://github.com/VietOpenCPS/doc/wiki/H%E1%BB%8Dp-nh%C3%B3m-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-m%E1%BA%ADt-ng%C3%A0y-28-04-2016)
+Buổi họp thứ 8 của nhóm hạ tầng + bảo mật. Chủ đề tiếp tục trao đổi về ứng dụng của Docker swarm trong việc triển khai database cluster, chia sẻ định hướng, đầu ra của nhóm hạ tầng, ... [Chi tiết nội dung buổi họp](https://github.com/VietOpenCPS/doc/wiki/H%E1%BB%8Dp-nh%C3%B3m-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-m%E1%BA%ADt-ng%C3%A0y-18-05-2016)
 
 **05/05/2016**
 Cộng đồng OpenCPS tổ chức Hội thảo Hợp tác xây dựng dịch vụ công trực tuyến.

@@ -59,7 +59,8 @@ Entity - processworkflow định nghĩa thao tác xử lý tại các bước tr
 * receptionNoPattern: Chuỗi mẫu tạo mã số tiếp nhận, nếu trắng thì lấy theo một mẫu tạo mã số ngầm định chung
 * generateDeadline: Cờ đánh dấu tạo ngày hẹn trả hồ sơ
 * deadlinePattern: Chuỗi mẫu quy định cách tính ngày hẹn trả deadline
-* finished: Thao tác có cập nhật thời gian kết thúc hồ sơ để so sánh với ngày hẹn trả 
+* isFinishStep: Thao tác có cập nhật thời gian kết thúc hồ sơ để so sánh với ngày hẹn trả
+* isMultiple: Cờ đánh dấu thao tác có thể thực hiện trên nhiều hồ sơ cùng một lúc 
  
 Entity - workflowoutput định nghĩa kết quả xử lý cho các thao tác xử lý  
 * processWorkflowId: tham chiếu bước xử lý hồ sơ 

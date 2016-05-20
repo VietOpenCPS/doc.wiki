@@ -1,6 +1,35 @@
 **18/05/2016**
 Buổi họp thứ 8 của nhóm hạ tầng + bảo mật. Chủ đề tiếp tục trao đổi về ứng dụng của Docker swarm trong việc triển khai database cluster, chia sẻ định hướng, đầu ra của nhóm hạ tầng, ... [Chi tiết nội dung buổi họp](https://github.com/VietOpenCPS/doc/wiki/H%E1%BB%8Dp-nh%C3%B3m-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-m%E1%BA%ADt-ng%C3%A0y-18-05-2016)
 
+**16/05/2016**
+Thành phần tham gia:
+
+* FDS:
+  - Anh Tạ Tuấn Anh : anhtt@fds.vn
+  - Anh Vũ Đăng Khoa : khoavd@fds.vn
+
+* iWay:
+  - Anh Trương Anh Tuấn : tuanta@fds.vn
+  - Anh Nguyễn Văn Nguyên : nguyennv@iwayvietnam.com
+
+Nội dung buổi họp: 
+  - Đánh giá lại các chức năng đã hoàn thành được để chuẩn bị cho việc release 1.0
+  - Đưa ra các kế hoạch ra mắt phiên bản tiếp theo, chi tiết cụ thể như sau:
+    - 26/05/2016 *Ver 1.0.1*: Fix các lỗi chức năng cho phiên bản ra mắt, bổ xung quy trình nộp bổ xung hồ sơ. Cập nhật giao diện cho phần backend.
+    - 15/06/2016 **Ver 1.1** 
+    - 30/06/2016 **Ver 1.2**
+    - 15/07/2016 **Ver 1.3**    
+    - 30/07/2016 **Ver 1.4**    
+    - 30/07/2016 **Ver 1.5**
+    
+  - Lên kế hoạch cho các đầu việc lớn trong việc tích hợp:
+    - Thanh toán trực tuyến
+    - Hoá đơn điện tử
+    - Ký số
+    - Truyền file lớn
+    - SSO
+    - OAuth2
+
 **05/05/2016**
 Cộng đồng OpenCPS tổ chức Hội thảo Hợp tác xây dựng dịch vụ công trực tuyến.
 [Các bài trình bày trong hội thảo] (https://github.com/VietOpenCPS/doc/tree/master/Meetups/20160505_ra%20mat%20OpenCPS)

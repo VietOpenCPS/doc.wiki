@@ -78,8 +78,7 @@ Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
    * waiting: hồ sơ đang được chờ bổ sung giấy tờ
    * paying: hồ sơ đang được chờ thanh toán
    * processing: hồ sơ đang được xử lý
-   * done: hồ sơ đã hoàn thành xử lý (để tính finishDatetime), có thể chưa thanh toán
-   * ended: kết thúc quy trình xử lý hồ sơ (đối với nhánh hoặc cả hồ sơ chính). Sẵn sàng trả ở bộ phận một cửa
+   * ended: kết thúc quy trình xử lý hồ sơ (đối với nhánh hoặc cả hồ sơ chính). Sẵn sàng trả kết quả ở bộ phận một cửa
    * system: hồ sơ đang được hệ thống xử lý (khi trao đổi giữa frontoffice và backoffice)
    * error: hồ sơ đang có lỗi xử lí trong hệ thống
 * dossierSource: Cờ đánh dấu nguồn tạo hồ sơ, 0- nguồn tiếp nhận trực tuyến, 1- nguồn tiếp nhận mốt cửa. Khi hồ sơ được tạo ra trên hệ thống trực tuyến thì việc đồng bộ dữ liệu hồ sơ là bắt buộc. Nếu việc đồng bộ không thành công thì hệ thống phải báo lỗi.

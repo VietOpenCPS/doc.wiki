@@ -180,8 +180,18 @@ Chú ý:
 
 Các màn hình
 * Danh sách hồ sơ đã tiếp nhận, chờ chuyển xử lý
-* Danh sách hồ sơ chờ bổ sung
-* Danh sách hồ sơ chờ trả kết quả
-* Danh sách hồ sơ đang xử lý, rút hồ sơ
-* Nhập bổ sung hồ sơ, đối chiếu kết quả
-* 
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/23processmgtonegatedossierlist.png)
+* Màn hình lựa chọn thủ tục tiếp nhận hồ sơ
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/23processmgtonegateservicelist.png)
+* Màn hình tiếp nhận hồ sơ mới
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/23processmgtonegatedossieredit.png)
+* Màn hình thành phần hồ sơ được tiếp nhận
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/23processmgtonegatedossierpartedit.png)
+* Màn hình xem lịch sử xử lý hồ sơ
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/23processmgtonegatedossierhistory.png)
+* Màn hình danh sách kết quả cần trả
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/23processmgtonegatereturnlist.png)
+* Màn hình thực hiện trả kết quả
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/23processmgtonegatedossierreturn.png)
+* Màn hình báo thực hiện trả kết quả thành công
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/23processmgtonegatedossierreturnsuccess.png)

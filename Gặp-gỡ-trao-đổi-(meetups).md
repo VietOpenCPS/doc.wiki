@@ -1,3 +1,25 @@
+**19/05/2016**  Họp nhóm test của OpenCPS
+
+Thời gian: 9h-11h, 14h-16h
+
+Thành phần tham gia: 
+
+*FDS:
+- Đặng Thị Trà Giang: giangdt@fds.vn
+
+*Bitsco:
+- Trần Thị Mến: tranmentb@gmail.com
+- Nguyễn Thu Thủy: thuynt@bitsco.com.vn 
+
+*VidaGis:
+- Nguyễn Hồng Phương: phuongnh@vidagis.com
+- Duy Mạnh: manhtd@vidagis.com
+
+Nội dung cuộc họp:
+- Hướng dẫn sử dụng phần mềm OpenCPS,
+- Hướng dẫn cấu hình masterdata,
+- Phân công viết hướng dẫn sử dụng và quay video hướng dẫn sử dụng [theo kịch bản demo OpenCPS v1.0.1](https://github.com/VietOpenCPS/doc/wiki/K%E1%BB%8Bch-b%E1%BA%A3n-demo-OpenCPS-v1.0.1)
+
 **18/05/2016**
 Buổi họp thứ 8 của nhóm hạ tầng + bảo mật. Chủ đề tiếp tục trao đổi về ứng dụng của Docker swarm trong việc triển khai database cluster, chia sẻ định hướng, đầu ra của nhóm hạ tầng, ... [Chi tiết nội dung buổi họp](https://github.com/VietOpenCPS/doc/wiki/H%E1%BB%8Dp-nh%C3%B3m-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-m%E1%BA%ADt-ng%C3%A0y-18-05-2016)
 
@@ -10,7 +32,7 @@ Thành phần tham gia:
   - Anh Vũ Đăng Khoa : khoavd@fds.vn
 
 * iWay:
-  - Anh Trương Anh Tuấn : tuanta@iwayvietnam.com
+  - Anh Trương Anh Tuấn : tuanta@fds.vn
   - Anh Nguyễn Văn Nguyên : nguyennv@iwayvietnam.com
 
 Nội dung buổi họp: 
@@ -283,3 +305,4 @@ Thảo luận về kiến trúc OpenCPS, cách thức tổ chức dự án và p
 
 **22/02/2016**  
 Khởi động dự án với commit đầu tiên. Thảo luận và hướng dẫn sử dụng công cụ cộng tác phát triển dự án phần mềm trên github. Các thành viên tự nghiên cứu, lập repo cá nhân để làm quen với github. `tuanta` lập trang wiki đặc tả [[nguyên tắc quản lý kho code OpenCPS trên Github]]. `khoahp` lập trang wiki [[hướng dẫn phát triển phần mềm]] cho các thành viên và [[quy tắc viết mã OpenCPS]].  
+

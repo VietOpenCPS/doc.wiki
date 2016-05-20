@@ -10,7 +10,7 @@ Thành phần tham gia:
   - Anh Vũ Đăng Khoa : khoavd@fds.vn
 
 * iWay:
-  - Anh Trương Anh Tuấn : tuanta@fds.vn
+  - Anh Trương Anh Tuấn : tuanta@iwayvietnam.com
   - Anh Nguyễn Văn Nguyên : nguyennv@iwayvietnam.com
 
 Nội dung buổi họp: 
@@ -283,4 +283,3 @@ Thảo luận về kiến trúc OpenCPS, cách thức tổ chức dự án và p
 
 **22/02/2016**  
 Khởi động dự án với commit đầu tiên. Thảo luận và hướng dẫn sử dụng công cụ cộng tác phát triển dự án phần mềm trên github. Các thành viên tự nghiên cứu, lập repo cá nhân để làm quen với github. `tuanta` lập trang wiki đặc tả [[nguyên tắc quản lý kho code OpenCPS trên Github]]. `khoahp` lập trang wiki [[hướng dẫn phát triển phần mềm]] cho các thành viên và [[quy tắc viết mã OpenCPS]].  
-

@@ -29,6 +29,14 @@ Nội dung buổi họp:
     - Truyền file lớn
     - SSO
     - OAuth2
+  
+  - Chuẩn bị tài liệu cho phần DEV của OpenCPS
+    - Cần đưa ra bộ tài liệu chuẩn để giới thiệu về OpenCPS, cách tiếp cần OpenCPS, tài liệu về hướng dẫn lập trình, tài liệu về giáo trình đào tạo Dev cho OpenCPS. Các công việc này dự kến sẽ bắt đầu từ đầu tháng 06/2016.
+  
+  - Bàn về việc quản lý các issue (bug, fix, issue..): tất cả các bug, issues, new feature đều được(bắt buộc) đưa lên trên quản lý Issue của GitHub.
+
+  - Bàn về việc quản lý các chức năng và thay đổi phiên bản (change set): anh TuanTA (iWay) sẽ tìm hiểu mô hình phù hợp cho dự án, trước mắt đề xuất theo mô hình của Fedora https://fedoraproject.org/wiki/Releases/23/ChangeSet
+
 
 **05/05/2016**
 Cộng đồng OpenCPS tổ chức Hội thảo Hợp tác xây dựng dịch vụ công trực tuyến.

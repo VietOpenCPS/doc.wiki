@@ -50,12 +50,28 @@ Về mặt kĩ thuật, OpenCPS được thiết kế như một bộ công cụ
  
 ####Liên thông dịch vụ công theo mô hình mạng lưới P2P 
 
+Trong hệ thống nền tảng dịch vụ công, việc trao đổi dữ liệu giữa các thành backend được xây dựng dựa trên chuẩn dữ liệu XML. Theo danh mục tiêu chuẩn kỹ thuật về ứng dụng công nghệ thông tin trong cơ quan nhà nước, tiêu chuẩn ebXML phiên bản 2.0 được quy định bắt buộc áp dụng dùng cho mục đích tích hợp dữ liệu trong các hệ thống.
+	Do đó, giao thức thông điệp ebXML sẽ được khai thác cho mục đích trao đổi dữ liệu về hồ sơ trong hệ thống nền tảng dịch vụ công.
+Một lược đồ dữ liệu cụ thể sẽ được xây dựng dựa trên cấu trúc ebXML để thực thi các trao đổi dữ liệu giữa các thành phần backend của dịch vụ công với các mục đích sau đây:
+Tiếp nhận hồ sơ mới hoặc bổ sung hồ sơ được chuẩn bị bởi cá nhân và tổ chức qua cổng DVC
+Gửi trả giấy tờ kết quả thực hiện thủ tục cho cá nhân, tổ chức qua cổng DVC
+Gửi các yêu cầu khác của người làm thủ tục như thực hiện rút hồ sơ, báo lỗi kết quả xử lý thủ tục
+Yêu cầu thanh toán, thực hiện và xác nhận việc thanh toán trực tuyến cho hồ sơ theo các hình thức chuyển khoản hoặc giao dịch điện tử
+Cập nhật thông tin về tình trạng xử lý của tất cả các hồ sơ được xử lý trong hệ thống phần mềm nghiệp vụ nhằm phản hồi cho các cá nhân, tổ chức, đồng thời giúp theo dõi kiểm soát tập trung quá trình thực hiện các thủ tục hành chính tại cổng DVC
+Trao đổi, cập nhật đồng bộ dữ liệu dùng chung về danh mục thủ tục hành chính, cấu trúc hồ sơ thực hiện thủ tục hành chính và các loại danh mục khác
+Gửi và nhận các dữ liệu thành phần hồ sơ và kết quả xử lý giữa các cơ quan để thực hiện liên thông nghiệp vụ trong thủ tục hành chính
+Trao đổi đồng bộ dữ liệu về kết quả thực hiện thủ tục hành chính để tham khảo sử dụng lại trong quá trình chuẩn bị hồ sơ tại cổng DVC hoặc xử lý giải quyết hồ sơ tại các hệ thống phần mềm nghiệp vụ
+
+Kiểm soát thủ tục hành chính
+
 Kết nối B2B
 Mô hình kết nối P2P
 Giao thức trao đổi dữ liệu
 
+Tích hợp thanh toán trực tuyến keypay,...
+-
+Hệ thống ECM
+
 Báo cáo dữ liệu SDMX 
 
-
-Tích hợp thanh toán trực tuyến keypay,...
-
+Tích hợp công nghệ quản lý người dùng

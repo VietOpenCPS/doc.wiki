@@ -34,6 +34,20 @@ Sử dụng chuỗi cấu hình này, OpenCPS sẽ tạo ra form đúng như m�
    * paper: số hiệu của giấy tờ chứa dữ liệu để copy.
 * Lấy từ một nguồn chia sẻ thông tin tra cứu trên Internet (ví dụ tên một doanh nghiệp sau khi đã biết mã số thuế). Cú pháp bắt đầu bằng http:// hay https://
 
+####Quy trình xử lý hồ sơ động
+
+Các hồ sơ dịch vụ công cần được tiến hành xử lý trong cơ quan theo một quy trình giải quyết cụ thể trong đó có các bước xử lý, vai trò và nội dung công việc cần phải thực hiện tại mỗi bước. Quy trình xử lý hồ sơ luôn linh hoạt theo tổ chức của cơ quan. OpenCPS được xây dựng trên cơ sở một mô tơ dùng để thực thi quy trình xử lý hồ sơ động. Mô tở này có các đặc điểm mang tình tổng quát phù hợp với quá trình giải quyết thủ tục hành chính trong các cơ quan nhà nước, cụ thể như sau:
+* Hồ sơ phải được xử lý qua các bước. Mỗi bước trong quy trình được phân công cho một vai trò phụ trách (nhóm người thực hiện).
+* Tại mỗi bước trong quy trình, người được phân công có thể lựa chọn thực hiện một trong số các thao tác khác nhau để chuyển hồ sơ sang các bước xử lý tiếp theo. Khi thực hiện thao tác cán bộ có thể lựa chọn phân công cụ thể người xử lý hồ sơ tại bước tiếp theo.   
+* Trong quá trình xử lý hồ sơ tại mỗi bước, cán bộ có thể xem và chỉnh sửa thông tin cho một hoặc một vài giấy tờ kết quả được sinh ra. Giấy tờ này cũng có thể được kí số, đóng dấu điện tử nếu có thể.    
+* Có thể quy định số ngày tối đa có thể thực hiện tại mỗi bước dùng để đánh giá mức độ đúng hạn của cán bộ xử lý hồ sơ
+* Việc cấp mã số tiếp nhận và đặt lịch hẹn trả cho mỗi hồ sơ tiếp nhận được cấu hình một cách linh hoạt trong quy trình. Người sử dụng có thể khai báo một chuỗi mẫu (pattern) để cấp mã số hồ sơ cho mỗi dịch vụ công.   
+* Có thể cấu hình dữ liệu về lệ phí và thời điểm cần thanh toán lệ phí thực hiện dịch vụ công trong quy trình xử lý. Việc thanh toán phí có thể thực hiện bằng cách nộp trực tuyến hoặc nộp trực tuyến.
+* Một thao tác trong quy trình xử lý có thể được tự động hóa, kích hoạt bởi các sự kiện hệ thống gồm lịch đồng hồ và trao đổi dữ liệu với hệ thống bên ngoài như bổ sung mới hồ sơ, báo nộp thanh toán, yêu cầu rút hồ sơ, yêu cầu chỉnh sửa giấy tờ kết quả có lỗi,... Khả năng tự động hóa này có thể định nghĩa việc liên thông quy trình xử lý hồ sơ giữa nhiều hệ thống khác nhau  
+* Quy trình xử lý động được áp dụng cho cả các hồ sơ nộp trực tuyến hoặc nộp một cửa. Không có sự đối xử phân biệt giữa hồ sơ được nộp trực tuyến và hồ sơ được nộp trực tiếp trong quy trình xử lý. Một hồ sơ nộp trực tuyến vẫn có thể được trả kết quả tại bộ phận một cửa (dịch vụ công cấp độ 3).
+
+Về mặt kĩ thuật, OpenCPS được thiết kế như một bộ công cụ BPM (Business Process Management) chuyên dụng dùng cho lĩnh vực dịch vụ công. Người dùng không phải lập trình thêm bất kì một dòng code nào để thiết lập quy trình xử lý hồ sơ theo đặc thù riêng của cơ quan. 
+ 
 ####Liên thông dịch vụ công theo mô hình mạng lưới P2P 
 
 Kết nối B2B

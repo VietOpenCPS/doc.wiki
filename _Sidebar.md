@@ -2,6 +2,7 @@
 1. [[Cài đặt sử dụng OpenCPS]]
 1. [[Kiến trúc nghiệp vụ OpenCPS]]
 1. [[Kiến trúc ứng dụng OpenCPS]]
+1. [[Giải pháp kĩ thuật công nghệ]]
 1. [[Quy trình phát triển trong dự án OpenCPS]]
 1. [[Lộ trình phát triển OpenCPS]]
 1. [[Phân tích thiết kế phần mềm OpenCPS]]

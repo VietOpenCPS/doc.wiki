@@ -54,21 +54,21 @@ Việc triển khai một hệ thống dịch vụ công tập trung trong cả 
 
 Mỗi hệ thống dịch vụ công khi triển khai được coi như là một điểm kết nối trong mạng ngang hàng (P2P). Sự tham gia của một nút trong mạng lưới là hoàn toàn độc lập với các điểm kết nối khác có trong mạng lưới. Không có bất kì một điểm kết nối nào có thể gây ra hiệu ứng "cổ chai" và có thể dẫn đến sự sụp đổ của toàn bộ hệ thống. Ngay cả điểm kết nối cổng dịch vụ công cũng chỉ được coi là một điểm đặc biệt như "rendez-vous" trong mạng P2P. Tất cả các hồ sơ thủ tục khi thực hiện sẽ được báo cáo hiện trạng xử lý lên cổng dịch vụ công. Nhưng ngay cả khi cổng dịch vụ công này không hoạt động thì nó cũng không được làm ảnh hưởng đến hoạt động bình thường của các hệ thống dịch vụ công đầu cuối.      
 
-Một lược đồ dữ liệu cụ thể sẽ được xây dựng dựa trên cấu trúc ebXML để thực thi các trao đổi dữ liệu giữa các thành phần backend của dịch vụ công với các mục đích sau đây:
-Tiếp nhận hồ sơ mới hoặc bổ sung hồ sơ được chuẩn bị bởi cá nhân và tổ chức qua cổng DVC
-Gửi trả giấy tờ kết quả thực hiện thủ tục cho cá nhân, tổ chức qua cổng DVC
-Gửi các yêu cầu khác của người làm thủ tục như thực hiện rút hồ sơ, báo lỗi kết quả xử lý thủ tục
-Yêu cầu thanh toán, thực hiện và xác nhận việc thanh toán trực tuyến cho hồ sơ theo các hình thức chuyển khoản hoặc giao dịch điện tử
-Cập nhật thông tin về tình trạng xử lý của tất cả các hồ sơ được xử lý trong hệ thống phần mềm nghiệp vụ nhằm phản hồi cho các cá nhân, tổ chức, đồng thời giúp theo dõi kiểm soát tập trung quá trình thực hiện các thủ tục hành chính tại cổng DVC
-Trao đổi, cập nhật đồng bộ dữ liệu dùng chung về danh mục thủ tục hành chính, cấu trúc hồ sơ thực hiện thủ tục hành chính và các loại danh mục khác
-Gửi và nhận các dữ liệu thành phần hồ sơ và kết quả xử lý giữa các cơ quan để thực hiện liên thông nghiệp vụ trong thủ tục hành chính
-Trao đổi đồng bộ dữ liệu về kết quả thực hiện thủ tục hành chính để tham khảo sử dụng lại trong quá trình chuẩn bị hồ sơ tại cổng DVC hoặc xử lý giải quyết hồ sơ tại các hệ thống phần mềm nghiệp vụ
+OpenCPS đưa ra một cấu trúc thông điệp dùng chung dựa trên ebXML để thực thi các trao đổi dữ liệu giữa các hệ thống dịch vụ công. Nó cho phép truyền tải các thông tin sau:
+* Gửi và nhận thông tin hồ sơ mới, giấy tờ bổ sung và kết quả xử lý trong các hệ thống dịch vụ công trực tuyến
+* Gửi các yêu cầu khác của người làm thủ tục như thực hiện rút hồ sơ, báo lỗi kết quả xử lý thủ tục
+* Yêu cầu thanh toán, thực hiện và xác nhận việc thanh toán trực tuyến cho hồ sơ theo các hình thức chuyển khoản hoặc giao dịch điện tử
+* Thông báo cập nhật thông tin về tình trạng xử lý của tất cả các hồ sơ được xử lý trong hệ thống phần mềm nghiệp vụ nhằm phản hồi cho các cá nhân, tổ chức, đồng thời giúp theo dõi kiểm soát tập trung quá trình thực hiện các thủ tục hành chính tại cổng DVC
+* Trao đổi, cập nhật đồng bộ dữ liệu về danh mục thủ tục hành chính, cấu trúc hồ sơ thực hiện thủ tục hành chính và các loại danh mục dữ liệu dùng chung khác
+* Gửi và nhận các dữ liệu thành phần hồ sơ và kết quả xử lý giữa các cơ quan để thực hiện liên thông nghiệp vụ trong thủ tục hành chính
+* Trao đổi đồng bộ dữ liệu về kết quả thực hiện thủ tục hành chính để liên thông thông tin giữa các thủ tục hành chính
 
-Kiểm soát thủ tục hành chính
+####Giám sát và kiểm soát thủ tục hành chính theo thời gian thực
+OpenCPS được thiết kế để đóng vai trò như là một công cụ hữu hiệu 
 
-Kết nối B2B
-Mô hình kết nối P2P
-Giao thức trao đổi dữ liệu
+
+####Tích hợp công nghệ 
+
 
 Tích hợp thanh toán trực tuyến keypay,...
 -

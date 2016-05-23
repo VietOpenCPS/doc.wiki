@@ -48,11 +48,13 @@ Các hồ sơ dịch vụ công cần được tiến hành xử lý trong cơ q
 
 Về mặt kĩ thuật, OpenCPS được thiết kế như một bộ công cụ BPM (Business Process Management) chuyên dụng dùng cho lĩnh vực dịch vụ công. Người dùng không phải lập trình thêm bất kì một dòng code nào để thiết lập quy trình xử lý hồ sơ theo đặc thù riêng của cơ quan. 
  
-####Liên thông dịch vụ công theo mô hình mạng lưới P2P 
+####Liên thông dịch vụ công theo mô hình B2B 
 
-Trong hệ thống nền tảng dịch vụ công, việc trao đổi dữ liệu giữa các thành backend được xây dựng dựa trên chuẩn dữ liệu XML. Theo danh mục tiêu chuẩn kỹ thuật về ứng dụng công nghệ thông tin trong cơ quan nhà nước, tiêu chuẩn ebXML phiên bản 2.0 được quy định bắt buộc áp dụng dùng cho mục đích tích hợp dữ liệu trong các hệ thống.
-	Do đó, giao thức thông điệp ebXML sẽ được khai thác cho mục đích trao đổi dữ liệu về hồ sơ trong hệ thống nền tảng dịch vụ công.
-Một lược đồ dữ liệu cụ thể sẽ được xây dựng dựa trên cấu trúc ebXML để thực thi các trao đổi dữ liệu giữa các thành phần backend của dịch vụ công với các mục đích sau đây:
+Việc triển khai một hệ thống dịch vụ công tập trung trong cả nước hay thậm chí tại một bộ ngành là hoàn toàn không khả thi do mức độ phức tạp và yêu cầu phân cấp chịu trách nhiệm quản lý giữa các cơ quan. OpenCPS được thiết kế cho phép triển khai nhiều hệ thống dịch vụ công khác nhau theo mô hình phân cấp quản lý nhưng vẫn đảm bảo sự liên thông thông tin và liên thông nghiệp vụ của các thủ tục hành chính. Theo danh mục tiêu chuẩn kỹ thuật về ứng dụng công nghệ thông tin trong cơ quan nhà nước, tiêu chuẩn ebXML phiên bản 2.0 được quy định bắt buộc áp dụng dùng cho mục đích tích hợp dữ liệu trong các hệ thống. Do đó, OpenCPS áp dụng giao thức truyền thông điệp ebXML để thực hiện trao đổi dữ liệu về hồ sơ giữa các hệ thống dịch vụ công khác nhau theo mô hình B2B (Business To Business).
+
+Mỗi hệ thống dịch vụ công khi triển khai được coi như là một điểm kết nối trong mạng ngang hàng (P2P). Sự tham gia của một nút trong mạng lưới là hoàn toàn độc lập với các điểm kết nối khác có trong mạng lưới. Không có bất kì một điểm kết nối nào có thể gây ra hiệu ứng "cổ chai" và có thể dẫn đến sự sụp đổ của toàn bộ hệ thống. Ngay cả điểm kết nối cổng dịch vụ công cũng chỉ được coi là một điểm đặc biệt như "rendez-vous" trong mạng P2P. Tất cả các hồ sơ thủ tục khi thực hiện sẽ được báo cáo hiện trạng xử lý lên cổng dịch vụ công. Nhưng ngay cả khi cổng dịch vụ công này không hoạt động thì nó cũng không được làm ảnh hưởng đến hoạt động bình thường của các hệ thống dịch vụ công đầu cuối.      
+
+Một lược đồ dữ liệu cụ thể sẽ được xây dựng dựa trên cấu trúc ebXML để thực thi các trao đổi dữ liệu giữa các thành phần backend của dịch vụ công với các mục đích sau đây:
 Tiếp nhận hồ sơ mới hoặc bổ sung hồ sơ được chuẩn bị bởi cá nhân và tổ chức qua cổng DVC
 Gửi trả giấy tờ kết quả thực hiện thủ tục cho cá nhân, tổ chức qua cổng DVC
 Gửi các yêu cầu khác của người làm thủ tục như thực hiện rút hồ sơ, báo lỗi kết quả xử lý thủ tục

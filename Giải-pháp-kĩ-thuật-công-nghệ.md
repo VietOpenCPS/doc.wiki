@@ -64,8 +64,21 @@ Mỗi hệ thống dịch vụ công khi triển khai được coi như là mộ
 * Trao đổi đồng bộ dữ liệu về kết quả thực hiện thủ tục hành chính để liên thông thông tin giữa các thủ tục hành chính
 
 ####Giám sát và kiểm soát thủ tục hành chính theo thời gian thực
-OpenCPS được thiết kế để đóng vai trò như là một công cụ hữu hiệu 
+OpenCPS được thiết kế để đóng vai trò như là một công cụ hữu hiệu hỗ trợ kiểm soát thủ tục hành chính minh bạch 
 
+Đẩy mạnh quán triệt, tuyên truyền Nghị định số 63/2010/NĐ-CP ngày ngày 08 tháng 6 năm 2010 của Chính phủ về kiểm soát thủ tục hành chính, Nghị định số 48/2013/NĐ-CP ngày 14 tháng 5 năm 2013 của Chính phủ về sửa đổi, bổ sung một số điều của các nghị định liên quan đến kiểm soát thủ tục hành chính và các văn bản của Trung ương và Ủy ban nhân dân tỉnh liên quan công tác kiểm soát thủ tục hành chính đến toàn thể cán bộ, công chức, viên chức cơ quan, đơn vị. Chỉ đạo xây dựng và tổ chức thực hiện có hiệu quả Kế hoạch kiểm soát thủ tục hành chính của sở, ngành, địa phương, gắn công tác kiểm soát thủ tục hành chính với công tác cải cách hành chính.
+
+2. Duy trì, thực hiện nghiêm việc niêm yết, công khai các thủ tục hành chính thuộc thẩm quyền giải quyết đã được Chủ tịch Ủy ban nhân dân tỉnh công bố tại trụ sở của cơ quan, đơn vị theo đúng quy định. Tổ chức kiểm soát chặt chẽ việc giải quyết thủ tục hành chính, tăng cường sự phối hợp giữa các cấp, các ngành trong việc giải quyết thủ tục hành chính cho tổ chức, cá nhân.
+
+3. Chỉ đạo thực hiện việc cập nhật, thống kê những thủ tục hành chính mới ban hành, thủ tục hành chính sửa đổi, bổ sung, thay thế hoặc bị hủy bỏ, bãi bỏ thuộc phạm vi chức năng quản lý của sở, ban, ngành (ở cả 3 cấp từ cấp tỉnh đến cấp xã) để trình Chủ tịch Ủy ban nhân dân tỉnh công bố theo đúng quy định.
+
+4. Các sở, ban, ngành được giao nhiệm vụ chủ trì xây dựng dự thảo các văn bản quy phạm pháp luật có quy định về thủ tục hành chính phải tổ chức thực hiện nghiêm túc việc đánh giá tác động, tính toán chi phí tuân thủ thủ tục hành chính và gửi lấy ý kiến Sở Tư pháp theo quy định.
+
+5. Chỉ đạo, tổ chức việc tiếp nhận, xử lý kịp thời các phản ánh, kiến nghị của cá nhân, tổ chức về quy định hành chính thuộc thẩm quyền và trách nhiệm được phân công.
+
+6. Tăng cường kiểm tra và tự kiểm tra công tác giải quyết thủ tục hành chính để kịp thời phát hiện, chấn chỉnh, xử lý nghiêm hành vi nhũng nhiễu, tiêu cực, gây phiền hà trong giải quyết thủ tục hành chính.
+
+7. Đẩy mạnh xây dựng, áp dụng quy trình ISO theo tiêu chuẩn Việt Nam TCVN ISO 9001:2008 kết hợp với ứng dụng công nghệ thông tin vào việc tiếp nhận, giải quyết thủ tục hành chính; từng bước triển khai thực hiện cung cấp các dịch vụ công trực tuyến ở mức độ 3 trở lên.
 
 ####Tích hợp công nghệ 
 

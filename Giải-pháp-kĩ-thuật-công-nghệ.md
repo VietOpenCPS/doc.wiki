@@ -74,9 +74,10 @@ OpenCPS được thiết kế để đóng vai trò như là một công cụ h�
 ####Tích hợp nhiều thành phần công nghệ lõi
 OpenCPS được xây dựng tích hợp với nhiều thành phần công nghệ lõi do bên thứ 3 phát triển để tạo thành một hệ sinh thái sản phẩm. Hệ sinh thái sẽ tạo ra các dịch vụ tiện ích tốt nhất đưa tới tay người dùng. Cụ thể các công nghệ sau đây sẽ được tích hợp và kiểm thử đầy đủ trước khi đưa tới người dùng. 
 * Cổng dịch vụ thanh toán trực tuyến của bên thứ 3 (ví dụ: [keypay](https://www.keypay.gov.vn/),...). Qua đó người dùng sẽ có nhiều lựa chọn cho thanh toán từ xa hơn thay vì chỉ có duy nhất hình thức thanh toán bằng hóa đơn chuyển khoản qua ngân hàng.
-* Hệ thống quản lý hóa đơn điện tử có mã xác thực của một nhà cung cấp thứ 3 (ví dụ: [e-invoice](https://vdc2.e-invoice.vn/),...)
+* Hệ thống quản lý hóa đơn điện tử có mã xác thực của một nhà cung cấp thứ 3 (ví dụ: [e-invoice](https://vdc2.e-invoice.vn/),...). Qua đó người dùng có thể dùng hóa đơn điện tử để làm việc với cơ quan thuế của nhà nước
 * Hệ thống chứng thực chữ kí số của Ban cơ yếu CP (dành cho cơ quan nhà nước) và của các doanh nghiệp cung cấp CA (dành cho các cá nhân và tổ chức)
 * Hệ thống quản lý quản lý văn bản, quản lý hồ sơ điện tử ECM (Enterprise Content Management). Các hồ sơ điện tử được phát sinh trong dịch vụ công sẽ được sắp xếp, đánh chỉ mục một cách khoa học trong hệ thống ECM để người dùng có thể tìm kiếm tra cứu một cách dễ dàng thông qua giao diện riêng và đồng thời có thể truy cập từ bất kì một ứng dụng nào trong cơ quan mà không phải làm thêm thao tác thu thập tổ chức lưu trữ dữ liệu.  
 * Hệ thống quản lý điều hành, tiện ích liên lạc, lập lịch công việc thông qua các ứng dụng email và OTT trên thiết bị di động
+* Hệ thống tổng đài chăm sóc khách hàng, hỗ trợ trực tuyến cho người dân và doanh nghiệp trong quá trình thực hiện dịch vụ công.
 
 ####Hệ thống quản lý tài khoản và xác thực người dùng mở

@@ -50,11 +50,11 @@ Về mặt kĩ thuật, OpenCPS được thiết kế như một bộ công cụ
  
 ####Liên thông dịch vụ công theo mô hình B2B 
 
-Việc triển khai một hệ thống dịch vụ công tập trung trong cả nước hay thậm chí tại một bộ ngành là hoàn toàn không khả thi do mức độ phức tạp và yêu cầu phân cấp chịu trách nhiệm quản lý giữa các cơ quan. OpenCPS được thiết kế cho phép triển khai nhiều hệ thống dịch vụ công khác nhau theo mô hình phân cấp quản lý nhưng vẫn đảm bảo sự liên thông thông tin và liên thông nghiệp vụ của các thủ tục hành chính. Theo danh mục tiêu chuẩn kỹ thuật về ứng dụng công nghệ thông tin trong cơ quan nhà nước, tiêu chuẩn ebXML phiên bản 2.0 được quy định bắt buộc áp dụng dùng cho mục đích tích hợp dữ liệu trong các hệ thống. Do đó, OpenCPS áp dụng giao thức truyền thông điệp ebXML để thực hiện trao đổi dữ liệu về hồ sơ giữa các hệ thống dịch vụ công khác nhau theo mô hình B2B (Business To Business).
+Việc triển khai một hệ thống dịch vụ công tập trung trong cả nước hay thậm chí tại một bộ ngành là hoàn toàn không khả thi do mức độ phức tạp và yêu cầu phân cấp chịu trách nhiệm quản lý giữa các cơ quan. OpenCPS được thiết kế cho phép triển khai nhiều hệ thống dịch vụ công khác nhau theo mô hình phân cấp quản lý nhưng vẫn đảm bảo sự liên thông thông tin và liên thông nghiệp vụ của các thủ tục hành chính. Theo danh mục tiêu chuẩn kỹ thuật về ứng dụng công nghệ thông tin trong cơ quan nhà nước, tiêu chuẩn [ebXML](http://www.ebxml.org/) phiên bản 2.0 được quy định bắt buộc áp dụng dùng cho mục đích tích hợp dữ liệu trong các hệ thống. Do đó, OpenCPS áp dụng giao thức truyền thông điệp ebXML để thực hiện trao đổi dữ liệu về hồ sơ giữa các hệ thống dịch vụ công khác nhau theo mô hình B2B (Business To Business).
 
 Mỗi hệ thống dịch vụ công khi triển khai được coi như là một điểm kết nối trong mạng ngang hàng (P2P). Sự tham gia của một nút trong mạng lưới là hoàn toàn độc lập với các điểm kết nối khác có trong mạng lưới. Không có bất kì một điểm kết nối nào có thể gây ra hiệu ứng "cổ chai" và có thể dẫn đến sự sụp đổ của toàn bộ hệ thống. Ngay cả điểm kết nối cổng dịch vụ công cũng chỉ được coi là một điểm đặc biệt như "rendez-vous" trong mạng P2P. Tất cả các hồ sơ thủ tục khi thực hiện sẽ được báo cáo hiện trạng xử lý lên cổng dịch vụ công. Nhưng ngay cả khi cổng dịch vụ công này không hoạt động thì nó cũng không được làm ảnh hưởng đến hoạt động bình thường của các hệ thống dịch vụ công đầu cuối.      
 
-OpenCPS đưa ra một cấu trúc thông điệp dùng chung dựa trên ebXML để thực thi các trao đổi dữ liệu giữa các hệ thống dịch vụ công. Nó cho phép truyền tải các thông tin sau:
+OpenCPS đưa ra một cấu trúc thông điệp dùng chung dựa trên [ebXML](http://www.ebxml.org/) để thực thi các trao đổi dữ liệu giữa các hệ thống dịch vụ công. Nó cho phép truyền tải các thông tin sau:
 * Gửi và nhận thông tin hồ sơ mới, giấy tờ bổ sung và kết quả xử lý trong các hệ thống dịch vụ công trực tuyến
 * Gửi các yêu cầu khác của người làm thủ tục như thực hiện rút hồ sơ, báo lỗi kết quả xử lý thủ tục
 * Yêu cầu thanh toán, thực hiện và xác nhận việc thanh toán trực tuyến cho hồ sơ theo các hình thức chuyển khoản hoặc giao dịch điện tử
@@ -73,11 +73,10 @@ OpenCPS được thiết kế để đóng vai trò như là một công cụ h�
 
 ####Tích hợp nhiều thành phần công nghệ lõi
 OpenCPS được xây dựng tích hợp với nhiều thành phần công nghệ lõi do bên thứ 3 phát triển để tạo thành một hệ sinh thái sản phẩm. Hệ sinh thái sẽ tạo ra các dịch vụ tiện ích tốt nhất đưa tới tay người dùng. Cụ thể các công nghệ sau đây sẽ được tích hợp và kiểm thử đầy đủ trước khi đưa tới người dùng. 
-* Cổng thanh toán trực tuyến keypay và của các nhà cung cấp khác. Qua đó người dùng sẽ có nhiều lựa chọn cho thanh toán từ xa hơn thay vì chỉ có duy nhất hình thức thanh toán bằng hóa đơn chuyển khoản qua ngân hàng.
-* Hệ thống quản lý hóa đơn điện tử có mã xác thực của một nhà cung cấp thứ 3
+* Cổng dịch vụ thanh toán trực tuyến của bên thứ 3 (ví dụ: [keypay](https://www.keypay.gov.vn/),...). Qua đó người dùng sẽ có nhiều lựa chọn cho thanh toán từ xa hơn thay vì chỉ có duy nhất hình thức thanh toán bằng hóa đơn chuyển khoản qua ngân hàng.
+* Hệ thống quản lý hóa đơn điện tử có mã xác thực của một nhà cung cấp thứ 3 (ví dụ: [e-invoice](https://vdc2.e-invoice.vn/),...)
 * Hệ thống chứng thực chữ kí số của Ban cơ yếu CP (dành cho cơ quan nhà nước) và của các doanh nghiệp cung cấp CA (dành cho các cá nhân và tổ chức)
 * Hệ thống quản lý quản lý văn bản, quản lý hồ sơ điện tử ECM (Enterprise Content Management). Các hồ sơ điện tử được phát sinh trong dịch vụ công sẽ được sắp xếp, đánh chỉ mục một cách khoa học trong hệ thống ECM để người dùng có thể tìm kiếm tra cứu một cách dễ dàng thông qua giao diện riêng và đồng thời có thể truy cập từ bất kì một ứng dụng nào trong cơ quan mà không phải làm thêm thao tác thu thập tổ chức lưu trữ dữ liệu.  
 * Hệ thống quản lý điều hành, tiện ích liên lạc, lập lịch công việc thông qua các ứng dụng email và OTT trên thiết bị di động
 
 ####Hệ thống quản lý tài khoản và xác thực người dùng mở
-

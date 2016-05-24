@@ -69,15 +69,15 @@ OpenCPS được thiết kế để đóng vai trò như là một công cụ h�
 * Hình thành cơ chế một cửa điện tử tiếp nhận hồ sơ trực tuyến và liên thông giữa các thủ tục trong các cơ quan nhà nước, loại bỏ sự phiền phức cho người làm thủ tục phải trực tiếp giải quyết hồ sơ ở nhiều cơ quan khác nhau cho một yêu cầu. 
 * Thúc đẩy việc chuẩn hóa quy trình tiếp nhận và xử lý hồ sơ tại các cơ quan nhà nước theo TCVN ISO 9001:2008. Quy trình này có thể thay đổi linh hoạt để phù hợp với tiến trình cải cách hành chính liên tục hiện nay tại các cơ quan nhà nước.
 * Giám sát công tác giải quyết thủ tục hành chính với các thông tin theo thời gian thực về hồ sơ quá hạn, trễ hạn để từ đó làm cơ sở kịp thời phát hiện, chấn chỉnh, xử lý nghiêm hành vi nhũng nhiễu, tiêu cực, gây phiền hà trong giải quyết thủ tục hành chính. Việc giám sát này có thể thực hiện tập trung tại cổng dịch vụ công đối với các hồ sơ kể cả được nộp trực tuyến hay nộp trực tiếp tại cơ quan nhà nước.
-* Hỗ trợ việc tiếp nhận trực tuyến các phản ánh, kiến nghị của cá nhân, tổ chức về quy định thủ tục hành chính và thống kế, đánh giá tình hình công chức xử lý hồ sơ trong cơ quan nhà nước.
+* Hỗ trợ việc tiếp nhận trực tuyến các phản ánh, kiến nghị của cá nhân, tổ chức về quy định thủ tục hành chính và thực hiện đánh giá thống kê tình hình công chức xử lý hồ sơ trong cơ quan nhà nước.
 
-####Tích hợp công nghệ 
+####Tích hợp nhiều thành phần công nghệ lõi
+OpenCPS được xây dựng tích hợp với nhiều thành phần công nghệ lõi do bên thứ 3 phát triển để tạo thành một hệ sinh thái sản phẩm. Hệ sinh thái sẽ tạo ra các dịch vụ tiện ích tốt nhất đưa tới tay người dùng. Cụ thể các công nghệ sau đây sẽ được tích hợp và kiểm thử đầy đủ trước khi đưa tới người dùng. 
+* Cổng thanh toán trực tuyến keypay và của các nhà cung cấp khác. Qua đó người dùng sẽ có nhiều lựa chọn cho thanh toán từ xa hơn thay vì chỉ có duy nhất hình thức thanh toán bằng hóa đơn chuyển khoản qua ngân hàng.
+* Hệ thống quản lý hóa đơn điện tử có mã xác thực của một nhà cung cấp thứ 3
+* Hệ thống chứng thực chữ kí số của Ban cơ yếu CP (dành cho cơ quan nhà nước) và của các doanh nghiệp cung cấp CA (dành cho các cá nhân và tổ chức)
+* Hệ thống quản lý quản lý văn bản, quản lý hồ sơ điện tử ECM (Enterprise Content Management). Các hồ sơ điện tử được phát sinh trong dịch vụ công sẽ được sắp xếp, đánh chỉ mục một cách khoa học trong hệ thống ECM để người dùng có thể tìm kiếm tra cứu một cách dễ dàng thông qua giao diện riêng và đồng thời có thể truy cập từ bất kì một ứng dụng nào trong cơ quan mà không phải làm thêm thao tác thu thập tổ chức lưu trữ dữ liệu.  
+* Hệ thống quản lý điều hành, tiện ích liên lạc, lập lịch công việc thông qua các ứng dụng email và OTT trên thiết bị di động
 
+####Hệ thống quản lý tài khoản và xác thực người dùng mở
 
-Tích hợp thanh toán trực tuyến keypay,...
--
-Hệ thống ECM
-
-Báo cáo dữ liệu SDMX 
-
-Tích hợp công nghệ quản lý người dùng

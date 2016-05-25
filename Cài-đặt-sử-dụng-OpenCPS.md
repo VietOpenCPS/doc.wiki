@@ -1,1 +1,1 @@
-> Trang này hướng dẫn mọi người cài đặt và sử dụng OpenCPS
+Tham khảo hướng dẫn tại [Hướng dẫn cài đặt OpenCPS](https://github.com/VietOpenCPS/deploy/wiki/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-tri%E1%BB%83n-khai-%E1%BB%A9ng-d%E1%BB%A5ng-OpenCPS-Offline)

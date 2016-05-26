@@ -19,7 +19,7 @@
   * Các thành phần và chức năng cơ bản trong hệ thống  
   * Cơ chế hoạt động của hệ thống MaraDB cluster  
 * Trao đổi về việc sử dụng Redhad, nhóm có đặt ra một số câu hỏi và cần được trả lời   
-  * Tại sao phải dùng Redhad? Trong khi phải mất phí mua licence  
+  * Tại sao phải dùng Redhad? Trong khi CentOS hoàn toàn miễn phí và giống hệt RHEL
   * Redhad có hỗ trợ đảm bảo tính tương thích giữa ứng dụng của OpenCPS với RedHat?  
   * Việc này nhờ anh Tuấn.TA (iWay), chuyên gia về món này góp ý  
 * Trao đổi về MariaDB cluster sử dụng Docker Swarm, cần làm một số việc sau:  

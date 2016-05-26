@@ -14,7 +14,7 @@ Các listener được tạo ra với id tương ứng như sau
 
 Cấu trúc message gửi đến kênh opencps/frontoffice/out/destination
 * Trường "dossierId": chứa mã số hồ sơ mục tiêu thực hiện action
-* Trường "fileGroupId": chứa thông tin resubmit cho phần hồ sơ riêng nào (ngầm định = 0 là cho hồ sơ chính)
+* Trường "fileGroupId": chứa thông tin cho phần hồ sơ riêng nào (ngầm định = 0 là cho hồ sơ chính)
 * Trường "action": submit - gửi hồ sơ lần đầu, change - gửi hồ sơ bổ sung, pay - gửi thông tin thanh toán, cancel - rút hồ sơ, repair - yêu cầu sửa đổi hồ sơ
 * Trường "messageInfo": nội dung ghi chú kèm theo của người dùng cho thao tác thực hiện 
 
@@ -25,10 +25,8 @@ Trình tự xử lý trong opencps.listener.SyncFromFrontOffice
 * Trường hợp submit lần đầu, thiết lập govAgencyOrganizationId với giá trị tổ chức tương ứng lấy qua serviceConfigId. Kiểm tra tất cả các filegroup và dossierfile (không bị xóa) thuộc hồ sơ để thiết lập govAgencyOrganizationId cơ quan thực hiện thủ tục và đặt cờ syncStatus = 2 đánh dấu việc đồng bộ thành công.
 * Sau khi cập nhật trạng thái thành công hồ sơ cho submit lần đầu, gửi một msg tới kênh opencps/backoffice/engine/destination để kích hoạt quy trình với action: submit và mã hồ sơ tương ứng.
 * Trường hợp change (govAgencyOrganizationId <> 0), kiểm tra các dossierfile nằm trong filegroup tương ứng (nếu có) để cập nhật govAgencyOrganizationId + syncStatus = 2.
-* Sau khi cập nhật trạng thái cho change thì gửi một msg tới kênh opencps/backoffice/engine/destination với action là resubmit, dossierId và fileGroupId tương ứng.
+* Sau khi cập nhật trạng thái cho change thì gửi một msg tới kênh opencps/backoffice/engine/destination với action là change, dossierId và fileGroupId tương ứng.
 * Cập nhật log xử lý hồ sơ theo các action tương ứng. 
-
-_Chú ý khi nhấn các nút submit hay resubmit phải kiểm tra trước điều kiện gửi hồ sơ có thỏa mãn hay không. Nếu thỏa mãn thì mới cập nhật trạng thái hồ sơ sang system và gửi thông điệp lên kênh opencps/frontoffice/out/destination_
 
 Cấu trúc message gửi đến kênh opencps/backoffice/out/destination
 * Trường processOrderId: phiếu được xử lý
@@ -56,7 +54,7 @@ _Chú ý khi khai báo các listener trên kênh opencps/backoffice/out/destinat
 Cấu trúc message gửi đến kênh opencps/backoffice/engine/destination
 * Trường "dossierId": chứa mã số hồ sơ mục tiêu thực hiện action
 * Trường "fileGroupId": chứa thông tin thành phần hồ sơ riêng cần xử lý
-* Trường "event": sự kiện kích hoạt, vd: submit, resubmit,...
+* Trường "event": sự kiện kích hoạt, vd: submit, change,...
 * Trường "processOrderId": phiếu xử lý hồ sơ (nếu có)
 * Trường "processWorkflowId": thao tác được lựa chọn (nếu có)
 * Trường "actionUserId": người thực hiện action

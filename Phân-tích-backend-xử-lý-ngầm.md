@@ -1,7 +1,7 @@
 ####Nguyên tắc chung
 Thành phần này cung cấp tất cả các loại tác vụ ngầm + tiện ích xử lý dữ liệu cho OpenCPS.
 
-Mọi quá trình ghi log, chuyển trạng thái hồ sơ phải được thực hiện bởi hệ thống ngầm. Không thực hiện ghi log bởi UI. UI chỉ được phép chuyển trạng thái thông thường sang trạng thái system.
+Mọi quá trình ghi log, chuyển trạng thái hồ sơ phải được thực hiện bởi hệ thống ngầm. Không thực hiện ghi log bởi UI. UI chỉ gửi thông điệp yêu cầu xử lý bởi backend.
   
 Frontoffice có trách nhiệm cập nhật log đối với hồ sơ. Backoffice chỉ cập nhật log của phiếu xử lý hồ sơ (actionhistory)
 

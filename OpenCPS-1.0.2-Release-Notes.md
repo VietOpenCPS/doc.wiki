@@ -10,7 +10,7 @@ Hiện tại phiên bản 1.0.2 fix bug
 * http://qa.opencps.vn/
 
 # Download
-* https://github.com/VietOpenCPS/opencps/releases/tag/1.0.1
+* https://github.com/VietOpenCPS/opencps/releases/tag/1.0.2
 
 # Report bugs
 * https://github.com/VietOpenCPS/opencps/issues

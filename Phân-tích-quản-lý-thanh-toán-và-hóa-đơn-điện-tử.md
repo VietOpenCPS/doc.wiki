@@ -25,7 +25,7 @@ Entity - paymentfile quản lý các thông tin thanh toán
 * confirmFileEntryId: file chứa thông tin chứng từ nộp (quét hoặc file text chứa thông tin trả về bởi keypay) 
 * approveDatetime: ngày giờ xác nhận thanh toán (cũng là ngày giờ lập invoice nếu có)
 * accountUserName: người xác nhận thanh toán (null nếu xác nhận tự động bởi hệ thống)
-* approveNote: thông tin xác nhận hoặc từ chối thanh toán (nếu xác nhận )
+* approveNote: thông tin xác nhận hoặc từ chối thanh toán (trạng thái 2, 3)
 * govAgencyTaxNo: mã số thuế cơ quan
 * invoiceTemplateNo: mẫu số hóa đơn
 * invoiceIssueNo: ký hiệu hóa đơn
@@ -48,7 +48,7 @@ Entity - paymentconfig cấu hình thanh toán cho dịch vụ công cho dịch 
 * keypayVersion: phiên bản
 * keypayMerchantCode: mã đại lí
 * keypaySecureKey: mã khóa bảo mật băm dữ liệu 
-
+* reportTemplate: mã jasperreport dùng để sinh biên lai in
 
 ####Portlet ID 20 - Quản lý thanh toán cho cá nhân và tổ chức
 

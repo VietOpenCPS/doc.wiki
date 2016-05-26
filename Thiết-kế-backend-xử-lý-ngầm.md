@@ -83,7 +83,7 @@ Cấu trúc message gửi đến kênh opencps/backoffice/engine/callback
 * Trường "syncStatus": kết quả đồng bộ hồ sơ, ok hoặc error
 
 Trình tự xử lý trong opencps.listener.BackOfficeProcessCallback
-* Cập nhật trạng thái của phiếu xử lý theo kết quả đồng bộ. Nếu ok thì chuyển trạng thái đúng trạng thái theo bước xử lý. Nếu là bước kết thúc thì trạng thái là "closed". Nếu kết quả error thì chuyển trạng thái phiếu xử lý là error.
+* Cập nhật trạng thái của phiếu xử lý theo kết quả đồng bộ. Nếu ok thì chuyển trạng thái đúng trạng thái theo bước xử lý. Nếu là bước kết thúc thì trạng thái là "ended". Nếu kết quả error thì chuyển trạng thái phiếu xử lý là error.
 
 _Khi phiếu xử lý có trạng thái error (do không đồng bộ được dữ liệu) thì người quản trị phải có trách nhiệm thực hiện khôi phục lỗi bằng công cụ chuyên dụng_
    

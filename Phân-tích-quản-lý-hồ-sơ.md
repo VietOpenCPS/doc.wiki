@@ -117,7 +117,7 @@ Entity - dossierlog ghi log toàn bộ quá trình xử lý hồ sơ (bao gồm 
 * messageInfo: Thông tin trao đổi xử lý hồ sơ
 * dossierStatus: Trạng thái hồ sơ sau khi thực hiện action, tham chiếu danh mục DOSSIER_STATUS
 * updateDatetime: Ngày cập nhật thông tin xử lý trạng thái hồ sơ
-* level: Mức độ cảnh báo 0-normal (màu thường), 1-warning (màu cam), 2-error (màu đỏ)
+* level: Mức độ cảnh báo 0-nhật kí (log), 1-thông báo (message), 2-báo lỗi (error)
 * syncStatus: trạng thái đồng bộ 0-không phải đồng bộ, 1-yêu cầu đồng bộ, 2-đồng bộ thành công, 3-đồng bộ bị lỗi.
 
 Entity filegroup quản lý nhóm giấy tờ trong một hồ sơ riêng

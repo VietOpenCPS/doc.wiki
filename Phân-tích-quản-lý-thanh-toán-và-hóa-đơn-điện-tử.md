@@ -2,7 +2,7 @@
 
 Entity - paymentfile quản lý các thông tin thanh toán
 
-* uuid: mã duy nhất của tài liệu được dùng trong trao đổi
+* oid: mã duy nhất của tài liệu được dùng trong trao đổi
 * dossierId: Tham chiếu hồ sơ chứa giấy tờ
 * fileGroupId: Tham chiếu thanh toán cho hồ sơ riêng, =0 tương ứng với hồ sơ chính
 * ownerUserId: Tham chiếu người sở hữu hồ sơ (kho cá nhân)

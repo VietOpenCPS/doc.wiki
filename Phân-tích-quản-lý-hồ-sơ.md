@@ -192,6 +192,8 @@ Danh mục hình vẽ:
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/13dossiermgtfrontofficedossierfileform.png)
 * Hình giao diện tải và nạp giấy tờ trong hồ sơ
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/13dossiermgtfrontofficedossierfile.png)
+* Hình giao diện xem phiên bản giấy tờ
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/13dossiermgtfrontofficedossierfileversion.png)
 * Hình giao diện xem kết quả hồ sơ
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/13dossiermgtfrontofficedossierresult.png)
 * Hình giao diện xem lịch sử giao dịch
@@ -231,4 +233,3 @@ Danh mục hình vẽ:
 ####Portlet - ID 24: Tra cứu xem log xử lý hồ sơ dành cho admin
 * Màn hình xem log xử lý hồ sơ dành cho admin
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/24dossiermgtdossierloglist.png)
-

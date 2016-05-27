@@ -40,7 +40,7 @@ Entity - serviceconfig quản lý cấu hình dịch vụ công thực hiện tr
 Việc cấu hình thành phần hồ sơ và cấu hình dịch vụ công phải giống nhau về dữ liệu giữa hệ thống backoffice và frontoffice
 
 Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
-* uuid: mã duy nhất của hồ sơ được dùng trong trao đổi
+* oid: mã duy nhất của hồ sơ được dùng trong trao đổi
 * externalRefNo: Số tham chiếu hồ sơ được thu thập thông tin từ hệ thống ngoài
 * externalRefUrl: Địa chỉ truy cập xem hồ sơ tại hệ thống bên ngoài
 * ownerOrganizationId: Ánh xạ tới tổ chức sở hữu hồ sơ (null nếu là của cá nhân)
@@ -121,7 +121,7 @@ Entity - dossierlog ghi log toàn bộ quá trình xử lý hồ sơ (bao gồm 
 * syncStatus: trạng thái đồng bộ 0-không phải đồng bộ, 1-yêu cầu đồng bộ, 2-đồng bộ thành công, 3-đồng bộ bị lỗi.
 
 Entity filegroup quản lý nhóm giấy tờ trong một hồ sơ riêng
-* uuid: mã duy nhất của nhóm hồ sơ được dùng trong trao đổi
+* oid: mã duy nhất của nhóm hồ sơ được dùng trong trao đổi
 * dossierId: Tham chiếu hồ sơ chứa giấy tờ
 * dossierPartId: Tham chiếu thành phần của hồ sơ của nhóm (chỉ áp dụng cho thành phần hồ sơ riêng)
 * displayName: Tên hiển thị nhóm
@@ -129,7 +129,7 @@ Entity filegroup quản lý nhóm giấy tờ trong một hồ sơ riêng
 * syncStatus: trạng thái đồng bộ: 0-chưa cần đồng bộ, 1-yêu cầu đồng bộ, 2-đồng bộ thành công, 3-đồng bộ bị lỗi.
 
 Entity dossierfile quản lý các giấy tờ trong một hồ sơ
-* uuid: mã duy nhất của tài liệu được dùng trong trao đổi
+* oid: mã duy nhất của tài liệu được dùng trong trao đổi
 * dossierId: Tham chiếu hồ sơ chứa giấy tờ
 * dossierPartId: Tham chiếu thành phần của hồ sơ
 * templateFileNo: Mã kí hiệu của mẫu giấy tờ (lấy theo thành phần hồ sơ)

@@ -60,6 +60,7 @@
 3. Lê Tiến Dũng | dunglt@fds.vn | dunglt91 | Thành viên
 4. Đinh Văn Quang |dinhquang1310@gmail.com| dinhquang1310| Thành viên
 5. Nguyễn Xuân Trường|truongnx060405@gmail.com| Thành viên
+6. Trần Hồ|hptvl88@gmail.com| Thành viên
 
 **NHÓM LẬP TRÌNH FRONTEND-NUKEVIET:**
 

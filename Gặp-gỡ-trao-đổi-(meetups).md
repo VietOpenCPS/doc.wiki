@@ -1,3 +1,52 @@
+**30/05/2016**  Họp thống nhất các công việc cần làm đến 15/6/2016
+
+Thời gian: 17h30 - 18h30
+
+Địa điểm: Phòng họp công ty FDS
+
+Thành phần tham gia:
+- Tạ Tuấn Anh: FDS
+- Vũ Đăng Khoa: FDS
+- Nguyễn Thành Trung: FDS
+- Vũ Minh Cương: FDS
+- Đặng Thị Trà Giang: FDS
+- Tạ Hữu Bình: FDS
+- Đặng Khánh Trung: FDS
+
+Các công việc cần làm:
+
+1. qa.rc 1.0.3 -> Bug: Khoa, Tuấn Anh (30/5)
+2. Deploy Đường sắt: 
+ *  Bình (30/5)
+ *  Giang (31/5) cấp 2 cấp 3
+ *  Bình (đơn, biểu mẫu)-> Thủ tục 1-6 (3/6)
+ *  Bitsco (đơn, biểu mẫu)-> Thủ tục 7-9 (5/6), thủ tục 10-14 (15/6)
+3. Giao diện:
+ - Đường sắt (thiết kế cổng) -> Cường (12/6)
+ - OpenCPS -> Cương (theo tiến độ của dev)
+4. Dev: hoàn thiện
+ * a) Portlet: Quản lý hồ sơ + giấy tờ theo thiết kế: Anh Trung 
+ * b) Portlet xử lý hồ sơ: Anh Trung
+ * c) Portlet tìm kiếm: Đặng Khánh Trung
+ * d) Portlet thủ tục hành chính cấp 2: Anh Khoa
+ * e) Portlet backend xử lý quy trình (cấp số, hẹn trả, copy dữ liệu (Bình), trả hồ sơ, điều kiện): Anh Khoa
+ * f) Portlet thanh toán phần công dân: Đặng Khánh Trung
+ * g) Portlet thanh toán phần cán bộ: Bình
+ * h) Portlet đăng ký tài khoản, xem profile: Dũng
+ * k) Chữ ký số: Bình -> Chuyển anh Tuấn Anh tài liệu để thiết kế lại.
+
+Cách thức làm việc:
+* OpenCPS: Giang, Hoa test
+* Đường sắt: Sau khi đưa lên Đường sắt thì anh Tuấn Anh sẽ review lại.
+* Tất cả các portlet sẽ phải làm theo thiết kế.
+* Dev fix lần lượt theo chức năng, phải fix xong hết bug ở chức năng này mới chuyển sang chức năng khác.
+
+_Ghi chú:_
+* Dùng công cụ admin nhập dữ liệu
+* Giao diện đẹp, dữ liệu chuẩn, nghiệp vụ không có lỗi
+
+
+
 **19/05/2016**  Họp nhóm test của OpenCPS
 
 Thời gian: 9h-11h, 14h-16h

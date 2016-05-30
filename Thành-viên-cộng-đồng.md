@@ -25,9 +25,10 @@
 8. Công ty Cổ phần iWay  
 9. Công ty Cổ phần Công nghệ NCS
 10. Công ty Cổ phần Netnam  
-11. Công ty TNHH VELATEK
-12. Công ty TNHH Việt Nam Đan Mạch (VidaGIS)
-13. Công ty Cổ phần phát triển nguồn mở Việt Nam (VINADES)
+11. Công ty CP Đầu tư và Phát triển Công nghệ Tâm Việt
+12. Công ty TNHH VELATEK
+13. Công ty TNHH Việt Nam Đan Mạch (VidaGIS)
+14. Công ty Cổ phần phát triển nguồn mở Việt Nam (VINADES)
 
 **BAN ĐIỀU HÀNH LÂM THỜI**
 

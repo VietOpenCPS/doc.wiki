@@ -2,7 +2,7 @@
 - Hoàn thiện phần xử lý backend cho việc xử lý các luồng quy trình, bổ xung, hủy, tích hợp thanh toán
 - Hoàn thiện chức năng tìm kiếm ngoài màn hình chính
 
-# NÂNG CẤP GIAO DIỆN:
+# Nâng cấp giao diện
 - Giao diện màn hình chọn thủ tục để nộp hồ sơ của công dân, doanh nghiệp
 - Giao diện màn hình thông tin hồ sơ của công dân, doanh nghiệp
 - Giao diện màn hình quản lý hồ sơ của công dân, doanh nghiệp

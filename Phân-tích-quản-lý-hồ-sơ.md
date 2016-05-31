@@ -131,6 +131,8 @@ Entity filegroup quản lý nhóm giấy tờ trong một hồ sơ riêng
 Entity dossierfile quản lý các giấy tờ trong một hồ sơ
 * oid: mã duy nhất của tài liệu được dùng trong trao đổi
 * dossierId: Tham chiếu hồ sơ chứa giấy tờ
+* serviceDomainIndex: Chuỗi tham chiếu lĩnh vực dùng để tìm kiếm theo cây danh mục
+* serviceAdministrationIndex: Chuỗi tham chiếu cấp hành chính dùng để tìm kiếm theo cây
 * dossierPartId: Tham chiếu thành phần của hồ sơ
 * templateFileNo: Mã kí hiệu của mẫu giấy tờ (lấy theo thành phần hồ sơ)
 * groupFileId: Tham chiếu nhóm giấy tờ trong hồ sơ

@@ -16,13 +16,7 @@ Thành phần tham gia:
 Các công việc cần làm:
 
 1. qa.rc 1.0.3 -> Bug: Khoa, Tuấn Anh (30/5)
-2. Deploy Đường sắt: 
- *  Bình (30/5)
- *  Giang (31/5) cấp 2 cấp 3
- *  Bình (đơn, biểu mẫu)-> Thủ tục 1-6 (3/6)
- *  Bitsco (đơn, biểu mẫu)-> Thủ tục 7-9 (5/6), thủ tục 10-14 (15/6)
-3. Giao diện:
- - Đường sắt (thiết kế cổng) -> Cường (12/6)
+2. Giao diện:
  - OpenCPS -> Cương (theo tiến độ của dev)
 4. Dev: hoàn thiện
  * a) Portlet: Quản lý hồ sơ + giấy tờ theo thiết kế: Anh Trung 
@@ -37,7 +31,6 @@ Các công việc cần làm:
 
 Cách thức làm việc:
 * OpenCPS: Giang, Hoa test
-* Đường sắt: Sau khi đưa lên Đường sắt thì anh Tuấn Anh sẽ review lại.
 * Tất cả các portlet sẽ phải làm theo thiết kế.
 * Dev fix lần lượt theo chức năng, phải fix xong hết bug ở chức năng này mới chuyển sang chức năng khác.
 

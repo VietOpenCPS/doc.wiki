@@ -46,7 +46,7 @@ Chọn `Configure installed Liferay SDK Plugin > Add` xuất hiện hộp thoạ
 * Chọn cấu hình Runtime Enviroment, trên Eclipse chọn `Window > Preferences > Liferay > Create a new Liferay runtime environment` hộp thoại xuất hiện chọn `Liferay v6.2 CE (Tomcat 7)` nhấn `next` chọn đường dẫn đến server Tomcat đã được tải về và giải nén. Thông thường đưọc đặt tại thư mục `[path-to-workspace]\workspace\`
 
 ![Cấu hình Runtime environment](https://farm2.staticflickr.com/1489/25430029472_c0a403885c_b.jpg)
-
+* Cuối cùng thực hiện import opencps-hook và opencps-portlet và thực hiện build và deploy lên máy chủ (server).
 * Lưu ý: Sau khi build các file service.xml nếu gặp lỗi như hình ![](https://github.com/VietOpenCPS/doc/blob/master/imgs/ivy.jpg)
 Ta phải thực hiện đổi đường links của ivy.jar.url nằm trong `[path-to-workspace]\workspace\opencps\buld.properties` với giá trị như sau : 
 `https://repository.liferay.com/nexus/content/repositories/liferay-public-snapshots/com/liferay/org.apache.ivy/${ivy.version}/org.apache.ivy-${ivy.version}.jar` 

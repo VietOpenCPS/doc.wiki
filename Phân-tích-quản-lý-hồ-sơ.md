@@ -235,3 +235,7 @@ Danh mục hình vẽ:
 ####Portlet - ID 24: Tra cứu xem log xử lý hồ sơ dành cho admin
 * Màn hình xem log xử lý hồ sơ dành cho admin
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/24dossiermgtdossierloglist.png)
+
+####Portlet - ID 25: Danh sách hồ sơ xử lý
+* Màn hình danh sách hồ sơ mới tiếp nhận, hồ sơ mới hoàn thành, hồ sơ đang quá hạn,...
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/25dossiermgtdossiermonitoringnewlist.png)

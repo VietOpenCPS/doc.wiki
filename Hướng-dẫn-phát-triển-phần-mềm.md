@@ -31,7 +31,9 @@ Các bước thực hiện cấu hình phát triển với Eclipse:
 
 * Trên Eclipse ta trỏ workspace vào thư mục `[path-to-workspace]\workspace\`. 
 
-* Giải nén tệp Liferay Plugin SDK đã tải về và copy toàn bộ nội dung thư mục và tệp bên trong vào thư mục `[path-to-workspace]\workspace\opencps`.
+* Giải nén tệp Liferay Plugin SDK đã tải về và copy toàn bộ nội dung thư mục và tệp bên trong (ngoại trừ 3 thư mục portlet, ext, hook) vào thư mục `[path-to-workspace]\workspace\opencps`.
+
+* Tìm vào 3 thư mục hook, portlet, ext của Liferay Plugin SDK coppy toàn bộ các file vào 3 thư mục tương ứng của `[path-to-workspace]\workspace\opencps`.
 
 * Trên Eclipse chọn `Window > Preferences > Liferay` sẽ xuất hiện hộp thoại như hình dưới
 
@@ -45,4 +47,8 @@ Chọn `Configure installed Liferay SDK Plugin > Add` xuất hiện hộp thoạ
 
 ![Cấu hình Runtime environment](https://farm2.staticflickr.com/1489/25430029472_c0a403885c_b.jpg)
 
+* Lưu ý: Sau khi build các file service.xml nếu gặp lỗi như hình ![](https://github.com/VietOpenCPS/doc/blob/master/imgs/ivy.jpg)
+Ta phải thực hiện đổi đường links của ivy.jar.url nằm trong `[path-to-workspace]\workspace\opencps\buld.properties` với giá trị như sau : `_https://repository.liferay.com/nexus/content/repositories/liferay-public-snapshots/com/liferay/org.apache.ivy/${ivy.version}/org.apache.ivy-${ivy.version}.jar_` , và đổi `_ivy.version=2.4.0_`
+![](https://github.com/VietOpenCPS/doc/blob/master/imgs/ivylink.png)
+![](https://github.com/VietOpenCPS/doc/blob/master/imgs/ivyver.png)
 ###3. Cách deploy sản phẩm

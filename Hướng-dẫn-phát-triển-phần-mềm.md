@@ -7,7 +7,7 @@ OpenCPS là một dự án được phát triển trên nền mã nguồn mở L
 - JDK 7u79 - Môi trường Java cho phát triển dự án. [Tải về - Chọn phiên bản theo máy phát triển] |(http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html) | [Link 2] (http://4share.vn/f/5165666668646463/jdk-7u79-linux-x64.rpm )
 - MySQL - Hệ quản trị cơ sở dữ liệu cho dự án. [Tải về - Chọn phiên bản theo máy phát triển] (http://dev.mysql.com/downloads/mysql/) | [Link 2] (http://4share.vn/f/4c787b7b75797974/mysql-workbench-community-6.3.6-1.fc23.x86_64.rpm)
 - Library : [https://sourceforge.net/projects/opencps/files/library.zip/download](library)
-- File cấu hình : [https://sourceforge.net/projects/opencps/files/build-common-plugin.xml/download](build-common-plugin.xml)
+- File cấu hình (build-common-plugin.xml) : [https://sourceforge.net/projects/opencps/files/build-common-plugin.xml/download](build-common-plugin.xml)
 
 ###2. Các bước cấu hình môi trường phát triển
 

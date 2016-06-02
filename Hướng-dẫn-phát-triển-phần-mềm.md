@@ -64,7 +64,7 @@ Chọn `Configure installed Liferay SDK Plugin > Add` xuất hiện hộp thoạ
 ![build-taglib từ opencps-portlet](https://github.com/VietOpenCPS/doc/blob/master/imgs/buildtaglib.png)
 * Cuối cùng và thực hiện deploy lên máy chủ (server).
 * Lưu ý: Sau khi build các file service.xml nếu gặp lỗi như hình ![](https://github.com/VietOpenCPS/doc/blob/master/imgs/ivy.jpg)
-Ta phải thực hiện đổi đường links của ivy.jar.url nằm trong `[path-to-workspace]\workspace\opencps\buld.properties` 
+Ta phải thực hiện đổi đường links của ivy.jar.url nằm trong `[path-to-workspace]\workspace\opencps\build.properties` 
 
 với giá trị như sau : 
 

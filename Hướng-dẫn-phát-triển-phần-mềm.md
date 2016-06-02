@@ -8,7 +8,9 @@ OpenCPS là một dự án được phát triển trên nền mã nguồn mở L
 - MySQL - Hệ quản trị cơ sở dữ liệu cho dự án. [Tải về - Chọn phiên bản theo máy phát triển] (http://dev.mysql.com/downloads/mysql/) | [Link 2] (http://4share.vn/f/4c787b7b75797974/mysql-workbench-community-6.3.6-1.fc23.x86_64.rpm)
 - Library : [https://sourceforge.net/projects/opencps/files/library.zip/download](library)
 - File cấu hình : [https://sourceforge.net/projects/opencps/files/build-common-plugin.xml/download](build-common-plugin.xml)
+
 ###2. Các bước cấu hình môi trường phát triển
+
 2.1. Mô hình lưu trữ tổ chức code của dự án
 ![Mô hình tổ chức code](https://farm2.staticflickr.com/1511/25451526761_c6352214e1_o_d.png)
 
@@ -62,8 +64,11 @@ Chọn `Configure installed Liferay SDK Plugin > Add` xuất hiện hộp thoạ
 * Lưu ý: Sau khi build các file service.xml nếu gặp lỗi như hình ![](https://github.com/VietOpenCPS/doc/blob/master/imgs/ivy.jpg)
 Ta phải thực hiện đổi đường links của ivy.jar.url nằm trong `[path-to-workspace]\workspace\opencps\buld.properties` với giá trị như sau : 
 `https://repository.liferay.com/nexus/content/repositories/liferay-public-snapshots/com/liferay/org.apache.ivy/${ivy.version}/org.apache.ivy-${ivy.version}.jar` 
-và đổi ivy version với giá trị: 
+
+và đổi ivy version với giá trị:
+ 
 `_ivy.version=2.4.0_`
+
 ![](https://github.com/VietOpenCPS/doc/blob/master/imgs/ivylink.png)
 ![](https://github.com/VietOpenCPS/doc/blob/master/imgs/ivyver.png)
 ###3. Cách deploy sản phẩm

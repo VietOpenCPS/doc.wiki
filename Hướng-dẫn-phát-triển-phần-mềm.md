@@ -6,7 +6,8 @@ OpenCPS là một dự án được phát triển trên nền mã nguồn mở L
 - IDE Eclipse with Liferay SDK Plugin - Phiên bản eclipse tích hợp plugin SDK của Liferay. [Tải về - Linux 32 bit] (https://sourceforge.net/projects/lportal/files/Liferay%20IDE/2.2.4%20GA5/liferay-ide-eclipse-linux-x32-2.2.4-ga5-201507230603.tar.gz/download) | [Tải về - Linux 64 bit] (https://sourceforge.net/projects/lportal/files/Liferay%20IDE/2.2.4%20GA5/liferay-ide-eclipse-linux-x64-2.2.4-ga5-201507230603.tar.gz/download) | [Tải về - Window 32 bit] (https://sourceforge.net/projects/lportal/files/Liferay%20IDE/2.2.4%20GA5/liferay-ide-eclipse-windows-x32-2.2.4-ga5-201507230603.zip/download) | [Tải về - Window 64 bit] (https://sourceforge.net/projects/lportal/files/Liferay%20IDE/2.2.4%20GA5/liferay-ide-eclipse-windows-x64-2.2.4-ga5-201507230603.zip/download) | [Tải về - MacOX 64 bit] (https://sourceforge.net/projects/lportal/files/Liferay%20IDE/2.2.4%20GA5/liferay-ide-eclipse-macosx-x64-2.2.4-ga5-201507230603.tar.gz/download) | [Link 2] (http://4share.vn/f/457172727c707076/liferay-ide-eclipse-linux-x64-2.2.4-ga5-201507230603.tar.gz )
 - JDK 7u79 - Môi trường Java cho phát triển dự án. [Tải về - Chọn phiên bản theo máy phát triển] |(http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html) | [Link 2] (http://4share.vn/f/5165666668646463/jdk-7u79-linux-x64.rpm )
 - MySQL - Hệ quản trị cơ sở dữ liệu cho dự án. [Tải về - Chọn phiên bản theo máy phát triển] (http://dev.mysql.com/downloads/mysql/) | [Link 2] (http://4share.vn/f/4c787b7b75797974/mysql-workbench-community-6.3.6-1.fc23.x86_64.rpm)
-
+- Library : [https://sourceforge.net/projects/opencps/files/library.zip/download](library)
+- File cấu hình : [https://sourceforge.net/projects/opencps/files/build-common-plugin.xml/download](build-common-plugin.xml)
 ###2. Các bước cấu hình môi trường phát triển
 2.1. Mô hình lưu trữ tổ chức code của dự án
 ![Mô hình tổ chức code](https://farm2.staticflickr.com/1511/25451526761_c6352214e1_o_d.png)
@@ -35,6 +36,10 @@ Các bước thực hiện cấu hình phát triển với Eclipse:
 
 * Tìm vào 3 thư mục hook, portlet, ext của Liferay Plugin SDK coppy toàn bộ các file vào 3 thư mục tương ứng của `[path-to-workspace]\workspace\opencps`.
 
+* Thay thế build-common-plugin.xml vào `[path-to-workspace]\workspace\opencps`.
+
+* Giải nén Library.zip vào thư mục `[path-to-workspace]\workspace\opencps\opencps-portlet\docroot\WEB-INF\lib`. Thay thế tất cả các file nếu bị hỏi.
+
 * Trên Eclipse chọn `Window > Preferences > Liferay` sẽ xuất hiện hộp thoại như hình dưới
 
 ![Cấu hình Liferay SDK Plugin] (https://farm2.staticflickr.com/1453/24921531983_12af89f54e_b.jpg).
@@ -46,6 +51,13 @@ Chọn `Configure installed Liferay SDK Plugin > Add` xuất hiện hộp thoạ
 * Chọn cấu hình Runtime Enviroment, trên Eclipse chọn `Window > Preferences > Liferay > Create a new Liferay runtime environment` hộp thoại xuất hiện chọn `Liferay v6.2 CE (Tomcat 7)` nhấn `next` chọn đường dẫn đến server Tomcat đã được tải về và giải nén. Thông thường đưọc đặt tại thư mục `[path-to-workspace]\workspace\`
 
 ![Cấu hình Runtime environment](https://farm2.staticflickr.com/1489/25430029472_c0a403885c_b.jpg)
+
+* Thực hiện build tất cả các file service.xml
+
+* Mở Ant build và thực hiện build hook. Sau đó build taglib ở opencps-portlet theo thứ tự build compile -> build-taglib. Cụ thể như hình duới:
+
+![complie từ opencps-portlet](https://github.com/VietOpenCPS/doc/blob/master/imgs/compile.png)
+![build-taglib từ opencps-portlet](https://github.com/VietOpenCPS/doc/blob/master/imgs/buildtaglib.png)
 * Cuối cùng thực hiện import opencps-hook và opencps-portlet và thực hiện build và deploy lên máy chủ (server).
 * Lưu ý: Sau khi build các file service.xml nếu gặp lỗi như hình ![](https://github.com/VietOpenCPS/doc/blob/master/imgs/ivy.jpg)
 Ta phải thực hiện đổi đường links của ivy.jar.url nằm trong `[path-to-workspace]\workspace\opencps\buld.properties` với giá trị như sau : 

@@ -54,13 +54,15 @@ Chọn `Configure installed Liferay SDK Plugin > Add` xuất hiện hộp thoạ
 
 ![Cấu hình Runtime environment](https://farm2.staticflickr.com/1489/25430029472_c0a403885c_b.jpg)
 
+* Thực hiện import opencps-hook và opencps-portlet
+
 * Thực hiện build tất cả các file service.xml
 
 * Mở Ant build và thực hiện build hook. Sau đó build taglib ở opencps-portlet theo thứ tự build compile -> build-taglib. Cụ thể như hình duới:
 
 ![complie từ opencps-portlet](https://github.com/VietOpenCPS/doc/blob/master/imgs/compile.png)
 ![build-taglib từ opencps-portlet](https://github.com/VietOpenCPS/doc/blob/master/imgs/buildtaglib.png)
-* Cuối cùng thực hiện import opencps-hook và opencps-portlet và thực hiện build và deploy lên máy chủ (server).
+* Cuối cùng và thực hiện deploy lên máy chủ (server).
 * Lưu ý: Sau khi build các file service.xml nếu gặp lỗi như hình ![](https://github.com/VietOpenCPS/doc/blob/master/imgs/ivy.jpg)
 Ta phải thực hiện đổi đường links của ivy.jar.url nằm trong `[path-to-workspace]\workspace\opencps\buld.properties` 
 

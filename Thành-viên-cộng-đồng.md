@@ -1,6 +1,5 @@
 # DANH SÁCH THÀNH VIÊN CỘNG ĐỒNG OPENCPS
 
-
 **ĐƠN VỊ BẢO TRỢ:**
 
 1. Câu lạc bộ Phần mềm tự do nguồn mở Việt Nam (VFOSSA)
@@ -9,7 +8,6 @@
 3. MARIADB
 
 **CỘNG ĐỒNG PHỐI HỢP**
-
 1. VietOpenStack. Đại diện: anh Lê Quang Hiếu
 2. Docker Hanoi. Đại diện: anh Nguyễn Đức Cường
 
@@ -31,34 +29,33 @@
 14. Công ty Cổ phần phát triển nguồn mở Việt Nam (VINADES)
 
 **BAN ĐIỀU HÀNH**
-
-1. Tạ Tuấn Anh (FDS) 
-2. Nguyễn Kim Cương (CMCSoft)
-3. Trần Kiêm Dũng (FDS)
-4.Lê Anh Tuấn (NetNam) 
-5.Trương Anh Tuấn (iWay) 
+ 1. Tạ Tuấn Anh (FDS) 
+ 2. Nguyễn Kim Cương (CMCSoft)
+ 3. Trần Kiêm Dũng (FDS)
+ 4. Lê Anh Tuấn (NetNam) 
+ 5. Trương Anh Tuấn (iWay) 
 
 **BAN KỸ THUẬT**
-1. Tạ Tuấn Anh (FDS) 
-2. Lê Phú Cường (FDS)
-3. Tào Ngọc Định (VELATEK) 
-4. Vũ Đăng Khoa (FDS) 
-5. Hứa Đức Lâm (Bitsco) 
-6. Nguyễn Văn Nguyên (iWay)
-7. Vũ Thảo (Vinades) 
-8. Lê Anh Tuấn (NetNam)
-9. Trương Anh Tuấn (iWay) 
+ 1. Tạ Tuấn Anh (FDS) 
+ 2. Lê Phú Cường (FDS)
+ 3. Tào Ngọc Định (VELATEK) 
+ 4. Vũ Đăng Khoa (FDS) 
+ 5. Hứa Đức Lâm (Bitsco) 
+ 6. Nguyễn Văn Nguyên (iWay)
+ 7. Vũ Thảo (Vinades) 
+ 8. Lê Anh Tuấn (NetNam)
+ 9. Trương Anh Tuấn (iWay) 
 
 **BAN NGƯỜI DÙNG**
-1. Lê Phú Cường (FDS) 
-2. Ngô Thế Hiên (Trung tâm TH và TK - Bộ NN) 
-3. Nguyễn Lưu Hoàng (NetNam)
-4. Nguyễn Thế Hùng (Vinades) 
-5. Lê Văn Lợi (Viện THDN - VCCI) 
-6. Nguyễn Hồng Phương (VidaGIS) 
-7. Vũ Hồng Sơn (FDS)
-8. Hà Quốc Trung (Trung tâm Tin học - Bộ KHCN)
-9. Lê Thanh Tùng (Trung tâm CNTT - Bộ GTVT)
+ 1. Lê Phú Cường (FDS) 
+ 2. Ngô Thế Hiên (Trung tâm TH và TK - Bộ NN) 
+ 3. Nguyễn Lưu Hoàng (NetNam)
+ 4. Nguyễn Thế Hùng (Vinades) 
+ 5. Lê Văn Lợi (Viện THDN - VCCI) 
+ 6. Nguyễn Hồng Phương (VidaGIS) 
+ 7. Vũ Hồng Sơn (FDS)
+ 8. Hà Quốc Trung (Trung tâm Tin học - Bộ KHCN)
+ 9. Lê Thanh Tùng (Trung tâm CNTT - Bộ GTVT)
 
 **NHÓM GIẢI PHÁP:**
 

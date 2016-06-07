@@ -8,8 +8,8 @@
 3. MARIADB
 
 **CỘNG ĐỒNG PHỐI HỢP**
-1. VietOpenStack. Đại diện: anh Lê Quang Hiếu
-2. Docker Hanoi. Đại diện: anh Nguyễn Đức Cường
+ 1. VietOpenStack. Đại diện: anh Lê Quang Hiếu
+ 2. Docker Hanoi. Đại diện: anh Nguyễn Đức Cường
 
 **THÀNH VIÊN LÀ DOANH NGHIỆP VÀ TỔ CHỨC:**
 

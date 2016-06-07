@@ -1,3 +1,6 @@
+**01/06/2016**  Họp nhóm hạ tầng bảo mật ngày 01 06 2016
+Buổi họp thứ 9 của nhóm hạ tầng + bảo mật. Chủ đề buổi họp trao đổi về việc có nên áp dụng viêt test case vào trong ứng dụng OpenCPS, anh Lê Hiếu (Fujitsu)giới thiệu về CI/CD, ... [Chi tiết nội dung buổi họp](https://github.com/VietOpenCPS/doc/wiki/H%E1%BB%8Dp-nh%C3%B3m-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-m%E1%BA%ADt-ng%C3%A0y-01-06-2016)
+
 **30/05/2016**  Họp thống nhất các công việc cần làm đến 15/6/2016
 
 Thời gian: 17h30 - 18h30

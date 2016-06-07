@@ -30,12 +30,15 @@ Entity - serviceconfig quản lý cấu hình dịch vụ công thực hiện tr
 * serviceInfoId: Tham chiếu thủ tục hành chính
 * serviceDomainIndex: Chuỗi tham chiếu lĩnh vực dùng để tìm kiếm theo cây danh mục (lấy theo serviceInfo)
 * serviceAdministrationIndex: Chuỗi tham chiếu cấp hành chính dùng để tìm kiếm theo cây danh mục (lấy theo serviceInfo) 
-* dossierTemplateId: Tham chiếu mẫu hồ sơ thủ tục hành chính 
+* dossierTemplateId: Tham chiếu mẫu hồ sơ thủ tục hành chính (có thể null nếu dv mức độ 2) 
 * govAgencyCode: Mã cơ quan thực hiện thủ tục hành chính
 * govAgencyName: Tên cơ quan thực hiện thủ tục
+* serviceInstructions: Hướng dẫn chi tiết thực hiện dịch vụ công tại cơ quan
+* serviceLevel: mức độ cung cấp của dịch vụ công hiện có: 1-4
+* serviceMode: 1-tiếp nhận trực tuyến, 2-xử lý hồ sơ, 3-tiếp nhận&xử lý 
 * govAgencyOrganizationId: Mã organizationId trong Liferay (nếu có backoffice)
-* serviceMode: 0-inactive, 1-frontoffice, 2-backoffice, 3-front&backoffice (trường hợp backoffice, có giá trị 2 hoặc 3, thì kiểm tra govAgencyOrganizationId phải khác null)
 * serviceProcessId: để dành tham chiếu quan hệ n-1 với quy trình xử lý thủ tục (serviceprocess)
+* 
 
 Việc cấu hình thành phần hồ sơ và cấu hình dịch vụ công phải giống nhau về dữ liệu giữa hệ thống backoffice và frontoffice
 
@@ -144,6 +147,9 @@ Entity dossierfile quản lý các giấy tờ trong một hồ sơ
 * original: Cờ đánh dấu giấy tờ là giấy tờ gốc được tải lên hệ thống hoặc được trả về từ kết quả thủ tục
 * renewDatetime: Ngày giờ hồ sơ được bổ sung sau khi submit lần đầu
 * syncStatus: trạng thái đồng bộ: 0-chưa cần đồng bộ, 1-yêu cầu đồng bộ, 2-đồng bộ thành công, 3-đồng bộ bị lỗi.
+
+Entity dossierstatistics quản lý thống kê các hồ sơ
+
 
 Tham khảo yêu cầu SRS [tại đây](https://github.com/VietOpenCPS/doc/tree/master/SRS/dossiermgt)
 

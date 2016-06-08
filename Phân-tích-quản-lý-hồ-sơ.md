@@ -14,7 +14,7 @@ Entity - dossierpart quản lý cấu trúc thành phần của mẫu hồ sơ
 * partNo: Mã số thành phần, phải tương đồng giữa 2 hệ thống để trao đổi hồ sơ
 * partName: Tên hiển thị của thành phần hồ sơ
 * partTip: Mô tả hướng dẫn cho thành phần hồ sơ
-* partType: Kiểu thành phần 1: giấy nộp vào, 2: nhóm giấy tờ khác, 3: nhóm tùy chọn, 4: hồ sơ riêng, 5: giấy tờ kết quả.
+* partType: Kiểu thành phần 1-một giấy nộp vào, 2-nhóm nhiều giấy tờ nộp vào, 3-nhóm giấy tùy chọn, 4-hồ sơ riêng, 5- một giấy kết quả, 6-nhiều giấy kết quả.
 * parentId: Thành phần hồ sơ cha. 
 * sibling: Số thứ tự sắp xếp thành phần
 * treeIndex: Mã index sắp xếp thành phần hồ sơ trong cây thư mục
@@ -22,7 +22,7 @@ Entity - dossierpart quản lý cấu trúc thành phần của mẫu hồ sơ
 * formReport: Mã thiết kế xml jasper để sinh report từ dữ liệu nhập trong form
 * sampleData: Dữ liệu mẫu cho form (theo đúng schema). Dùng để điền sẵn một số dữ liệu vào form khi tạo mới.
 * required: Cờ đánh dấu thành phần phải được kiểm tra có dữ liệu hợp lệ khi submit hồ sơ
-* templateFileNo: Mã kí hiệu mẫu đơn, tờ khai cho thành phân hồ sơ loại 1
+* templateFileNo: Mã kí hiệu mẫu đơn, tờ khai cho thành phân hồ sơ loại 1-2-5-6
 
 _Khi đánh số các thành phần hồ sơ, luôn luôn đặt các loại giấy nộp lên trước các loại giấy trung gian và kết quả để thể hiện thứ tự sinh ra trong quá trình xử lý hồ sơ_
 

@@ -39,6 +39,8 @@ Entity - serviceconfig quản lý cấu hình dịch vụ công thực hiện tr
 * serviceOnegate: Cờ đánh dấu tiếp nhận tiếp nhận hồ sơ một cửa
 * serviceBackoffice: Cờ đánh dấu xử lý hồ sơ trong hệ thống 
 * govAgencyOrganizationId: Mã organizationId trong Liferay tương ứng với govAgencyCode (nếu serviceBackoffice được dựng)
+* serviceCitizen: Cờ đánh dấu dịch vụ công áp dụng cho công dân
+* serviceBusinees: Cơ đánh dấu dịch vụ công áp dụng cho tổ chức/doanh nghiệp
 * serviceProcessId: Tham chiếu quan hệ n-1 với quy trình xử lý thủ tục (serviceprocess)
  
 Việc cấu hình thành phần hồ sơ và cấu hình dịch vụ công phải giống nhau về dữ liệu giữa hệ thống backoffice và frontoffice

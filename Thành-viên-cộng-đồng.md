@@ -98,13 +98,12 @@
 2. Nguyễn Thanh Hải |hai.nt@netnam.vn| hainthl | Chuyên gia hệ thống
 3. Nguyễn Văn Tân |tan.nv@netnam.vn| bachkhoabk47 | Chuyên gia hệ thống
 4. Trần Anh Dũng |dung.ta@netnam.vn| dzungtad | Chuyên gia hệ thống và an toàn mạng
-5. Vũ Thảo | thao@vinades.vn | vuthao | Thành viên
+5. Vũ Văn Thảo | thao@vinades.vn | vuthao | Thành viên
 7. Vũ Đăng Khoa | khoavd@fds.vn | khoahp | Thành viên
 8. Mai Quốc Huy | huymq@fds.vn | huymq | Thành viên
 9. Hoàng Anh Tú | tuha@fds.vn | tuha | Chuyên gia hệ thống
 10. Nguyễn Văn Nguyên| nguyennv@iwayvietnam.com| Thành viên
-11. Trần Anh Dũng|dung.ta@netnam.vn | Thành viên
-12. Lành Mình Quyến| quyen.lm@netnam.vn | Thành viên
+11. Lành Minh Quyến| quyen.lm@netnam.vn | Thành viên
 
 **NHÓM THIẾT KẾ ĐỒ HỌA:**
 

@@ -33,13 +33,14 @@ Entity - serviceconfig quản lý cấu hình dịch vụ công thực hiện tr
 * dossierTemplateId: Tham chiếu mẫu hồ sơ thủ tục hành chính (có thể null nếu dv mức độ 2) 
 * govAgencyCode: Mã cơ quan thực hiện thủ tục hành chính
 * govAgencyName: Tên cơ quan thực hiện thủ tục
-* serviceInstructions: Hướng dẫn chi tiết thực hiện dịch vụ công tại cơ quan
-* serviceLevel: mức độ cung cấp của dịch vụ công hiện có: 1-4
-* serviceMode: 1-tiếp nhận trực tuyến, 2-xử lý hồ sơ, 3-tiếp nhận&xử lý 
-* govAgencyOrganizationId: Mã organizationId trong Liferay (nếu có backoffice)
-* serviceProcessId: để dành tham chiếu quan hệ n-1 với quy trình xử lý thủ tục (serviceprocess)
-* 
-
+* serviceInstruction: Hướng dẫn chi tiết thực hiện dịch vụ công tại cơ quan
+* serviceLevel: Mức độ cung cấp của dịch vụ công hiện có: 1-4
+* servicePortal: Cờ đánh dấu tiếp nhận trực tuyến
+* serviceOnegate: Cờ đánh dấu tiếp nhận tiếp nhận hồ sơ một cửa
+* serviceBackoffice: Cờ đánh dấu xử lý hồ sơ trong hệ thống 
+* govAgencyOrganizationId: Mã organizationId trong Liferay tương ứng với govAgencyCode (nếu serviceBackoffice được dựng)
+* serviceProcessId: Tham chiếu quan hệ n-1 với quy trình xử lý thủ tục (serviceprocess)
+ 
 Việc cấu hình thành phần hồ sơ và cấu hình dịch vụ công phải giống nhau về dữ liệu giữa hệ thống backoffice và frontoffice
 
 Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
@@ -55,7 +56,7 @@ Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
 * govAgencyCode: Mã cơ quan thực hiện thủ tục hành chính
 * govAgencyName: Tên cơ quan thực hiện thủ tục
 * govAgencyOrganizationId: Mã Id của cơ quan thực hiện thủ tục
-* serviceMode: 1-frontoffice, 2-backoffice, 3-front&backoffice
+* serviceMode: 0-nhận trực tuyến nội bộ; 1-nhận trực tuyến từ xa; 2-nhận từ một cửa; 3-thống kê ngoài
 * counter: Số đếm hồ sơ của kho cá nhân, tổ chức
 * subjectId: Id của cá nhân, tổ chức đứng tên chủ hồ sơ    
 * subjectName: Tên của cá nhân, tổ chức đứng tên chủ hồ sơ        
@@ -86,7 +87,7 @@ Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
    * error: hồ sơ đang có lỗi xử lí trong hệ thống
 * dossierSource: Cờ đánh dấu nguồn tạo hồ sơ, 0- nguồn tiếp nhận trực tuyến, 1- nguồn tiếp nhận mốt cửa. Khi hồ sơ được tạo ra trên hệ thống trực tuyến thì việc đồng bộ dữ liệu hồ sơ là bắt buộc. Nếu việc đồng bộ không thành công thì hệ thống phải báo lỗi.
 * keypayRedirectUrl: địa chỉ url dùng để báo kết quả thanh toán trực tuyến. Nếu null thì hệ thống không hỗ trợ việc báo thanh toán trực tuyến. Địa chỉ này phải lấy từ tham số cấu hình dịch vụ của cổng.
-* delayStatus: xác lập tình trạng trễ hẹn của hồ sơ 0-chưa đến hạn, 1-quá hạn, 2-sớm hạn, 3-đúng hạn, 4-trễ hạn. Khi thay đổi trường finishDatetime thì phải tính lại giá trị này. Nếu = 0 thì phải kiểm tra lại mỗi lần hiển thị.
+* delayStatus: xác lập tình trạng trễ hẹn của hồ sơ 0-còn hạn, 1-quá hạn, 2-đúng hạn, 3-trễ hạn. Khi thay đổi trường finishDatetime thì phải tính lại giá trị này. Nếu = 0 thì phải kiểm tra lại mỗi lần hiển thị.
 
 _Thiết kế này cho phép quản lý trạng thái các hồ sơ được hình từ hệ thống bên ngoài. Ví dụ một cá nhân tổ chức đã cấp tài khoản trên OpenCPS có thể đăng nhập qua OAuth vào hệ thống khác để thực hiện làm thủ tục. Khi đó thông tin hồ sơ được tạo từ hệ thống ngoài sẽ được cập nhật vào hệ thống chứa tài khoản kèm theo thông tin về externalRefNo và externalRefUrl. Như vậy một hồ sơ có giá trị externalRefNo sẽ là hồ sơ được tạo từ hệ thống ngoài_
 

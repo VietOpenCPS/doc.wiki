@@ -198,11 +198,3 @@ Các màn hình
 * Màn hình báo thực hiện trả kết quả thành công
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/23processmgtonegatedossierreturnsuccess.png)
 
-####Portlet ID 26 - Tiếp nhận hồ sơ qua mạng cho các dịch vụ công
-Giao diện hướng dẫn thực hiện thực hiện các dịch vụ công kể cả mức độ 2.
-
-* Màn hình lựa chọn danh sách dịch vụ công
-![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/26dossiermgtnewdossierservicelist.png)
-* Màn hình hướng dẫn thực hiện dịch vụ công
-![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/26dossiermgtnewdossierinstruction.png)
-

@@ -152,7 +152,15 @@ Entity dossierfile quản lý các giấy tờ trong một hồ sơ
 * syncStatus: trạng thái đồng bộ: 0-chưa cần đồng bộ, 1-yêu cầu đồng bộ, 2-đồng bộ thành công, 3-đồng bộ bị lỗi.
 
 Entity dossierstatistics quản lý thống kê các hồ sơ
-
+* receivedNum: số hồ sơ tiếp nhận
+* finishedNum: số hồ sơ hoàn thành trả kết quả
+* inTimeNum: số hồ sơ trả đúng hạn
+* overTimeNum: số hồ sơ trả trễ hạn
+* processingNum: số hồ sơ còn lại xử lý
+* month: tháng thống kê
+* year: năm thống kê
+* govAgencyCode: mã cơ quan
+* govAgencyName: tên cơ quan
 
 Tham khảo yêu cầu SRS [tại đây](https://github.com/VietOpenCPS/doc/tree/master/SRS/dossiermgt)
 

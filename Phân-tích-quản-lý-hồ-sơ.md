@@ -242,3 +242,11 @@ Danh mục hình vẽ:
 ####Portlet - ID 25: Danh sách thông báo hồ sơ xử lý
 * Màn hình danh sách hồ sơ mới tiếp nhận, hồ sơ mới hoàn thành, hồ sơ đang quá hạn,...
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/25dossiermgtdossiermonitoringnewlist.png)
+
+####Portlet ID 26 - Tiếp nhận hồ sơ qua mạng cho các dịch vụ công
+Giao diện hướng dẫn thực hiện thực hiện các dịch vụ công kể cả mức độ 2.
+
+* Màn hình lựa chọn danh sách dịch vụ công
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/26dossiermgtnewdossierservicelist.png)
+* Màn hình hướng dẫn thực hiện dịch vụ công
+![](https://github.com/VietOpenCPS/doc/blob/master/SRS/dossiermgt/26dossiermgtnewdossierinstruction.png)

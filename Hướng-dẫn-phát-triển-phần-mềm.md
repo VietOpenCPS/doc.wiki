@@ -40,7 +40,7 @@ Các bước thực hiện cấu hình phát triển với Eclipse:
 
 * Thay thế build-common-plugin.xml vào `[path-to-workspace]\workspace\opencps`.
 
-* Giải nén Library.zip vào thư mục `[path-to-workspace]\workspace\opencps\opencps-portlet\docroot\WEB-INF\lib`. Thay thế tất cả các file nếu bị hỏi.
+* Giải nén Library.zip vào thư mục `[path-to-workspace]\workspace\opencps\portlet\opencps-portlet\docroot\WEB-INF\lib`. Thay thế tất cả các file nếu bị hỏi.
 
 * Trên Eclipse chọn `Window > Preferences > Liferay` sẽ xuất hiện hộp thoại như hình dưới
 

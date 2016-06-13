@@ -22,7 +22,8 @@ Entity - paymentfile quản lý các thông tin thanh toán
 * paymentStatus: 0 - on processing; 1 - requested; 1 - confirmed; 2 - approved; 3 - rejected
 * paymentMethod: hình thức thanh toán thực hiện 1-cash, 2-keypay, 4-chuyển khoản
 * confirmDatetime: ngày giờ được phản hồi (từ cổng dịch vụ)
-* confirmFileEntryId: file chứa thông tin chứng từ nộp (quét hoặc file text chứa thông tin trả về bởi keypay) 
+* confirmFileEntryId: file chứa thông tin chứng từ nộp (file quét hoặc file chứa thông tin trả về bởi keypay)
+* confirmNote: dùng để ghi các thông tin ghi chú kèm theo cho thanh toán, đặc biệt là trường hợp chuyển khoản thanh toán nhiều hồ sơ 
 * approveDatetime: ngày giờ xác nhận thanh toán (cũng là ngày giờ lập invoice nếu có)
 * accountUserName: người xác nhận thanh toán (null nếu xác nhận tự động bởi hệ thống)
 * approveNote: thông tin xác nhận hoặc từ chối thanh toán (trạng thái 2, 3)

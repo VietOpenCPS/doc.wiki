@@ -1,5 +1,19 @@
+**14/06/2016** Họp mặt ban điều hành lần đầu
+
+Các thành viên: Trần Kiêm Dũng, Trương Anh Tuấn, Lê Anh Tuấn, Nguyễn Kim Cường, Tạ Tuấn Anh 
+* Tóm tắt hiện trạng chung về thị trường OpenCPS
+* Thảo luận về mô hình, phương hướng hoạt động của BĐH 
+* Hình thức pháp lý của cộng đồng (pháp nhân): Cty TNHH nhiều thành viên (OpenCPS). Tiến hành làm thủ tục thành lập trong thời gian sớm nhất.
+* Chức năng nhiệm vụ của ban điều hành được thảo luân. Xin ý kiến đóng góp của cộng đồng
+* Trưởng ban điều hành: các thành viên thống nhất bầu ông Trần Kiêm Dũng làm trưởng ban điều hành
+* Đào tạo OpenCPS: 3 chương trình dành cho triển khai OpenCPS, phát triển OpenCPS và đảm bảo dịch vụ OpenCPS
+* Hợp tác QT: trao đổi cụ thể hóa nội dung hợp tác với MariaDB và Redhat
+* Tìm kiếm nguồn tài trợ nhà nước cho OpenCPS (Bộ 4T, Bộ KHCN)
+* Buổi họp tiếp theo vào khoảng 15/7
+
 **01/06/2016**  Họp nhóm hạ tầng bảo mật ngày 01 06 2016
-Buổi họp thứ 9 của nhóm hạ tầng + bảo mật. Chủ đề buổi họp trao đổi về việc có nên áp dụng viêt test case vào trong ứng dụng OpenCPS, anh Lê Hiếu (Fujitsu)giới thiệu về CI/CD, ... [Chi tiết nội dung buổi họp](https://github.com/VietOpenCPS/doc/wiki/H%E1%BB%8Dp-nh%C3%B3m-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-m%E1%BA%ADt-ng%C3%A0y-01-06-2016)
+
+Buổi họp thứ 9 của nhóm hạ tầng + bảo mật. Chủ đề buổi họp trao đổi về việc có nên áp dụng viêt test case vào trong ứng dụng OpenCPS, anh Lê Hiếu (Fujitsu) giới thiệu về CI/CD, ... [Chi tiết nội dung buổi họp](https://github.com/VietOpenCPS/doc/wiki/H%E1%BB%8Dp-nh%C3%B3m-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-m%E1%BA%ADt-ng%C3%A0y-01-06-2016)
 
 **30/05/2016**  Họp thống nhất các công việc cần làm đến 15/6/2016
 

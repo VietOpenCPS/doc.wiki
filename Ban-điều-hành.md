@@ -1,9 +1,10 @@
-# Chức năng nhiệm vụ sau
+# Chức năng nhiệm vụ
 
 Ban điều hành cộng đồng OpenCPS do cộng đồng trực tiếp bầu ra, bao gồm 05 người, thay mặt cộng đồng đảm nhiệm các chức năng nhiệm vụ:
 
 * Xây dựng chiến lược và định hướng phát triển chung cho cộng đồng OpenCPS
 * Xây dựng và tổ chức cộng đồng theo đúng mô hình FOSS
+* Điều hành bộ máy pháp nhân đại diện cho cộng đồng 
 * Phát triển doanh nghiệp, hệ sinh thái của cộng đồng
 * Quản lý tài chính và sử dụng các quỹ của cộng đồng
 * Hợp tác quốc tế, các cơ quan chính phủ và các tổ chức khác

@@ -19,7 +19,7 @@ Entity - paymentfile quản lý các thông tin thanh toán
 * keypayMerchantCode: mã của đại lí
 * bankInfo: thông tin tài khoản ngân hàng (null nếu không có &4)
 * placeInfo: thông tin địa điểm thanh toán tiền mặt (null nếu không lựa chọn &1)
-* paymentStatus: 0 - on processing; 1 - requested; 1 - confirmed; 2 - approved; 3 - rejected
+* paymentStatus: 0-requested (chờ nộp); 1-confirmed (báo nộp); 2-approved (hoàn thành); 3-rejected (không hợp lệ)
 * paymentMethod: hình thức thanh toán thực hiện 1-cash, 2-keypay, 4-chuyển khoản
 * confirmDatetime: ngày giờ được phản hồi (từ cổng dịch vụ)
 * confirmFileEntryId: file chứa thông tin chứng từ nộp (file quét hoặc file chứa thông tin trả về bởi keypay)
@@ -31,6 +31,7 @@ Entity - paymentfile quản lý các thông tin thanh toán
 * invoiceTemplateNo: mẫu số hóa đơn
 * invoiceIssueNo: ký hiệu hóa đơn
 * invoiceNo: số hóa đơn
+* syncStatus: trạng thái đồng bộ 0-đang đồng bộ, 1-đồng bộ thành công, 2-đồng bộ bị lỗi.
 
 _Tích hợp hóa đơn điện tử sẽ được thực hiện trên cơ sở hóa đơn có cấp mã xác thực của cơ quan thuế. Hệ thống sẽ phải có liên kết ngoài với hệ thống này và lưu trữ thông tin liên kết với paymentfile là đủ_
 

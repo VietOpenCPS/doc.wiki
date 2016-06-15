@@ -6,7 +6,7 @@ OpenCPS là phần mềm lõi phục vụ cung cấp dịch vụ công trực tu
 
 ## Trang web
 * Trang cộng đồng: [opencps.org.vn](http://opencps.org.vn)
-* Trang trình diễn sản phẩm: [opencps.vn](http://opencps.vn)
+* Trang trình diễn sản phẩm: [opencps.vn](http://demo.opencps.vn)
 * Trang phục vụ phát triển: [dev.opencps.vn](http://dev.opencps.vn)
 * Trang phục vụ kiểm thử: [qa.opencps.vn](http://qa.opencps.vn)
 
@@ -32,6 +32,7 @@ OpenCPS là phần mềm lõi phục vụ cung cấp dịch vụ công trực tu
 1. [[OpenCPS-1.0.1-Release-Notes]]
 1. [[OpenCPS 1.0.2 Release Notes]]
 1. [[OpenCPS 1.0.3 Release Notes]]
+1. [[OpenCPS 1.1 Release Notes]]
 
 ## Giấy phép sử dụng
 OpenCPS sử dụng giấy phép mã nguồn mở AGPL V3+  

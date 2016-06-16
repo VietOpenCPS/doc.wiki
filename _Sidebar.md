@@ -13,3 +13,10 @@
 1. [[Thành viên cộng đồng]]
 1. [[Các kênh thông tin liên lạc và quy định]]
 1. [[Các thuật ngữ thường dùng]]
+1. [[OpenCPS 0.2 - Release Notes]]
+1. [[OpenCPS 1.0 Release Notes]]
+1. [[OpenCPS-1.0.1-Release-Notes]]
+1. [[OpenCPS 1.0.2 Release Notes]]
+1. [[OpenCPS 1.0.3 Release Notes]]
+1. [[OpenCPS 1.1 Release Notes]]
+

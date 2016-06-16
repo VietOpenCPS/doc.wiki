@@ -12,7 +12,7 @@
 
 **Nội dung chính**  
 * Trao đổi về mô hình database master-slave  
-* Quy trình đóng gói ứng dụng OpenCPS  
+* Các công việc liên quan đến đóng gói ứng dụng OpenCPS  
 * Trao đổi về viết test case cho ứng dụng OpenCPS  
 
 
@@ -30,7 +30,7 @@
       * Khi master-slave mất kết nối với nhau  
     * Xây dựng hệ thống monitoring  
     * Performance tuning  
-* Trao đổi về quy trình đóng gói ứng dụng Docker cho người dùng Offline
+* Các công việc liên quan đên đóng gói ứng dụng Docker cho người dùng Offline
   * Tân.NV đóng gói ứng dụng Docker sử dụng Docker images 
   * Sau đó viết script triển khai ứng dụng cho người dùng Offline
   * Đã có script chạy thử cho mọi người, tại đường dẫn:  https://github.com/VietOpenCPS/deploy/wiki/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-tri%E1%BB%83n-khai-%E1%BB%A9ng-d%E1%BB%A5ng-OpenCPS-Offline-cho-ng%C6%B0%E1%BB%9Di-d%C3%B9ng  

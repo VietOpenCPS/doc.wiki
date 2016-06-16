@@ -8,7 +8,7 @@ Các thành viên: Trần Kiêm Dũng, Trương Anh Tuấn, Lê Anh Tuấn, Nguy
 * Tóm tắt hiện trạng chung về thị trường OpenCPS
 * Thảo luận về mô hình, phương hướng hoạt động của BĐH 
 * Hình thức pháp lý của cộng đồng (pháp nhân): Cty TNHH nhiều thành viên (OpenCPS). Tiến hành làm thủ tục thành lập trong thời gian sớm nhất.
-* Chức năng nhiệm vụ của ban điều hành được thảo luân. Xin ý kiến đóng góp của cộng đồng
+* Chức năng nhiệm vụ của [[ban điều hành]] được thảo luân. Xin ý kiến đóng góp của cộng đồng
 * Trưởng ban điều hành: các thành viên thống nhất bầu ông Trần Kiêm Dũng làm trưởng ban điều hành
 * Đào tạo OpenCPS: 3 chương trình dành cho triển khai OpenCPS, phát triển OpenCPS và đảm bảo dịch vụ OpenCPS
 * Hợp tác QT: trao đổi cụ thể hóa nội dung hợp tác với MariaDB và Redhat

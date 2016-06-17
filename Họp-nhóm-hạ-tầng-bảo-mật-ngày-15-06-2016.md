@@ -4,7 +4,7 @@
 **Địa điểm:** Phòng họp tòa nhà 2A, công ty cổ phần NetNam  
 
 **Các thành viên tham gia:**  
-* Lê Anh Tuấn (Nentam)
+* Lê Anh Tuấn (Netnam)
 * Nguyễn Thanh Hải (Netnam)
 * Nguyễn Văn Tân (NetNam)  
 * Hoàng Anh Tú (FDS)

@@ -33,7 +33,6 @@ Entity - serviceconfig quản lý cấu hình dịch vụ công thực hiện tr
 * dossierTemplateId: Tham chiếu mẫu hồ sơ thủ tục hành chính (có thể null nếu dv mức độ 2) 
 * govAgencyCode: Mã cơ quan thực hiện thủ tục hành chính
 * govAgencyName: Tên cơ quan thực hiện thủ tục
-* govAgencyIndex: mã index trong cây danh mục của cơ quan
 * serviceInstruction: Hướng dẫn chi tiết thực hiện dịch vụ công tại cơ quan
 * serviceLevel: Mức độ cung cấp của dịch vụ công hiện có: 1-4
 * servicePortal: Cờ đánh dấu tiếp nhận trực tuyến
@@ -58,7 +57,6 @@ Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
 * dossierTemplateId: Tham chiếu mẫu hồ sơ sử dụng
 * govAgencyCode: Mã cơ quan thực hiện thủ tục hành chính
 * govAgencyName: Tên cơ quan thực hiện thủ tục
-* govAgencyIndex: mã index trong cây danh mục của cơ quan
 * govAgencyOrganizationId: Mã Id của cơ quan thực hiện thủ tục
 * serviceMode: 0-nhận trực tuyến nội bộ; 1-nhận trực tuyến từ xa; 2-nhận từ một cửa; 3-thống kê ngoài
 * counter: Số đếm hồ sơ của kho cá nhân, tổ chức
@@ -152,17 +150,6 @@ Entity dossierfile quản lý các giấy tờ trong một hồ sơ
 * original: Cờ đánh dấu giấy tờ là giấy tờ gốc được tải lên hệ thống hoặc được trả về từ kết quả thủ tục
 * renewDatetime: Ngày giờ hồ sơ được bổ sung sau khi submit lần đầu
 * syncStatus: trạng thái đồng bộ: 0-chưa cần đồng bộ, 1-yêu cầu đồng bộ, 2-đồng bộ thành công, 3-đồng bộ bị lỗi.
-
-Entity dossierstatistics quản lý thống kê các hồ sơ
-* receivedNum: số hồ sơ tiếp nhận
-* finishedNum: số hồ sơ hoàn thành trả kết quả
-* inTimeNum: số hồ sơ trả đúng hạn
-* overTimeNum: số hồ sơ trả trễ hạn
-* processingNum: số hồ sơ còn lại xử lý
-* month: tháng thống kê
-* year: năm thống kê
-* govAgencyCode: mã cơ quan tham chiếu theo danh mục GOVERMENT_AGENCY  
-* govAgencyIndex: mã index trong cây danh mục của cơ quan
 
 Tham khảo yêu cầu SRS [tại đây](https://github.com/VietOpenCPS/doc/tree/master/SRS/dossiermgt)
 

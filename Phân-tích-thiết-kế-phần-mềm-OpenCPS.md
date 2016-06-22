@@ -36,7 +36,7 @@
 * [[Mô tả SRS|Phân tích quản lý thanh toán và hóa đơn điện tử]]
 * [[Mô tả SDD|Thiết kế quản lý thanh toán và hóa đơn điện tử]]
 
-####Mô đun quản lý thống kê
+####Mô đun quản lý thống kê & kiểm soát thủ tục hành chính
 * [[Mô tả URS|Mô đun quản lý thống kê]]
 * [[Mô tả SRS|Phân tích quản lý thống kê]]
 * [[Mô tả SDD|Thiết kế quản lý thống kê]]

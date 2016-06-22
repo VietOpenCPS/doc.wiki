@@ -2,18 +2,20 @@
 
 Ban kĩ thuật do cộng đồng OpenCPS trực tiếp bầu ra, bao gồm 09 người, đảm nhiệm các chức năng nhiệm vụ:
 
-* Nghiên cứu chiến lược, xây dựng lộ trình phát triển, định hướng công nghệ đối với các sản phẩm của cộng đồng
+* Nghiên cứu giải pháp, xây dựng lộ trình phát triển, định hướng lựa chọn công nghệ đối với các sản phẩm của cộng đồng
 * Tổ chức và điều phối hoạt động của các nhóm kĩ thuật phục vụ phát triển và triển khai sản phẩm
-* Quản lý kho mã nguồn (github) theo đúng chuẩn mực mở
-* Phát triển nguồn lực để cung cấp các dịch vụ kĩ thuật theo yêu cầu của cộng đồng
+* Quản lý kho mã nguồn và các tài nguyên theo đúng chuẩn mực mở trên thế giới
+* Phát triển nguồn lực, sẵn sàng cung cấp các dịch vụ kĩ thuật theo yêu cầu của cộng đồng
 
 Các nhóm (team) kĩ thuật được thành lập
-* Nhóm giải pháp & trải nghiệm người dùng: kiến trúc, giải pháp, tiêu chuẩn công nghệ, nghiệp vụ ứng dụng, trải nghiệm người dùng
-* Nhóm phát triển lõi
-* Nhóm kiểm thử & triển khai
-* Nhóm hạ tầng & dịch vụ
-* Nhóm an toàn bảo mật
-* Nhóm tài liệu và dịch thuật
+* Nhóm giải pháp công nghệ: mô hình kiến trúc, giải pháp, tiêu chuẩn công nghệ, thiết kế chức năng phần mềm 
+* Nhóm phát triển lõi OpenCPS: thiết kế chi tiết và lập trình phần mềm lõi OpenCPS
+* Nhóm đồ họa & trải nghiệm người dùng: thiết kế UI/UX của ứng dụng
+* Nhóm kiểm thử & triển khai: kiểm thử các phần mềm, xây dựng ví dụ triển khai (case sử dụng)
+* Nhóm hạ tầng & dịch vụ: 
+* Nhóm an toàn bảo mật:
+* Nhóm tài liệu và dịch thuật:
+* Nhóm đào tạo:
 
 * Tiêu chuẩn kĩ thuật và tích hợp hệ thống
 * Quy trình phát triển theo FOSS

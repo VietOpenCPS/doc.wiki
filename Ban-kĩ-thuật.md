@@ -1,4 +1,4 @@
-# Chức năng nhiệm vụ
+## Chức năng nhiệm vụ
 
 Ban kĩ thuật do cộng đồng OpenCPS trực tiếp bầu ra, bao gồm 09 người, đảm nhiệm các chức năng nhiệm vụ:
 
@@ -9,34 +9,20 @@ Ban kĩ thuật do cộng đồng OpenCPS trực tiếp bầu ra, bao gồm 09 n
 
 Các nhóm (team) kĩ thuật được thành lập
 * Nhóm giải pháp công nghệ: mô hình kiến trúc, giải pháp, tiêu chuẩn công nghệ, thiết kế chức năng phần mềm 
-* Nhóm phát triển lõi OpenCPS: thiết kế chi tiết và lập trình phần mềm lõi OpenCPS
+* Nhóm phát triển lõi OpenCPS: thiết kế và lập trình phần mềm lõi OpenCPS
+* Nhóm phát triển tích hợp: thiết kế và lập trình thư viện tích hợp, các phần mềm frontend
 * Nhóm đồ họa & trải nghiệm người dùng: thiết kế UI/UX của ứng dụng
-* Nhóm kiểm thử & triển khai: kiểm thử các phần mềm, xây dựng ví dụ triển khai (case sử dụng)
-* Nhóm hạ tầng & dịch vụ: 
+* Nhóm kiểm thử & triển khai: kiểm thử các phần mềm, xây dựng các ví dụ triển khai (case sử dụng)
+* Nhóm hạ tầng & dịch vụ: môi trường vận hành, quản trị hệ thống, dịch vụ kĩ thuật
 * Nhóm an toàn bảo mật:
 * Nhóm tài liệu và dịch thuật:
-* Nhóm đào tạo:
+* Nhóm đào tạo: 
 
-* Tiêu chuẩn kĩ thuật và tích hợp hệ thống
-* Quy trình phát triển theo FOSS
-* Thiết kế phần mềm
-* Lập trình phần mềm
-* Kiểm thử phần mềm
-* Đồ họa, giao diện, trải nghiệm người dùng
-* Bảo mật hệ thống
-* Phát triển hạ tầng
-* Đóng gói sản phẩm
-* Xây dựng tài liệu kĩ thuật
-* Hỗ trợ, đào tạo kĩ thuật
-* Quản lý hạ tầng kĩ thuật của cộng đồng (mailling list, server, ...)
-
-
-# Bầu cử, ứng cử
+## Bầu cử, ứng cử
 
 * Theo cách thức và quy định áp dụng đối với [[Ban điều hành]]
 
-
-# Thành viên
+## Thành viên
 
 [Danh sách trúng cử Tháng 5-2016](http://lists.opencps.vn/pipermail/opencps/2016-May/000347.html)
 

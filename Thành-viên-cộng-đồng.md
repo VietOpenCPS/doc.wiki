@@ -35,6 +35,8 @@
  4. Lê Anh Tuấn (NetNam) 
  5. Trương Anh Tuấn (iWay) 
 
+Chức năng nhiệm vụ xem [[tại đây|Ban điều hành]]
+
 **BAN KỸ THUẬT**
  1. Tạ Tuấn Anh (FDS) 
  2. Lê Phú Cường (FDS)
@@ -46,6 +48,8 @@
  8. Lê Anh Tuấn (NetNam)
  9. Trương Anh Tuấn (iWay) 
 
+Chức năng nhiệm vụ xem [[tại đây|Ban kĩ thuật]]
+
 **BAN NGƯỜI DÙNG**
  1. Lê Phú Cường (FDS) 
  2. Ngô Thế Hiên (Trung tâm TH và TK - Bộ NN) 
@@ -56,6 +60,8 @@
  7. Vũ Hồng Sơn (FDS)
  8. Hà Quốc Trung (Trung tâm Tin học - Bộ KHCN)
  9. Lê Thanh Tùng (Trung tâm CNTT - Bộ GTVT)
+
+Chức năng nhiệm vụ xem [[tại đây|Ban người dùng]]
 
 **NHÓM GIẢI PHÁP:**
 

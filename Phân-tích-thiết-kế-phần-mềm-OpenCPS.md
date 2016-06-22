@@ -41,11 +41,6 @@
 * [[Mô tả SRS|Phân tích quản lý thống kê]]
 * [[Mô tả SDD|Thiết kế quản lý thống kê]]
 
-####Mô đun chứng thực chữ kí số điện tử
-* [[Mô tả URS|Mô đun chứng thực chữ kí điện tử]]
-* [[Mô tả SRS|Phân tích chứng thực chữ kí điện tử]]
-* [[Mô tả SDD|Thiết kế chứng thực chữ kí điện tử]]
-
-####Tích hợp quản lý file kích thước lớn
-
+Các thư viện tích hợp
+* Chữ kí số
 

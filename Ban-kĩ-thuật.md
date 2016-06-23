@@ -7,6 +7,23 @@ Ban kĩ thuật do cộng đồng OpenCPS trực tiếp bầu ra, bao gồm 09 n
 * Quản lý kho mã nguồn và các tài nguyên theo đúng chuẩn mực mở trên thế giới
 * Phát triển nguồn lực, sẵn sàng cung cấp các dịch vụ kĩ thuật theo yêu cầu của cộng đồng
 
+Các công việc cụ thể cần sự tham gia của BKT:
+
+* Xây dựng mô hình nghiệp vụ, yêu cầu người dùng
+* Kiến trúc, giải pháp kĩ thuật công nghệ
+* Tiêu chuẩn kĩ thuật và tích hợp hệ thống
+* Quy trình phát triển theo FOSS
+* Thiết kế phần mềm
+* Lập trình phần mềm
+* Kiểm thử phần mềm
+* Đồ họa, giao diện, trải nghiệm người dùng
+* Bảo mật hệ thống
+* Phát triển hạ tầng
+* Đóng gói sản phẩm
+* Xây dựng tài liệu kĩ thuật
+* Hỗ trợ, đào tạo kĩ thuật
+* Quản lý hạ tầng kĩ thuật của cộng đồng (mailling list, server, ...)
+
 Các nhóm (team) kĩ thuật được thành lập
 * Nhóm giải pháp công nghệ: mô hình kiến trúc, giải pháp, tiêu chuẩn công nghệ, thiết kế chức năng phần mềm 
 * Nhóm phát triển lõi OpenCPS: thiết kế và lập trình phần mềm lõi OpenCPS

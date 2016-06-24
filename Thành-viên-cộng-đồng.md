@@ -27,6 +27,7 @@
 12. Công ty TNHH VELATEK
 13. Công ty TNHH Việt Nam Đan Mạch (VidaGIS)
 14. Công ty Cổ phần phát triển nguồn mở Việt Nam (VINADES)
+15. Trung tâm Nghiên cứu và Phát triển Quốc gia về công nghệ mở (RDOT) - Bộ KHCN
 
 **BAN ĐIỀU HÀNH**
  1. Tạ Tuấn Anh (FDS) 

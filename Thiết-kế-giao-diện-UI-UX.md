@@ -30,7 +30,25 @@ Phần nội dung là các porlet. Mỗi porlet sẽ sử dụng 2 loại menu:
 ![](https://lh4.googleusercontent.com/IelfGAP0BUHx5W_0SZ-GdkBbr5_oKHOB9HRmz02AnRMFz_YPyZ2Tb-kKUDxL4BX7Sef76w=w1342-h523)
 ![](https://lh3.googleusercontent.com/Y-tNHiFhwocW-7dzBfANJifPx1AY9H5CKDmmzEKsSOW2FTXDzKXylMdPYp_YB0VFzB9tGQ=w1342-h523)
 
-####06. Thông tin tài khoản
+####06. Xem sửa thông tin tài khoản cá nhân tổ chức
+![](https://lh3.googleusercontent.com/IPSM4wg1KQs6qFQ87qhTTabPv1f__b8ZJuz2-p0mPUtzFuMNhz8myP8NBV74yKWLx8jlng=w1342-h523)
+
+####07. Quản lý danh sách hồ sơ nộp trực tuyến của cá nhân, tổ chức
+![](https://lh5.googleusercontent.com/psayWWk5vvgWVNvWVvP9LxcKalCEi0maiUFh2UmLFjf3cuLxZZPlNkHwcqXQQst60S3pDA=w1342-h523)
+
+####08. Tạo mới hồ sơ nộp trực tuyến
+* Lựa chọn giao diện số 02
+![](https://lh6.googleusercontent.com/sfPYLbgA1sUGoHj-r3RN5IGvdvvWmv4Hf-NnIb6BzkXy8czV_93PBkXxQX1D7xxGnFwqvw=w1342-h523)
+![](https://lh6.googleusercontent.com/u5i8gL2qjjSvzUG--h5VhmXwQT24uExQhI9rnbqYFR2qfUf3cUl3cUfCvuvlRUwXQ1OLFQ=w1342-h523)
+![](https://lh6.googleusercontent.com/t19AElnUD5tu5XI2mRCNRFUOskasjLDhUcvPHIIrH2I9880oI3k00FbY__N1WHfEhB28Jw=w1342-h523)
+
+> Giao diện còn thiếu phần cho phép lựa chọn lại một thủ tục mà tổ chức thực hiện thường xuyên trước đó
+
+####09. Thông tin về hồ sơ
+* Lựa chọn giao diện 01
+![](https://lh5.googleusercontent.com/fA5IrlMuOsVo6nqw5djKlKai-7Qeujia--wSeByTvb20l0jEgW5LxrO3CjQyDGf2Gbdnqw=w1342-h523)
+
+
 
 ####14. Thành phần hồ sơ
 

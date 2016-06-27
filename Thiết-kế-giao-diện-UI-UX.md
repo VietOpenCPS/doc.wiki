@@ -22,7 +22,7 @@ Phần nội dung là các porlet. Mỗi porlet sẽ sử dụng 2 loại menu:
 * Chỉ lập trình được cho giao diện 01. Không lập trình được theo giao diện dạng 02
 ![](https://lh5.googleusercontent.com/ZdamimLWUbVEYyjaWjewVVs_b_iBeI81SZJWpYmDkutT1sa14hPlTCZu__Ao2Unwq0qlgw=w1342-h523)
 
-Yêu cầu chỉnh lại theo đúng mockup mới về thông tin được hiển thị. Thiếu giao diện tra cứu tìm kiếm hồ sơ và tìm kiếm giấy tờ kết quả thủ tục hành chính
+> Yêu cầu chỉnh lại theo đúng mockup mới về thông tin được hiển thị. Thiếu giao diện tra cứu tìm kiếm hồ sơ và tìm kiếm giấy tờ kết quả thủ tục hành chính
 
 ####03-04-05. Đăng nhập & đăng kí
 
@@ -37,4 +37,4 @@ Yêu cầu chỉnh lại theo đúng mockup mới về thông tin được hiể
 * Giao diện dùng menu dọc
 ![](https://lh4.googleusercontent.com/yfaQiOihgVP_DOtjDXODoaUcHfwqpWWh4inbnqPvmBoTSAml4ionkjK1RbwO116iAluNGg=w1342-h523)
 
-Yêu cầu xem lại mockup, thể hiện được cấu trúc hình cây của giao diện, việc chuẩn bị cho các thành phần hồ sơ con, hiển thị các trạng thái số version của tài liệu,... 
+> Yêu cầu xem lại mockup, thể hiện được cấu trúc hình cây của giao diện, việc chuẩn bị cho các thành phần hồ sơ con, hiển thị các trạng thái số version của tài liệu,... 

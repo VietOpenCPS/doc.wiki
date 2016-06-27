@@ -6,6 +6,7 @@
 1. [[Quy trình phát triển trong dự án OpenCPS]]
 1. [[Lộ trình phát triển OpenCPS]]
 1. [[Phân tích thiết kế phần mềm OpenCPS]]
+1. [[Thiết kế giao diện UI UX]]
 1. [[Hướng dẫn phát triển phần mềm]]
 1. [[Quy tắc làm việc trên kho mã nguồn Github]]
 1. [[Quy tắc viết mã nguồn OpenCPS]]

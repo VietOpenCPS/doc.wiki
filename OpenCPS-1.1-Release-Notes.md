@@ -4,9 +4,6 @@
 - Bổ xung chức năng trả nhiều giấy tờ kết quả trên phiếu xử lý.
 - Thêm chức năng chọn thành phần hồ sơ từ kho.
 - Bổ sung tiện ích phía backend: sinh mã số tiếp nhận theo cấu hình pattern, cấu hình thanh toán theo pattern, sinh ngày hẹn trả, tự động chuyển dữ liệu mẫu cho các form động.
-- Phân tách & tổng quát hóa module ký số:
-  - Tích hợp token Ban Cơ Yếu: https://github.com/VietOpenCPS/pki
-  - Tiến tới bổ sung hỗ trợ các loại token ký số dân sự khác.
 
 # Bugfix
 

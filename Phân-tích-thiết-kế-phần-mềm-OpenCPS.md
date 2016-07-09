@@ -41,6 +41,11 @@
 * [[Mô tả SRS|Phân tích quản lý thống kê]]
 * [[Mô tả SDD|Thiết kế quản lý thống kê]]
 
+####Mô đun quản lý thông báo
+* [[Mô tả URS|Mô đun quản lý thông báo]]
+* [[Mô tả SRS|Phân tích quản lý thông báo]]
+* [[Mô tả SDD|Thiết kế quản lý thông báo]]
+
 Các thư viện tích hợp
 * Chữ kí số
 

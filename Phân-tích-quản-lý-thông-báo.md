@@ -1,6 +1,7 @@
 Các thông báo tương ứng với các sự kiện phát sinh gửi lên 2 kênh dành riêng cho notification gồm.
 * opencps/frontoffice/notification/destination
 * opencps/backoffice/notification/destination
+
 Sử dụng các listener để phân phối message đến nơi nhận
 
 Danh sách các loại event có thể gửi đến kênh của backoffice: mục đích để thông báo cho cán bộ xử lý

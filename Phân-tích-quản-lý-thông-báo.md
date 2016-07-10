@@ -52,5 +52,5 @@ Pattern mã sự kiện:
 300 các sự kiện nhóm 3
 x0x chỉ một sự kiện cụ thể
 
-Nguyên tắc url là url?code=<mã sự kiện>&oid=<mã hồ sơ>&to=<ds người nhận trực tiếp>&cc=<ds người nhận gián tiếp>
+Nguyên tắc url là url?code=mã sự kiện&oid=mã hồ sơ&to=ds người nhận trực tiếp&cc=ds người nhận gián tiếp
 

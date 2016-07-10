@@ -46,11 +46,11 @@ Quản lý đăng kí thông báo qua restful. Việc đăng kí nhận thông b
 * địa chỉ url gọi để thông báo
 
 Pattern mã sự kiện:
-000 tất cả các sự kiện
-100 các sự kiện nhóm 1
-200 các sự kiện nhóm 2
-300 các sự kiện nhóm 3
-x0x chỉ một sự kiện cụ thể
+* 000 tất cả các sự kiện
+* 100 các sự kiện nhóm 1
+* 200 các sự kiện nhóm 2
+* 300 các sự kiện nhóm 3
+* x0x chỉ một sự kiện cụ thể
 
 Nguyên tắc url là url?code=mã sự kiện&oid=mã hồ sơ&to=ds người nhận trực tiếp&cc=ds người nhận gián tiếp
 

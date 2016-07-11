@@ -7,9 +7,9 @@ Sử dụng các listener để phân phối message đến nơi nhận
 Danh sách các loại event có thể gửi đến kênh của backoffice: mục đích để thông báo cho cán bộ xử lý
 * Hồ sơ mới gửi chờ tiếp nhận: mã 101
 * Hồ sơ được bổ sung thêm tài liệu: mã 102
-* Hồ sơ nhận thông báo thanh toán: mã 103
+* Hồ sơ nhận thông báo thanh toán mới: mã 103
 * Hồ sơ có yêu cầu được rút: mã 104
-* Hồ sơ có thông báo lỗi kết quả: mã 105
+* Hồ sơ có thông báo lỗi kết quả trả về: mã 105
 * Hồ sơ chuyển tới cán bộ xử lý: mã 106
 * Hồ sơ sắp hết hạn xử lý: mã 107
 * Hồ sơ đã quá hạn xử lý: mã 108
@@ -37,6 +37,7 @@ Cấu trúc dữ liệu sinh ra cho mỗi event thông báo gồm
 * user nhận thông báo trực tiếp (to)
 * user nhận thống báo gián tiếp (cc)
 * mã hồ sơ (oid)
+* tiêu đề thông báo
 * nội dung mô tả thông báo (html)
 
 Các đối tượng nhận thông báo sẽ được nhận thông báo trên inbox hệ thống (ngầm định) và thông qua kênh email

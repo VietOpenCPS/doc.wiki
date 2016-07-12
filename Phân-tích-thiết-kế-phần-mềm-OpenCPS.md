@@ -46,6 +46,9 @@
 * [[Mô tả SRS|Phân tích quản lý thông báo]]
 * [[Mô tả SDD|Thiết kế quản lý thông báo]]
 
-Các thư viện tích hợp
-* Chữ kí số
+####Mô đun API tích hợp ứng dụng
+* [[Mô tả URS|Mô đun API tích hợp ứng dụng]]
+* [[Mô tả SRS|Phân tích API tích hợp ứng dụng]]
+* [[Mô tả SDD|Thiết kế API tích hợp ứng dụng]]
+
 

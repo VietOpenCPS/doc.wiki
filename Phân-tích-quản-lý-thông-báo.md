@@ -1,4 +1,7 @@
 Tất cả các sự kiện phát sinh thông báo phải được gửi lên một kênh thông tin duy nhất opencps/notification/destination
+
+###Các sự kiện thông báo
+
 Các 3 nhóm sự kiện chính sau gồm nhóm sự kiện thông báo cho cán bộ xử lý
 * Hồ sơ mới gửi chờ tiếp nhận: mã 101
 * Hồ sơ được bổ sung thêm tài liệu: mã 102
@@ -37,8 +40,9 @@ Cấu trúc dữ liệu sinh ra cho mỗi event thông báo gồm
 * tiêu đề thông báo
 * nội dung mô tả thông báo (html)
 
-Có nhiều kênh phân phối thông tin khác nhau như email, sms, ứng dụng. Mỗi kênh thông tin nhận thông báo được tạo ra như một listener 
-Các đối tượng nhận thông báo sẽ được nhận thông báo trên inbox hệ thống (ngầm định) và thông qua kênh email
+Có nhiều kênh phân phối thông tin khác nhau như email, sms, ứng dụng. Mỗi kênh thông tin nhận thông báo được tạo ra như một listener để xử lý event. Các kênh phải tự quản trị việc ghi log cho xử lý phân phối thông báo của nó. 
+
+####Kênh thông báo qua ứng dụng
 
 Quản lý đăng kí thông báo qua restful. Việc đăng kí nhận thông báo theo nguyên tắc gồm các thông tin sau:
 * pattern mã của sự kiện
@@ -53,3 +57,8 @@ Pattern mã sự kiện:
 
 Nguyên tắc url là url?code=mã sự kiện&oid=mã hồ sơ&to=ds người nhận trực tiếp&cc=ds người nhận gián tiếp
 
+####Kênh thông báo qua email
+
+####Kênh thông báo qua sms
+
+####Kênh thông báo trong inbox (liferay)

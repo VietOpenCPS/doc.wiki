@@ -1,10 +1,5 @@
-Các thông báo tương ứng với các sự kiện phát sinh gửi lên 2 kênh dành riêng cho notification gồm.
-* opencps/frontoffice/notification/destination
-* opencps/backoffice/notification/destination
-
-Sử dụng các listener để phân phối message đến nơi nhận
-
-Danh sách các loại event có thể gửi đến kênh của backoffice: mục đích để thông báo cho cán bộ xử lý
+Tất cả các sự kiện phát sinh thông báo phải được gửi lên một kênh thông tin duy nhất opencps/notification/destination
+Các 3 nhóm sự kiện chính sau gồm nhóm sự kiện thông báo cho cán bộ xử lý
 * Hồ sơ mới gửi chờ tiếp nhận: mã 101
 * Hồ sơ được bổ sung thêm tài liệu: mã 102
 * Hồ sơ nhận thông báo thanh toán mới: mã 103
@@ -14,10 +9,8 @@ Danh sách các loại event có thể gửi đến kênh của backoffice: mụ
 * Hồ sơ sắp hết hạn xử lý: mã 107
 * Hồ sơ đã quá hạn xử lý: mã 108
 * Hồ sơ cần trả kết quả bởi bộ phận một cửa: mã 109
-* Hồ sơ bị lỗi xử lý: mã 301
-* Hồ sơ bị delay trong hệ thống: mã 302
 
-Danh sách các loại event có thể gửi đến kênh của frontoffice: mục đích để thông báo cho người dân và doanh nghiệp
+Nhóm sự kiện thông báo cho người dân và doanh nghiệp
 * Hồ sơ đã gửi chờ tiếp nhận: mã 201
 * Hồ sơ đã được tiếp nhận xử lý: mã 202
 * Hồ sơ bị từ chối tiếp nhận: mã 203
@@ -27,6 +20,10 @@ Danh sách các loại event có thể gửi đến kênh của frontoffice: m�
 * Hồ sơ đã được trả kết quả: mã 207
 * Hồ sơ được chấp thuận rút: mã 208
 * Hồ sơ được xử lý cấp lại kết quả: mã 209
+* Hồ sơ bị lỗi xử lý: mã 301
+* Hồ sơ bị delay trong hệ thống: mã 302
+
+Nhóm sự kiện thông báo quản trị
 * Hồ sơ bị lỗi xử lý: mã 301
 * Hồ sơ bị delay trong hệ thống: mã 302
  
@@ -40,6 +37,7 @@ Cấu trúc dữ liệu sinh ra cho mỗi event thông báo gồm
 * tiêu đề thông báo
 * nội dung mô tả thông báo (html)
 
+Có nhiều kênh phân phối thông tin khác nhau như email, sms, ứng dụng. Mỗi kênh thông tin nhận thông báo được tạo ra như một listener 
 Các đối tượng nhận thông báo sẽ được nhận thông báo trên inbox hệ thống (ngầm định) và thông qua kênh email
 
 Quản lý đăng kí thông báo qua restful. Việc đăng kí nhận thông báo theo nguyên tắc gồm các thông tin sau:

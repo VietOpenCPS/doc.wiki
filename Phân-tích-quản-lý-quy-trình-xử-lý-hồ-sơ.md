@@ -78,7 +78,7 @@ Entity - processorder quản lý các phiếu xử lý hồ sơ
 * serviceProcessId: Tham chiếu quy trình thực hiện thủ tục 
 * dossierId: Tham chiếu hồ sơ được thực hiện xử lý
 * fileGroupId: Tham chiếu thành phần hồ sơ riêng được xử lý (null nếu là phiếu xử lý cho hồ sơ chính)
-* processStepId: Tham chiếu bước hiện tại trong quy trình của phiếu xử lý. =0 là đã kết thúc quy trình xử lý, =-1 là phiếu đã được trả kết quả
+* processStepId: Tham chiếu bước hiện tại trong quy trình của phiếu xử lý. =0 là đã kết thúc quy trình xử lý, =-1 là phiếu đã được trả kết quả tại bộ phận một cửa.
 * actionUserId: Người xử lý hồ sơ cuối cùng
 * actionDatetime: Thời điểm xử lý hồ sơ cuối cùng
 * actionNote: Ghi chú xử lý hồ sơ kèm theo

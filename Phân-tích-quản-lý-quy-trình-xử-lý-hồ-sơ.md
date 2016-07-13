@@ -50,6 +50,7 @@ Entity - processworkflow định nghĩa thao tác xử lý tại các bước tr
    * service id: kiểm tra id của thủ tục hành chính
    * onegate: hồ sơ được tiếp nhận tại bộ phận một cửa
    * online: hồ sơ được tiếp nhận trực tuyến
+* actionCode: Mã hành động dùng để tích hợp giữa phần mềm nghiệp vụ và phần mềm lõi
 * actionName: Tên mô tả hành động xử lý hồ sơ (đươc hiển thị trên nút của form xử lý)     
 * assignUser: Cờ đánh dấu bước này phải có phân công cụ thể người xử lý cho bước tiếp theo. 
 * actionUserId: Người được lựa chọn xử lý ngầm định

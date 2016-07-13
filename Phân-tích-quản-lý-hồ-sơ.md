@@ -142,6 +142,7 @@ Entity dossierfile quản lý các giấy tờ trong một hồ sơ
 * displayName: Tên hiển thị kèm theo (áp dụng cho giấy tờ khác)
 * formData: Dữ liệu form online (chỉ áp dụng giấy tờ loại đơn)
 * fileEntryId: attach file lưu trong CSDL (áp dụng cho giấy đơn và giấy khác)
+* fileUrl: sử dụng cho trường hợp upload file kích thước lớn
 * dossierFileMark: 1-bản chính, 2-bản công chứng, 3-bản chụp (dùng để check hồ sơ trong một cửa điện tử). Giá trị 0 là không rõ (không đánh dấu)
 * dossierFileType: 1-input (giấy tờ nộp); 2-output (giấy kết quả);
 * dossierFileNo: số văn bản dùng trong quản lý (ví dụ số biên bản, số giấy phép,...)

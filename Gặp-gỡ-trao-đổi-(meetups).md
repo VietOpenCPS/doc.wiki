@@ -1,3 +1,8 @@
+**13/07/2016**  Họp nhóm hạ tầng bảo mật ngày 13 07 2016
+
+Buổi họp thứ 13 của nhóm hạ tầng + bảo mật. Chủ đề buổi họp trao đổi, review việc thực hiện một số bài test về mô hình database master-slave, quy trình đóng gói và triển khai ứng dụng OpenCPS ... [Chi tiết nội dung buổi họp](https://github.com/VietOpenCPS/doc/wiki/H%E1%BB%8Dp-nh%C3%B3m-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-m%E1%BA%ADt-ng%C3%A0y-13-07-2016)
+
+
 **29/06/2016**  Họp nhóm hạ tầng bảo mật ngày 29 06 2016
 
 Buổi họp thứ 12 của nhóm hạ tầng + bảo mật. Chủ đề buổi họp trao đổi, review việc thực hiện một số bài test về mô hình database master-slave, các công việc liên quan đến đóng gói ứng dụng Offline, chuẩn hóa tên thư mục ... [Chi tiết nội dung buổi họp](https://github.com/VietOpenCPS/doc/wiki/H%E1%BB%8Dp-nh%C3%B3m-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-m%E1%BA%ADt-ng%C3%A0y-29-06-2016)

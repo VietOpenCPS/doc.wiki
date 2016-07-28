@@ -11,6 +11,7 @@
 1. [[Quy tắc làm việc trên kho mã nguồn Github]]
 1. [[Quy tắc viết mã nguồn OpenCPS]]
 1. [[Gặp gỡ trao đổi (meetups)]]
+1. [[Đào tạo và chuyển giao công nghệ]]
 1. [[Thành viên cộng đồng]]
 1. [[Các kênh thông tin liên lạc và quy định]]
 1. [[Các thuật ngữ thường dùng]]

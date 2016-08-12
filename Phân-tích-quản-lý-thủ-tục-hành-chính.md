@@ -13,13 +13,14 @@ Entity - serviceinfo quản lý danh sách các thủ tục hành chính (dịch
 * serviceResults: Mô tả kết quả thực hiện
 * serviceRecords: Mô tả văn bản pháp lý
 * serviceFee: Mô tả lệ phí thủ tục
+* _serviceInstruction (deprecated): Mô tả hướng dẫn thực hiện_
 * administrationCode: Phân nhóm tổ chức hành chính, tham chiếu danh mục SERVICE_ADMINISTRATION
 * administrationIndex: Mã index tương ứng với adminstrationCode được chọn
 * domainCode: Phân nhóm nghiệp vụ thủ tục hành chính, tham chiếu danh mục SERVICE_DOMAIN
 * domainIndex: Mã index tương ứng với domainCode được chọn 
 * activeStatus: 0: private (đang biên soạn), 1: public (đang có hiệu lực), 2: outdate (hết hiệu lực thi hành)
 * hasTemplateFiles: Các mẫu đơn, tờ khai của thủ tục hành chính
-* onlineUrl: Đường dẫn URL thực hiện dịch vụ công cấp 3,4
+* _onlineUrl (deprecated): Đường dẫn URL thực hiện dịch vụ công cấp 3,4_
  
 Entity - templatefile quản lý các mẫu đơn, tờ khai trong thủ tục hành chính
 * fileName: Tên mẫu đơn, tờ khai

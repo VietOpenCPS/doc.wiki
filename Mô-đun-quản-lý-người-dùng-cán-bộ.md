@@ -8,7 +8,7 @@ Quản lý cơ cấu tổ chức trong cơ quan nhà nước bao gồm các thô
 Entity - workingunit quản lý các cơ quan và đơn vị trực thuôc
 * name: tên đơn vị
 * enName: tên tiếng Anh của đơn vị (optional)
-* govAgencyCode: mã số quản lý nhà nước của cơ quan
+* govAgencyCode: mã số quản lý nhà nước của cơ quan. Có thể được lựa chọn phù hợp với danh mục GOVERNMENT_AGENCY hoặc sử dụng mã nội bộ cho cấp phòng ban
 * parentWorkingUnitId: tham chiếu đơn vị cha
 * sibling: số thứ tự nút trong cây cùng cấp
 * treeIndex: chuỗi index cây thư mục 1, 1.1, 1.1.1,... 

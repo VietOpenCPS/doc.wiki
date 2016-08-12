@@ -31,17 +31,18 @@ Entity - serviceconfig quản lý cấu hình dịch vụ công thực hiện tr
 * serviceDomainIndex: Chuỗi tham chiếu lĩnh vực dùng để tìm kiếm theo cây danh mục (lấy theo serviceInfo)
 * serviceAdministrationIndex: Chuỗi tham chiếu cấp hành chính dùng để tìm kiếm theo cây danh mục (lấy theo serviceInfo) 
 * dossierTemplateId: Tham chiếu mẫu hồ sơ thủ tục hành chính (có thể null nếu dv mức độ 2) 
-* govAgencyCode: Mã cơ quan thực hiện thủ tục hành chính
+* govAgencyCode: Mã cơ quan thực hiện thủ tục hành chính lấy theo danh mục GOVERNMENT_AGENCY
 * govAgencyName: Tên cơ quan thực hiện thủ tục
 * serviceInstruction: Hướng dẫn chi tiết thực hiện dịch vụ công tại cơ quan
-* serviceLevel: Mức độ cung cấp của dịch vụ công hiện có: 1-4
-* servicePortal: Cờ đánh dấu tiếp nhận trực tuyến
-* serviceOnegate: Cờ đánh dấu tiếp nhận tiếp nhận hồ sơ một cửa
-* serviceBackoffice: Cờ đánh dấu xử lý hồ sơ trong hệ thống 
+* serviceLevel: Mức độ cung cấp của dịch vụ công hiện có: 2,3,4
+* servicePortal: Cờ đánh dấu có tiếp nhận trực tuyến trên cổng
+* serviceOnegate: Cờ đánh dấu có tiếp nhận tiếp nhận hồ sơ một cửa
+* serviceBackoffice: Cờ đánh dấu xử lý hồ sơ trong hệ thống của cán bộ
 * govAgencyOrganizationId: Mã organizationId trong Liferay tương ứng với govAgencyCode (nếu serviceBackoffice được dựng)
 * serviceCitizen: Cờ đánh dấu dịch vụ công áp dụng cho công dân
 * serviceBusinees: Cơ đánh dấu dịch vụ công áp dụng cho tổ chức/doanh nghiệp
 * serviceProcessId: Tham chiếu quan hệ n-1 với quy trình xử lý thủ tục (serviceprocess)
+* serviceUrl: Địa chỉ nộp hồ sơ trực tuyến (dịch vụ cấp 3, 4) ở site bên ngoài. Địa chỉ này phải để trắng trong trường hợp cờ servicePortal được đánh dấu. 
  
 Việc cấu hình thành phần hồ sơ và cấu hình dịch vụ công phải giống nhau về dữ liệu giữa hệ thống backoffice và frontoffice
 

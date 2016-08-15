@@ -25,4 +25,6 @@
 1. [[OpenCPS 1.3 Release Notes]]
 1. [[OpenCPS 1.4 Release Notes]]
 1. [[OpenCPS-1.4.1-Release-Notes]]
+1. [[OpenCPS-1.5-Release-Notes]]
+
 

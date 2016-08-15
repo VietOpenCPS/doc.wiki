@@ -22,9 +22,8 @@ Phiên bản 1.5 tập trung fix các bug ổn định hệ thống:
 - Các fix bug liên quan đến form động
 - Các fix bug liên quan đến lấy dữ
 
-# Chỉnh sửa giao diện màn hình:
-
-- Chỉnh sửa các màn hình giao diện phía công dân/doanh nghiệp làm thủ tục
+Danh sách các bug đã fix thể hiện trên issue
+https://github.com/VietOpenCPS/opencps/issues?page=1&q=is%3Aissue+milestone%3A%22Release+1.5%22+is%3Aclosed
 
 # Demo
 * http://demo.opencps.vn/

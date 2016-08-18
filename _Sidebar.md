@@ -9,6 +9,7 @@
 1. [[Thiết kế giao diện UI UX]]
 1. [[Hướng dẫn phát triển phần mềm]]
 1. [[Quy tắc làm việc trên kho mã nguồn Github]]
+1. [[Quy tắc quản lý việc sửa lỗi, thêm chức năng mới]] 
 1. [[Quy tắc viết mã nguồn OpenCPS]]
 1. [[Gặp gỡ trao đổi (meetups)]]
 1. [[Đào tạo và chuyển giao công nghệ]]

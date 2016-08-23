@@ -1,7 +1,7 @@
-####OpenCPS v1.0
-**Ngày phát hành dự kiến**: 15/05/2016
+####OpenCPS v1.0 - Phiên bản ra mắt
+**Ngày phát hành**: 15/05/2016
 
-**Các tính năng yêu cầu**  
+Các tính năng ban đầu:  
 * Quản lý dữ liệu danh mục
 * Quản lý người dùng cán bộ
 * Quản lý đăng kí tài khoản công dân, doanh nghiệp và tổ chức
@@ -9,6 +9,31 @@
 * Quản lý dịch vụ công cấp độ 3
   * Doanh nghiệp khai báo nộp hồ sơ trên mạng, xem nội dung hồ sơ, trạng thái xử lý
   * Cán bộ tiếp nhận xử lý và trả kết quả
+
+
+####OpenCPS v1.5 - Phiên bản sẵn sàng triển khai
+**Ngày phát hành**: 15/08/2016
+
+Hoàn thiện đầy đủ các quy trình sử dụng của người dùng:
+* Tra cứu, tìm kiếm thông tin thủ tục hành chính cấp 2
+* Nộp hồ sơ và nhận kết quả qua mạng
+* Thông báo và nôp thanh toán trực tuyến
+* Cán bộ xử lý hồ sơ theo quy trình
+* Tra cứu tình trạng xử lý hồ sơ
+* Cấu hình danh mục dữ liệu
+* Cấu hình thông tin thủ tục hành chính, thành phần hồ sơ, biểu mẫu
+* Cấu hình quy trình xử lý hồ sơ động, tham số hóa các hành động, lệ phí thủ tục, cấp mã số hồ sơ,...
+* Cấu hình form nhập dữ liệu bằng Alpaca
+* Cấu hình biểu mẫu báo cáo bằng Jasper
+* Trao đổi dữ liệu trong hệ thống phân tán bằng JMS
+ 
+
+####OpenCPS v2.0 - Phiên bản hoàn thiện với các tính năng nâng cao
+**Ngày phát hành**: dự kiến tháng 12 năm 2016
+
+
+
+
 
 
 **Kế hoạch release**  

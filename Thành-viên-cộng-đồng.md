@@ -26,10 +26,11 @@
 11. Công ty CP Đầu tư và Phát triển Công nghệ Tâm Việt
 12. Công ty TNHH VELATEK
 13. Công ty TNHH Việt Nam Đan Mạch (VidaGIS)
-14. Công ty Cổ phần phát triển nguồn mở Việt Nam (VINADES)
+14. Công ty Cổ phần Phát triển nguồn mở Việt Nam (VINADES)
 15. Trung tâm Nghiên cứu và Phát triển Quốc gia về công nghệ mở (RDOT) - Bộ KHCN
 16. Công ty Cổ phần Công nghệ Thẻ Nacencomm
 17. Viện Công nghệ thông tin - Đại học Quốc gia Hà Nội (ITI)
+18. Công ty Cổ phần Giải pháp công nghệ Hải Phòng (HPTS)
 
 **BAN ĐIỀU HÀNH**
  1. Tạ Tuấn Anh (FDS) 

@@ -29,6 +29,7 @@
 14. Công ty Cổ phần phát triển nguồn mở Việt Nam (VINADES)
 15. Trung tâm Nghiên cứu và Phát triển Quốc gia về công nghệ mở (RDOT) - Bộ KHCN
 16. Công ty Cổ phần Công nghệ Thẻ Nacencomm
+17. Viện Công nghệ thông tin - Đại học Quốc gia Hà Nội (ITI)
 
 **BAN ĐIỀU HÀNH**
  1. Tạ Tuấn Anh (FDS) 

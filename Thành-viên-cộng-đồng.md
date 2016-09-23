@@ -71,13 +71,12 @@ Chức năng nhiệm vụ xem [[tại đây|Ban người dùng]]
 1. Lê Phú Cường |cuonglp@fds.vn| lephucuongfds | Trưởng nhóm
 3. Vũ Minh Cương | cuongvm@fds.vn | vuminhcuong | Thành viên
 4. Nguyễn Thị Thu | thunt@fds.vn | thutb | Thành viên
-5. Đinh Hồng Khánh | khanhdh@ecoit.asia | Thành viên
-6. Nguyễn Hoàng Tuấn | tuannh@vidagis.com| Thành viên
-7. Nguyễn Hồng Phương |phuongnh@vidagis.com| Thành viên
-8. Vũ Thảo | thao@vinades.vn | vuthao | Thành viên
-9. Hứa Đức Lâm|hdl1702@gmail.com| Thành viên
-10. Nguyễn Bá Phú |mr.nguyenbaphu@gmail.com| Thành viên
-11. Nguyễn Thu Thủy| thuy.mmt@gmail.com| Thành viên
+5. Nguyễn Hoàng Tuấn | tuannh@vidagis.com| Thành viên
+6. Nguyễn Hồng Phương |phuongnh@vidagis.com| Thành viên
+7. Vũ Thảo | thao@vinades.vn | vuthao | Thành viên
+8. Hứa Đức Lâm|hdl1702@gmail.com| Thành viên
+9. Nguyễn Bá Phú |mr.nguyenbaphu@gmail.com| Thành viên
+10. Nguyễn Thu Thủy| thuy.mmt@gmail.com| Thành viên
 
 **NHÓM LẬP TRÌNH BACKEND VÀ FRONTEND-LIFERAY:**
 
@@ -116,8 +115,7 @@ Chức năng nhiệm vụ xem [[tại đây|Ban người dùng]]
 
 **NHÓM THIẾT KẾ ĐỒ HỌA:**
 
-1. Hoàng Trung Kiên | kien.ht@netnam.vn |  | Thành viên
-2. Nguyễn Thùy Linh|nguyenthuylinh25111991@gmail.com| Thành viên
+1. Phùng Anh Đức |ducpa@fds.vn|
 
 **TƯ VẤN - HỖ TRỢ CỘNG ĐỒNG**
 

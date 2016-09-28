@@ -95,6 +95,7 @@ Entity - actionhistory quản lý lịch sử của các phiếu xử lý hồ s
 * actionName: Tên thao tác xử lý
 * actionNote: Ghi chú của người xử lý hồ sơ
 * actionUserId: Người xử lý hồ sơ
+* roleName: Vai trò thực hiện xử lý
 * daysDoing: Số ngày đã thực hiện xử lý 
 * daysDelay: Số ngày bị trễ hẹn so với quy định (trường hợp không có hạn xử lý thì daysDelay = 0)
 

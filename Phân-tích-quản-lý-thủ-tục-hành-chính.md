@@ -14,8 +14,9 @@ Entity - serviceinfo quản lý danh sách các thủ tục hành chính (dịch
 * serviceRecords: Mô tả văn bản pháp lý
 * serviceFee: Mô tả lệ phí thủ tục
 * _serviceInstruction (deprecated): Mô tả hướng dẫn thực hiện_
-* administrationCode: Phân nhóm tổ chức hành chính, tham chiếu danh mục SERVICE_ADMINISTRATION
+* administrationCode: Phân nhóm cơ quan quản lý thủ tục hành chính, tham chiếu danh mục SERVICE_ADMINISTRATION
 * administrationIndex: Mã index tương ứng với adminstrationCode được chọn
+* administrationLevel: Cấp quản lý thủ tục hành chính: 0=cấp tw, 1=cấp tỉnh, 2=cấp huyện, 3=cấp xã
 * domainCode: Phân nhóm nghiệp vụ thủ tục hành chính, tham chiếu danh mục SERVICE_DOMAIN
 * domainIndex: Mã index tương ứng với domainCode được chọn 
 * activeStatus: 0: private (đang biên soạn), 1: public (đang có hiệu lực), 2: outdate (hết hiệu lực thi hành)

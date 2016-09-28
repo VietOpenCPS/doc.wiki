@@ -21,7 +21,7 @@ Entity - serviceinfo quản lý danh sách các thủ tục hành chính (dịch
 * domainIndex: Mã index tương ứng với domainCode được chọn 
 * activeStatus: 0: private (đang biên soạn), 1: public (đang có hiệu lực), 2: outdate (hết hiệu lực thi hành)
 * hasTemplateFiles: Các mẫu đơn, tờ khai của thủ tục hành chính
-* _onlineUrl (deprecated): Đường dẫn URL thực hiện dịch vụ công cấp 3,4_
+* _onlineUrl (deprecated): Đường dẫn URL thực hiện dịch vụ công cấp 3,4 => chuyển sang serviceconfig_ 
  
 Entity - templatefile quản lý các mẫu đơn, tờ khai trong thủ tục hành chính
 * fileName: Tên mẫu đơn, tờ khai

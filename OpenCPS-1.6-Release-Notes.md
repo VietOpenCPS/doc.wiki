@@ -103,7 +103,7 @@ Danh sách các bug đã fix thể hiện trên issue
 https://github.com/VietOpenCPS/opencps/issues?page=2&q=is%3Aissue+milestone%3A%22Release+1.6%22+is%3Aclosed
 
 # Demo
-* http://qa.opencps.vn/
+* http://demo.opencps.vn/
 
 # Download
 * https://github.com/VietOpenCPS/opencps/releases/tag/1.6

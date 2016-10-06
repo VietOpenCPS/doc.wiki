@@ -13,7 +13,11 @@ Entity dossierstatistics quản lý thống kê các hồ sơ
 * domainCode: lĩnh vực nghiệp vụ thủ tục hành chính, tham chiếu danh mục SERVICE_DOMAIN, để null nếu thống kê cho mọi lĩnh vực. 
 * administrationLevel: cấp độ hành chính giải quyết, 0=all, 1=cấp tw, 2=cấp tỉnh, 3=cấp huyện, 4=cấp xã 
 
-_Cơ quan thực hiện và lĩnh vực thủ tục có phân cấp. Do vậy khi tổng hợp thống kê phải đảm bảo số liệu được tính tổng theo nguyên tắc drill down/up.
+_Cơ quan thực hiện và lĩnh vực thủ tục có phân cấp. Do vậy khi tổng hợp thống kê phải đảm bảo số liệu được tính tổng theo nguyên tắc drill down/up. Ví dụ khi thống kê một cơ quan cấp huyện nếu mức độ hành chính thống kê là 0 thì là số liệu thống kê cho các hồ sơ làm ở cấp huyện và xã trực thuộc, nếu mức độ hành chính = 3 thì là số liệu thống kê chỉ cho hồ sơ làm ở cấp huyện._
+
+Entity govagencylevel quản lý mức độ phân cấp của cơ quan giải quyết thủ tục
+* govAgencyCode: mã cơ quan tham chiếu theo danh mục GOVERMENT_AGENCY
+* administrationLevel: cấp độ hành chính của cơ quan 1=cấp tw, 2=cấp tỉnh, 3=cấp huyện, 4=cấp xã 
 
 Mẫu in thống kê theo quy định của thông tư 05/2014/TT-BTP
 

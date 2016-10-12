@@ -41,9 +41,21 @@ Entity - serviceconfig quản lý cấu hình dịch vụ công thực hiện tr
 * govAgencyOrganizationId: Mã organizationId trong Liferay tương ứng với govAgencyCode (nếu serviceBackoffice được dựng)
 * serviceCitizen: Cờ đánh dấu dịch vụ công áp dụng cho công dân
 * serviceBusinees: Cơ đánh dấu dịch vụ công áp dụng cho tổ chức/doanh nghiệp
-* serviceProcessId: Tham chiếu quan hệ n-1 với quy trình xử lý thủ tục (serviceprocess)
+* serviceProcessId: Tham chiếu quy trình xử lý thủ tục chính (serviceprocess)
 * serviceUrl: Địa chỉ nộp hồ sơ trực tuyến (dịch vụ cấp 3, 4) ở site bên ngoài. Địa chỉ này phải để trắng trong trường hợp cờ servicePortal được đánh dấu. 
- 
+
+Một thủ tục thực hiện tại một cơ quan có thể chia thành nhiều lựa chọn với mẫu hồ sơ và quy trình xử lý khác nhau cho các đối tượng khác nhau. Khi đó ngoài cấu hình serviceconfig phải bổ sung thêm thông tin serviceoption như sau.
+
+Entity - serviceoption quản lý cấu hình menu lựa chọn cho dịch vụ công 
+* serviceConfigId: Tham chiếu dịch vụ công
+* optionName: Tên của lựa chọn
+* optionOrder: Thứ tự của lựa chọn
+* autoSelect: Chuỗi pattern xác định việc lựa chọn tự động theo đối tượng xử lý hồ sơ. Để null nếu phải lựa chọn thủ công bởi người làm thủ tục.
+* serviceProcessId: Tham chiếu quy trình xử lý cho thủ tục
+* dossierTemplateId: Tham chiếu mẫu hồ sơ xử lý bởi dịch vụ
+
+Cấu trúc của chuỗi autoSelect sẽ được xác định sau 
+
 Việc cấu hình thành phần hồ sơ và cấu hình dịch vụ công phải giống nhau về dữ liệu giữa hệ thống backoffice và frontoffice
 
 Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục

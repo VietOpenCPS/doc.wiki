@@ -44,21 +44,26 @@ Entity - serviceconfig quản lý cấu hình dịch vụ công thực hiện tr
 * serviceProcessId: Tham chiếu quy trình xử lý thủ tục chính (serviceprocess)
 * serviceUrl: Địa chỉ nộp hồ sơ trực tuyến (dịch vụ cấp 3, 4) ở site bên ngoài. Địa chỉ này phải để trắng trong trường hợp cờ servicePortal được đánh dấu.
 
+Việc cấu hình thành phần hồ sơ và cấu hình dịch vụ công phải giống nhau về dữ liệu giữa hệ thống backoffice và frontoffice
+
 Một thủ tục thực hiện tại một cơ quan có thể chia thành nhiều lựa chọn với mẫu hồ sơ và quy trình xử lý khác nhau cho các đối tượng khác nhau. Khi đó ngoài cấu hình serviceconfig phải bổ sung thêm thông tin serviceoption như sau.
 
 Entity - serviceoption quản lý cấu hình menu lựa chọn cho dịch vụ công 
 * serviceConfigId: Tham chiếu dịch vụ công
+* optionCode: Mã của lựa chọn trong thủ tục hành chính
 * optionName: Tên của lựa chọn
 * optionOrder: Thứ tự của lựa chọn
-* autoSelect: Chuỗi pattern xác định việc lựa chọn tự động theo đối tượng xử lý hồ sơ. Để null nếu phải lựa chọn thủ công bởi người làm thủ tục.
-* serviceProcessId: Tham chiếu quy trình xử lý cho thủ tục
+* autoSelect: Chuỗi pattern xác định việc lựa chọn tự động theo đối tượng xử lý hồ sơ. Để null nếu phải lựa chọn thủ công bởi người làm thủ tục. Cấu trúc của chuỗi autoSelect là một biểu thức, nếu biểu thức được kiểm tra là đúng thì lựa chọn tự động thực hiện.
 * dossierTemplateId: Tham chiếu mẫu hồ sơ xử lý bởi dịch vụ
+* serviceProcessId: Tham chiếu quy trình xử lý cho thủ tục
 
-Cấu trúc của chuỗi autoSelect sẽ được xác định sau 
+Đối với các thủ tục phải đăng kí hồ sơ thương nhân thì việc đăng kí hồ sơ thương nhân được coi là một option tự động thực hiện lần đầu khi thực hiện thủ tục nếu như chưa có đăng kí hồ sơ thương nhân. Nếu như kiểm tra đã đăng kí hồ sơ thương nhân thì thực hiện các lựa chọn còn lại. Lựa chọn tự động đăng kí hồ sơ thương nhân luôn luôn phải đặt ở thứ tự đầu tiên. Lựa chọn cho đăng kí hồ sơ thương nhân được quy định lấy mã code là *REGISTER*
 
-Đối với các thủ tục phải đăng kí hồ sơ thương nhân thì việc đăng kí hồ sơ thương nhân được coi là một option tự động thực hiện lần đầu khi thực hiện thủ tục nếu như chưa có đăng kí hồ sơ thương nhân. Nếu như kiểm tra đã đăng kí hồ sơ thương nhân thì thực hiện các lựa chọn còn lại. Lựa chọn tự động đăng kí hồ sơ thương nhân luôn luôn phải đặt ở thứ tự đầu tiên.
-
-Việc cấu hình thành phần hồ sơ và cấu hình dịch vụ công phải giống nhau về dữ liệu giữa hệ thống backoffice và frontoffice
+Entity - businessregister quản lý kết qủa đăng kí hồ sơ thương nhân cho từng thủ tục hành chính tại cơ quan làm thủ tục.
+* ownerOrganizationId: Tham chiếu mã id của business
+* serviceConfigId: Tham chiếu dịch vụ công đã thực hiện thủ tục đăng kí thương nhân
+* dossierId: Tham chiếu hồ sơ thực hiện đăng kí thương nhân
+* validStatus: Trạng thái đánh dấu việc đăng ký hồ sơ thương nhân đã hoàn tất: 0: đang kiểm tra; 1: đăng ký thành công; 2: hủy hoặc đăng ký không được chấp nhận 
 
 Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
 * oid: mã duy nhất của hồ sơ được dùng trong trao đổi
@@ -70,6 +75,8 @@ Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
 * serviceDomainIndex: Chuỗi tham chiếu lĩnh vực dùng để tìm kiếm theo cây danh mục
 * serviceAdministrationIndex: Chuỗi tham chiếu cấp hành chính dùng để tìm kiếm theo cây danh mục
 * dossierTemplateId: Tham chiếu mẫu hồ sơ sử dụng
+* optionCode: lựa chọn thực hiện thủ tục
+* optionName: tên lựa chọn được thực hiện
 * govAgencyCode: Mã cơ quan thực hiện thủ tục hành chính
 * govAgencyName: Tên cơ quan thực hiện thủ tục
 * govAgencyOrganizationId: Mã Id của cơ quan thực hiện thủ tục

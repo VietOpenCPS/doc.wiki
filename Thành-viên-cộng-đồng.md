@@ -31,6 +31,7 @@
 16. Công ty Cổ phần Công nghệ Thẻ Nacencomm
 17. Viện Công nghệ thông tin - Đại học Quốc gia Hà Nội (ITI)
 18. Công ty Cổ phần Giải pháp công nghệ Hải Phòng (HPTS)
+19. Công ty Cổ phần BPECH
 
 **BAN ĐIỀU HÀNH**
  1. Tạ Tuấn Anh (FDS) 

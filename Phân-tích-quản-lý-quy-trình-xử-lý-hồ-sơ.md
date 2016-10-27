@@ -45,11 +45,13 @@ Entity - processworkflow định nghĩa thao tác xử lý tại các bước tr
    * weekly: thực hiện theo lịch tuần (giờ cụ thể được cấu hình trong hệ thống) 
 * preCondition: chuỗi điều kiện kiểm tra để thao tác có thể thực hiện. Có thể đưa ra nhiều điều kiện được phân cách nhau bởi dấu ,. Các nút thao tác manual trên giao diện chỉ hiển thị điều kiện là trắng hoặc được thỏa mã.
    * payok: các yêu cầu phiếu thanh toán đã được xác nhận nộp đầy đủ bởi kế toán 
-   * tag label: kiểm tra hồ sơ được đánh tag với giá trị label
+   * tag <label>: kiểm tra hồ sơ được đánh tag với giá trị label
    * cancel: có yêu cầu rút hồ sơ đang trong quá trình xử lý
-   * service id: kiểm tra id của thủ tục hành chính
+   * service <id>: kiểm tra id của thủ tục hành chính
    * onegate: hồ sơ được tiếp nhận tại bộ phận một cửa
    * online: hồ sơ được tiếp nhận trực tuyến
+   * delay <n>: hồ sơ đang bị qúa hạn xử lý n ngày
+   * waiting <n>: hồ sơ đang chờ bổ sung qúa n ngày 
 * actionCode: Mã hành động dùng để tích hợp giữa phần mềm nghiệp vụ và phần mềm lõi
 * actionName: Tên mô tả hành động xử lý hồ sơ (đươc hiển thị trên nút của form xử lý)     
 * assignUser: Cờ đánh dấu bước này phải có phân công cụ thể người xử lý cho bước tiếp theo. 

@@ -43,7 +43,7 @@ Entity - processworkflow định nghĩa thao tác xử lý tại các bước tr
    * hourly: thực hiện theo lịch giờ (mỗi giờ kiểm tra thực hiện một lần)
    * daily: thực hiện theo lịch ngày (giờ cụ thể được cấu hình trong hệ thống)
    * weekly: thực hiện theo lịch tuần (giờ cụ thể được cấu hình trong hệ thống) 
-* preCondition: chuỗi điều kiện kiểm tra để thao tác có thể thực hiện. Có thể đưa ra nhiều điều kiện được phân cách nhau bởi dấu ,. Các nút thao tác manual trên giao diện chỉ hiển thị điều kiện là trắng hoặc được thỏa mã.
+* preCondition: chuỗi điều kiện kiểm tra để thao tác có thể thực hiện. Có thể đưa ra nhiều điều kiện được phân cách nhau bởi dấu ,. Các nút thao tác manual trên giao diện chỉ hiển thị khi điều kiện là trắng hoặc được thỏa mã.
    * payok: các yêu cầu phiếu thanh toán đã được xác nhận nộp đầy đủ bởi kế toán 
    * tag [label]: kiểm tra hồ sơ được đánh tag với giá trị label
    * cancel: có yêu cầu rút hồ sơ đang trong quá trình xử lý

@@ -23,7 +23,7 @@ Entity - dossierpart quản lý cấu trúc thành phần của mẫu hồ sơ
 * sampleData: Dữ liệu mẫu cho form (theo đúng schema). Dùng để điền sẵn một số dữ liệu vào form khi tạo mới.
 * required: Cờ đánh dấu thành phần phải được kiểm tra có dữ liệu hợp lệ khi submit hồ sơ
 * templateFileNo: Mã kí hiệu mẫu đơn, tờ khai cho thành phân hồ sơ loại 1-2-5-6
-* dossierFileNoPattern: Chuỗi cấu hình sinh tự động số giấy tờ
+* dossierFileNoPattern: Chuỗi mẫu cấu hình để sinh tự động số hiệu giấy tờ kết qủa. 
 
 _Khi đánh số các thành phần hồ sơ, luôn luôn đặt các loại giấy nộp lên trước các loại giấy trung gian và kết quả để thể hiện thứ tự sinh ra trong quá trình xử lý hồ sơ_
 

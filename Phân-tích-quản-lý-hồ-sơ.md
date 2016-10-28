@@ -23,6 +23,7 @@ Entity - dossierpart quản lý cấu trúc thành phần của mẫu hồ sơ
 * sampleData: Dữ liệu mẫu cho form (theo đúng schema). Dùng để điền sẵn một số dữ liệu vào form khi tạo mới.
 * required: Cờ đánh dấu thành phần phải được kiểm tra có dữ liệu hợp lệ khi submit hồ sơ
 * templateFileNo: Mã kí hiệu mẫu đơn, tờ khai cho thành phân hồ sơ loại 1-2-5-6
+* dossierFileNoPattern: Chuỗi cấu hình sinh tự động số giấy tờ
 
 _Khi đánh số các thành phần hồ sơ, luôn luôn đặt các loại giấy nộp lên trước các loại giấy trung gian và kết quả để thể hiện thứ tự sinh ra trong quá trình xử lý hồ sơ_
 
@@ -40,7 +41,7 @@ Entity - serviceconfig quản lý cấu hình dịch vụ công thực hiện tr
 * serviceBackoffice: Cờ đánh dấu xử lý hồ sơ trong hệ thống của cán bộ
 * govAgencyOrganizationId: Mã organizationId trong Liferay tương ứng với govAgencyCode (nếu serviceBackoffice được dựng)
 * serviceCitizen: Cờ đánh dấu dịch vụ công áp dụng cho công dân
-* serviceBusinees: Cơ đánh dấu dịch vụ công áp dụng cho tổ chức/doanh nghiệp
+* serviceBusinees: Cờ đánh dấu dịch vụ công áp dụng cho tổ chức/doanh nghiệp
 * serviceProcessId: Tham chiếu quy trình xử lý thủ tục chính (serviceprocess)
 * serviceUrl: Địa chỉ nộp hồ sơ trực tuyến (dịch vụ cấp 3, 4) ở site bên ngoài. Địa chỉ này phải để trắng trong trường hợp cờ servicePortal được đánh dấu.
 

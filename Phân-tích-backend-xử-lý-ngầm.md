@@ -111,6 +111,8 @@ Mẫu dữ liệu là json data. Trong đó thay thế các chuỗi dữ liệu 
    * _contactName: tên người liên lạc
    * _contactTelNo: số điện thoại liên lạc
    * _contactEmail: địa chỉ email
+   * _dossierFileNo: số hiệu của giấy tờ được tạo ra
+   * _dossierFileDate: ngày của giâý tờ được tạo ra
 - Lấy theo giá trị đã có trong hồ sơ từ một giấy tờ khác. Cú pháp để thể hiện như sau: #variable@paper
    * variable: tên biến object trong json. Một biến mang giá trị có thể là một chuỗi, một đối tượng dữ liệu json hoặc một mảng dữ liệu. Trong trường hợp tên biến xuất hiện nhiều lần trong mảng json, giá trị được chọn là của đối tượng có thứ tự ngầm định tương ứng với số giấy tờ. Ví dụ với giấy đầu tiên được tạo ra thì lấy giá trị của đối tượng thứ 0 trong mảng, tiếp đó giấy thứ 2 (có cùng thành phần) được tạo ra thì lấy giá trị của đối tượng thứ 1 trong mảng,...  
    * paper: số hiệu của giấy tờ chứa dữ liệu để copy. Chú ý cùng một số hiệu paper có thể có nhiều giấy khác nhau trong CSDL. Chỉ sử dụng các paper trong context và thứ tự ưu tiên như sau: nằm trong cùng hồ sơ riêng, nằm trong cùng hồ sơ chính, nằm ở hồ sơ khác của cùng tác giả và có thời gian mới nhất (chỉ áp dụng đối với loại giấy tờ input)
@@ -120,4 +122,11 @@ Mẫu dữ liệu là json data. Trong đó thay thế các chuỗi dữ liệu 
 *Tiện ích sinh mẫu in dạng báo cáo dựa trên thiết kế jasper (JasperReportExporter)*
 
 - Sử dụng datasource là json cho các mẫu report sinh ra. Lược đồ dữ liệu được định nghĩa bởi alpaca.
- 
+
+*Tiện ích sinh tự động số hiệu & ngày của giấy tờ kết qủa (DossierFileNoGenerator)*
+
+Giấy tờ form kết qủa tạo ra sẽ được tự động điền ngày và số hiệu theo cấu hình của mẫu giấy tờ. Chuỗi cấu hình sinh số giấy tờ sử dụng các chữ cái để đại diện cho việc sinh mã số:
+  - {YYYY} hoặc {YY}: năm hiện tại
+  - {MM}: tháng hiện tại
+  - {DD}: ngày hiện tại
+  - {NNNNN}: số serial giấy tờ được sinh ra (chú ý số kí tự N thể hiện độ dài chuỗi số tự sinh). Phải có tối thiểu 2 kí tự trong chuỗi số serial. Nếu số serial được reset lại theo ngày, tháng, năm thì thêm đuôi chữ như sau {NNNNN-D}, {NNNNN-M}, {NNNNN-Y}

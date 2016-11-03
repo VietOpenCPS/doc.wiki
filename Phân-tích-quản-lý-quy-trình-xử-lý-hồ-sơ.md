@@ -197,10 +197,9 @@ Các màn hình
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/23processmgtonegatedossierhistory.png)
 * Màn hình danh sách kết quả cần trả
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/23processmgtonegatereturnlist.png)
-Các hồ sơ cần trả kết qủa là hồ sơ đang ở trạng thái releasing. Sau khi trả hồ sơ sẽ chuyển trạng thái ended.
+Các hồ sơ cần trả kết qủa là hồ sơ đang ở trạng thái releasing. Sau khi trả hồ sơ sẽ chuyển trạng thái theo quy trình (thông thường sẽ là kết thúc quy trình xử lý). Thêm hành động in phiếu gửi kết qủa qua bưu điện.
 * Màn hình thực hiện trả kết quả
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/23processmgtonegatedossierreturn.png)
-Khi nhấn vào trả kết qủa thì phải thực hiện quy trình qua engine xử lý hồ sơ
+Khi nhấn vào trả kết qủa thì phải thực hiện quy trình qua engine xử lý hồ sơ.
 * Màn hình báo thực hiện trả kết quả thành công
 ![](https://github.com/VietOpenCPS/doc/blob/master/SRS/processmgt/23processmgtonegatedossierreturnsuccess.png)
-

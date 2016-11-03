@@ -81,7 +81,7 @@ Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
 * govAgencyCode: Mã cơ quan thực hiện thủ tục hành chính
 * govAgencyName: Tên cơ quan thực hiện thủ tục
 * govAgencyOrganizationId: Mã Id của cơ quan thực hiện thủ tục
-* serviceMode: 0-nhận trực tuyến nội bộ; 1-nhận trực tuyến từ xa; 2-nhận từ một cửa; 3-thống kê ngoài
+* serviceMode: 0-nhận trực tuyến trên cùng hệ thống; 1-nhận trực tuyến từ xa; 2-nhận từ một cửa điện tử; 3-báo cáo từ hệ thống bên ngoài
 * counter: Số đếm hồ sơ của kho cá nhân, tổ chức
 * subjectId: Id của cá nhân, tổ chức đứng tên chủ hồ sơ    
 * subjectName: Tên của cá nhân, tổ chức đứng tên chủ hồ sơ        
@@ -107,6 +107,9 @@ Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
    * waiting: hồ sơ đang được chờ bổ sung giấy tờ
    * paying: hồ sơ đang được chờ thanh toán
    * processing: hồ sơ đang được xử lý
+   * crosshandover: hồ sơ chờ bàn giao liên thông cơ quan
+   * handover: hồ sơ chờ bàn giao xử lý trong nội bộ tổ chức
+   * releasing: trờ trả kết qủa (tại bộ phận một cửa hoặc thông qua bưu điện)
    * ended: kết thúc quy trình xử lý hồ sơ (đối với nhánh hoặc cả hồ sơ chính). Sẵn sàng trả kết quả ở bộ phận một cửa
    * system: hồ sơ đang được hệ thống xử lý (khi trao đổi giữa frontoffice và backoffice)
    * error: hồ sơ đang có lỗi xử lí trong hệ thống

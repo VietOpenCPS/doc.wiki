@@ -53,7 +53,8 @@ Entity - processworkflow định nghĩa thao tác xử lý tại các bước tr
    * onegate: hồ sơ được tiếp nhận tại bộ phận một cửa
    * online: hồ sơ được tiếp nhận trực tuyến
    * delay [n]: hồ sơ đang bị qúa hạn xử lý n ngày
-   * waiting [n]: hồ sơ đang chờ bổ sung qúa n ngày 
+   * waiting [n]: hồ sơ đang chờ bổ sung đã qúa n ngày
+   * sync: hồ sơ đã được đồng bộ dữ liệu thành công (sync = 2) 
 * actionCode: Mã hành động dùng để tích hợp giữa phần mềm nghiệp vụ và phần mềm lõi
 * actionName: Tên mô tả hành động xử lý hồ sơ (đươc hiển thị trên nút của form xử lý)     
 * assignUser: Cờ đánh dấu bước này phải có phân công cụ thể người xử lý cho bước tiếp theo. 

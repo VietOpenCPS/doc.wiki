@@ -58,12 +58,13 @@ Entity - serviceoption quản lý cấu hình menu lựa chọn cho dịch vụ 
 * dossierTemplateId: Tham chiếu mẫu hồ sơ xử lý bởi dịch vụ
 * serviceProcessId: Tham chiếu quy trình xử lý cho thủ tục
 
-Đối với các thủ tục phải đăng kí hồ sơ thương nhân thì việc đăng kí hồ sơ thương nhân được coi là một option tự động thực hiện lần đầu khi thực hiện thủ tục nếu như chưa có đăng kí hồ sơ thương nhân. Nếu như kiểm tra đã đăng kí hồ sơ thương nhân thì thực hiện các lựa chọn còn lại. Lựa chọn tự động đăng kí hồ sơ thương nhân luôn luôn phải đặt ở thứ tự đầu tiên. Lựa chọn cho đăng kí hồ sơ thương nhân được quy định lấy mã code là *REGISTER*
+Đối với các thủ tục phải đăng kí hồ sơ thương nhân thì việc đăng kí hồ sơ thương nhân được coi là một option tự động thực hiện lần đầu khi thực hiện thủ tục nếu như chưa có đăng kí hồ sơ thương nhân. Nếu như kiểm tra đã đăng kí hồ sơ thương nhân (trong entity businessregister) thì thực hiện các lựa chọn còn lại. Lựa chọn tự động đăng kí hồ sơ thương nhân luôn luôn phải đặt ở thứ tự đầu tiên. Lựa chọn cho đăng kí hồ sơ thương nhân được quy định lấy mã code là *REGISTER*
 
 Entity - businessregister quản lý kết qủa đăng kí hồ sơ thương nhân cho từng thủ tục hành chính tại cơ quan làm thủ tục.
 * ownerOrganizationId: Tham chiếu mã id của business
-* serviceConfigId: Tham chiếu dịch vụ công đã thực hiện thủ tục đăng kí thương nhân
-* dossierId: Tham chiếu hồ sơ thực hiện đăng kí thương nhân
+* dossierTemplateId: Tham chiếu mẫu hồ sơ đăng kí thương nhân
+* serviceProcessId: Tham chiếu quy trình thực hiện đăng kí thương nhân
+* dossierId: Tham chiếu hồ sơ đã thực hiện đăng kí thương nhân
 * validStatus: Trạng thái đánh dấu việc đăng ký hồ sơ thương nhân đã hoàn tất: 0: đang kiểm tra; 1: đăng ký thành công; 2: hủy hoặc đăng ký không được chấp nhận 
 
 Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục

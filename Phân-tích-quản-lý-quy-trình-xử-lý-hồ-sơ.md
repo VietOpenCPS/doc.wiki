@@ -8,6 +8,8 @@ Entity - serviceprocess quản lý các quy trình giải quyết thủ tục h�
 
 Quan hệ 1-n với serviceconfig trong định nghĩa dịch vụ công cấp 3.
 
+Trong các quy trình, luôn tồn tại một quy trình đặc biệt có processNo = "DEFAULT". Quy trình này áp dụng chung để xử lý tiếp nhận và trả kết qủa tất cả các loại hồ sơ trên cổng DVCTT theo một luồng chuẩn. Trong quy trình này thì việc cấp mã số và xử lý chi tiết được thực hiện bằng phần mềm ứng dụng nghiệp vụ. Quy trình chỉ thể hiện các luồng chuyển các trạng thái chính của hồ sơ như new->receiving->processing->waiting->... 
+
 Entity - processstep định nghĩa các bước xử lý trong quy trình 
 * serviceProcessId: Tham chiếu quy trình chứa bước xử lý        
 * stepName: Tên bước trong quy trình

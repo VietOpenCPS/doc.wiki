@@ -42,7 +42,7 @@ Entity - serviceconfig quản lý cấu hình dịch vụ công thực hiện tr
 * govAgencyOrganizationId: Mã organizationId trong Liferay tương ứng với govAgencyCode (nếu serviceBackoffice được dựng)
 * serviceCitizen: Cờ đánh dấu dịch vụ công áp dụng cho công dân
 * serviceBusinees: Cờ đánh dấu dịch vụ công áp dụng cho tổ chức/doanh nghiệp
-* serviceProcessId: Tham chiếu quy trình xử lý thủ tục chính (serviceprocess). Các thủ tục chỉ tiếp nhận được ngầm định xử lý bởi quy trình đặc biệt là quy trình chuẩn.
+* serviceProcessId: Tham chiếu quy trình xử lý thủ tục chính (serviceprocess). Các thủ tục chỉ tiếp nhận được ngầm định xử lý bởi quy trình đặc biệt là quy trình chuẩn. Quy trình là yêu cầu bắt buộc phải có đối với dịch vụ được đánh dấu một trong các cờ portal/onegate/backoffice.
 * serviceUrl: Địa chỉ nộp hồ sơ trực tuyến (dịch vụ cấp 3, 4) ở site bên ngoài. Địa chỉ này phải để trắng trong trường hợp cờ servicePortal được đánh dấu.
 
 Việc cấu hình thành phần hồ sơ và cấu hình dịch vụ công phải giống nhau về dữ liệu giữa hệ thống backoffice và frontoffice

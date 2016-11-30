@@ -111,7 +111,7 @@ Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
    * handover: hồ sơ chờ bàn giao xử lý trong nội bộ tổ chức
    * releasing: chờ trả kết qủa (tại bộ phận một cửa hoặc thông qua bưu điện)
    * ended: kết thúc quy trình xử lý hồ sơ (đối với nhánh hoặc cả hồ sơ chính)
-   * system: hồ sơ đang được hệ thống xử lý (khi trao đổi giữa frontoffice và backoffice)
+   * system: hồ sơ đang được hệ thống xử lý (khi trao đổi hồ sơ và trạng thái giữa frontoffice và backoffice)
    * error: hồ sơ đang có lỗi xử lí trong hệ thống
 * dossierSource: Cờ đánh dấu nguồn tạo hồ sơ, 0- nguồn tiếp nhận trực tuyến, 1- nguồn tiếp nhận mốt cửa. Khi hồ sơ được tạo ra trên hệ thống trực tuyến thì việc đồng bộ dữ liệu hồ sơ là bắt buộc. Nếu việc đồng bộ không thành công thì hệ thống phải báo lỗi.
 * keypayRedirectUrl: địa chỉ url dùng để báo kết quả thanh toán trực tuyến. Nếu null thì hệ thống không hỗ trợ việc báo thanh toán trực tuyến. Địa chỉ này phải lấy từ tham số cấu hình dịch vụ của cổng.

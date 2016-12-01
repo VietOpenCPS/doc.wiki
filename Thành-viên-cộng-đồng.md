@@ -32,6 +32,7 @@
 17. Viện Công nghệ thông tin - Đại học Quốc gia Hà Nội (ITI)
 18. Công ty Cổ phần Giải pháp công nghệ Hải Phòng (HPTS)
 19. Công ty Cổ phần BPECH
+20. Trung tâm Mạng - Đại học Bách khoa Hà Nội
 
 **BAN ĐIỀU HÀNH**
  1. Tạ Tuấn Anh (FDS) 

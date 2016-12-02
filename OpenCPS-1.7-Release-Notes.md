@@ -91,6 +91,7 @@
 
 
 Danh sách các bug đã fix thể hiện trên issue
+
 https://github.com/VietOpenCPS/opencps/issues?q=is%3Aissue+milestone%3A%22Release+1.7%22+is%3Aclosed
 
 

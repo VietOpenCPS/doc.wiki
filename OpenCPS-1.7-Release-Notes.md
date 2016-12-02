@@ -1,14 +1,14 @@
 #Chức năng:
+* Thêm chức năng Thông báo cho cán bộ, công dân trên phần mềm tương tự như facebook và thông qua email 
+* Tích hợp thêm cổng thanh toán trực tuyến VTC Pay
+* Chỉnh sửa lại giao diện theo thiết kế, đáp ứng tốt cho trình duyệt Safari
+* Thay đổi màn hình giao diện quản trị theo thiết kế mới 
 * Ẩn những phân nhóm hồ sơ có số hồ sơ =0   
 * Sửa lại tên giấy tờ kết quả  
 * Màn hình đầu tiên khi lựa chọn thủ tục cần lựa chọn lĩnh vực thủ tục 
 * Cập nhật lại log hồ sơ và lịch sử xử lý theo thiết kế mới  
 * Issue liên quan đến các bước đăng ký tài khoản của công dân/doanh nghiệp  
 * Thêm menu phân nhóm trạng thái hồ sơ bên phía cán bộ 
-* Thay đổi màn hình giao diện quản trị theo thiết kế mới 
-* Thêm chức năng Thông báo cho cán bộ, công dân trên phần mềm và email.
-* Tích hợp thêm cổng thanh toán trực tuyến VTC Pay.
-* Chỉnh sửa lại giao diện theo thiết kế. 
 
 #Bugfix:
 

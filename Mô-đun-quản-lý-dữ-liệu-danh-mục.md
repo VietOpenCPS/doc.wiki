@@ -32,6 +32,17 @@ Entity: dictitem – quản lý các mục dữ liệu trong bộ danh mục
 - treeIndex: chuỗi sắp xếp cây thư mục: 1; 1.1; 1.2; 1.2.1; 1.2.2; 2; 2.1; 2.2;... (được cập nhật tự động)
 - issueStatus: Trạng thái phát hành: 0: drafting (đang biên tập); 1: inuse (đang được sử dụng chính thức); 2: exprired (đã hết hạn sử dụng);
 
+Entity: dictgroup – quản lý các nhóm dữ liệu trong bộ danh mục
+- dictCollectionId: tham chiếu bộ danh mục dữ liệu
+- dictVersionId: tham chiếu version của bộ danh mục
+- groupCode:  mã của nhóm mục dữ liệu
+- groupName: tên mục dữ liệu (có thể đa ngôn ngữ)
+- issueStatus: trạng thái phát hành: 0: drafting (đang biên tập); 1: inuse (đang được sử dụng chính thức); 2: exprired (đã hết hạn sử dụng);
+
+Entity: dictgroupitem – quản lý quan hệ n-n giữa nhóm và mục dữ liệu
+- dictGroupId: tham chiếu nhóm mục dữ liệu
+- dictItemId: tham chiếu mục dữ liệu
+
 API:
 - Tìm kiếm mục dữ liệu theo mã trong một bộ danh mục
 - Tìm kiếm tất cả mục dữ liệu trong một bộ danh mục

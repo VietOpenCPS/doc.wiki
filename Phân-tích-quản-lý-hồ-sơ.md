@@ -178,6 +178,8 @@ Entity dossierfile quản lý các giấy tờ trong một hồ sơ
 * original: Cờ đánh dấu giấy tờ là giấy tờ gốc được tải lên hệ thống hoặc được trả về từ kết quả thủ tục
 * renewDatetime: Ngày giờ hồ sơ được bổ sung sau khi submit lần đầu
 * syncStatus: trạng thái đồng bộ: 0-chưa cần đồng bộ, 1-yêu cầu đồng bộ, 2-đồng bộ thành công, 3-đồng bộ bị lỗi.
+* signCheck: kiểm tra chữ kí số: 0-không có kí số, 1-kí số hợp lệ, 2-kí số không hợp lệ
+* signInfo: chuỗi thông tin kí số kèm theo văn bản
 
 Tham khảo yêu cầu SRS [tại đây](https://github.com/VietOpenCPS/doc/tree/master/SRS/dossiermgt)
 

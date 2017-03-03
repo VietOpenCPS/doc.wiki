@@ -33,6 +33,7 @@
 18. Công ty Cổ phần Giải pháp công nghệ Hải Phòng (HPTS)
 19. Công ty Cổ phần BPECH
 20. Trung tâm Mạng - Đại học Bách khoa Hà Nội
+21. Công ty TNHH TCI Việt Nam 
 
 **BAN ĐIỀU HÀNH**
  1. Tạ Tuấn Anh (FDS) 

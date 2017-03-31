@@ -8,6 +8,21 @@ OpenCPS là phần mềm lõi phục vụ cung cấp dịch vụ công trực tu
 * Trang trình diễn sản phẩm: [opencps.vn](http://demo.opencps.vn)
 * Trang phục vụ kiểm thử: [qa.opencps.vn](http://qa.opencps.vn)
 
+## Thông tin phát hành
+1. [[OpenCPS-1.7-Release-Notes]]
+1. [[OpenCPS-1.6-Release-Notes]]
+1. [[OpenCPS-1.5-Release-Notes]]
+1. [[OpenCPS-1.4.1-Release-Notes]]
+1. [OpenCPS-1.4-Release-Notes](https://github.com/VietOpenCPS/doc/wiki/OpenCPS-1.4-Release-Notes)
+1. [OpenCPS-1.3-Release-Notes](https://github.com/VietOpenCPS/doc/wiki/OpenCPS-1.3-Release-Notes)
+1. [[OpenCPS-1.2-Release-Notes]]
+1. [[OpenCPS 1.1 Release Notes]]
+1. [[OpenCPS 1.0.3 Release Notes]]
+1. [[OpenCPS 1.0.2 Release Notes]]
+1. [[OpenCPS-1.0.1-Release-Notes]]
+1. [[OpenCPS 1.0 Release Notes]]
+1. [[OpenCPS 0.2 - Release Notes]]
+
 ## Nội dung
 1. [[Bắt đầu với OpenCPS]]
 1. [[Cài đặt sử dụng OpenCPS]]
@@ -25,21 +40,6 @@ OpenCPS là phần mềm lõi phục vụ cung cấp dịch vụ công trực tu
 1. [[Thành viên cộng đồng]]
 1. [[Các kênh thông tin liên lạc và quy định]]
 1. [[Các thuật ngữ thường dùng]]
-
-## Thông tin phát hành
-1. [[OpenCPS 0.2 - Release Notes]]
-1. [[OpenCPS 1.0 Release Notes]]
-1. [[OpenCPS-1.0.1-Release-Notes]]
-1. [[OpenCPS 1.0.2 Release Notes]]
-1. [[OpenCPS 1.0.3 Release Notes]]
-1. [[OpenCPS 1.1 Release Notes]]
-1. [[OpenCPS-1.2-Release-Notes]]
-1. [OpenCPS-1.3-Release-Notes](https://github.com/VietOpenCPS/doc/wiki/OpenCPS-1.3-Release-Notes)
-1. [OpenCPS-1.4-Release-Notes](https://github.com/VietOpenCPS/doc/wiki/OpenCPS-1.4-Release-Notes)
-1. [[OpenCPS-1.4.1-Release-Notes]]
-1. [[OpenCPS-1.5-Release-Notes]]
-1. [[OpenCPS-1.6-Release-Notes]]
-1. [[OpenCPS-1.7-Release-Notes]]
 
 ## Giấy phép sử dụng
 OpenCPS sử dụng giấy phép mã nguồn mở AGPL V3+  

@@ -1,4 +1,4 @@
-#Chức năng:
+# Chức năng:
 * Module thống kê hồ sơ cho phép cán bộ, người làm thủ tục theo dõi tình hình giải quyết thủ tục hành chính
 
 * Module chữ ký số doanh nghiệp, tích hợp chũ ký số doanh nghiệp với các 
@@ -9,7 +9,7 @@
 
 * Thêm chức năng tích hợp với hệ thống chuyển phát VNPost, thông báo thu hồ sơ và trả kết quả thông qua hệ thống chuyển phát.
 
-#Bugfix:
+# Bugfix:
 
 * Lỗi không lưu được thành phần hồ sơ con lớn hơn 10 
 * Validate bắt buộc giấy tờ kết quả tại 1 hành động  

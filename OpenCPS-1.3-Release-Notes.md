@@ -1,9 +1,9 @@
-#Chức năng:
+# Chức năng:
 
 - Bổ sung chức năng gửi và nhận theo mô hình backend phân tán
 - Xác nhận lại chữ ký số
 
-#Bugfix:
+# Bugfix:
 
 - Khi thêm mới hay xóa thành phần hồ sơ màn hình kết quả quay về tab “Cập nhật hồ sơ” (#600)
 - DN: Xem mẫu đơn khai trực tuyến báo lõi no-attachment-file (#596)

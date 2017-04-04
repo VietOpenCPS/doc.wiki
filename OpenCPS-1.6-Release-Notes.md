@@ -1,8 +1,8 @@
-#Chức năng:
+# Chức năng:
 
 * Phiên bản 1.6 không phát triển thêm các chức năng mới, mà tập trung vào fix lỗi và ổn định hệ thống.
 
-#Bugfix:
+# Bugfix:
 * Lỗi thông báo khi tải thành phần hồ sơ bug fixed
 
 * Chức năng chỉ xem bị lỗi không xem được chi tiết hồ sơ bug fixed

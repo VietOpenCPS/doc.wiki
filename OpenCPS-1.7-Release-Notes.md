@@ -1,4 +1,4 @@
-#Chức năng:
+# Chức năng:
 * Thêm chức năng Thông báo cho cán bộ, công dân trên phần mềm tương tự như facebook và thông qua email 
 * Tích hợp thêm cổng thanh toán trực tuyến VTC Pay
 * Chỉnh sửa lại giao diện theo thiết kế, đáp ứng tốt cho trình duyệt Safari
@@ -10,7 +10,7 @@
 * Issue liên quan đến các bước đăng ký tài khoản của công dân/doanh nghiệp  
 * Thêm menu phân nhóm trạng thái hồ sơ bên phía cán bộ 
 
-#Bugfix:
+# Bugfix:
 
 * Trên danh sách quản lý hồ sơ, doanh nghiệp gửi hồ sơ, hệ thống báo thành công, lỗi: hệ thống đang hiển thị danh sách hs có trạng thái Tạo mới, không hiển thị tất cả"
 *  Chưa chuyển trạng thái phiếu thanh toán khi thanh toán trực tuyến
@@ -85,9 +85,6 @@
 * Lỗi chữ bị đề trong phân nhóm theo bước xử lý						
 * Lỗi hiển thị người có vai trò chỉ xem trên list Phân công người xử lý bước sau 			
 * NLTT chưa xem được thông báo yêu cầu bổ sung (yêu cầu cần phải xử lý) trên tab Kết quả thực hiện 
-
-
-
 
 
 Danh sách các bug đã fix thể hiện trên issue

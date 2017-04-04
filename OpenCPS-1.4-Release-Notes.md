@@ -1,10 +1,10 @@
-#Chức năng:
+# Chức năng:
 
 - Hoàn thiện chức năng gửi nhận theo mô hình phân tán
 - Hoàn thiện UI/UX phía công dân/doanh nghiệp nộp hồ sơ
 - Bổ xung tính năng tích hợp với phần mềm xử lý nghiệp vụ (domain) thông qua các API service
 
-#Bugfix:
+# Bugfix:
 
 https://github.com/VietOpenCPS/opencps/issues?q=is%3Aissue+milestone%3A%22Release+1.4%22+is%3Aclosed
 

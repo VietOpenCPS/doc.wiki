@@ -1,11 +1,11 @@
-#Chức năng:
+# Chức năng:
 
 - Tích hợp chức năng chữ ký số, cho phép cán bộ xử lý xác nhận ký số trên kết quả trả về.
 - Module chức năng Quản lý theo dõi nhật kí xử lý hồ sơ (Cán bộ quản lý)
 - Module chức năng Thông báo danh sách hồ sơ (Công dân, doanh nghiệp)
 - Module chức năng Tiếp nhận hồ sơ qua mạng, hướng dẫn thực hiện dịch vụ công trực tuyến (Công dân, Doanh nghiệp)
 
-#Bugfix:
+# Bugfix:
 
 - Sửa tài khoản cán bộ: Vẫn giữ chức vụ cũ sau khi sửa đổi chức vụ cán bộ (#506)
 - Sửa tài khoản cán bộ: Bỏ chức năng popup, chỉnh lại theo thiết kế (#365)

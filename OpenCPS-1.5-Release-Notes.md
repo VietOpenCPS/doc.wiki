@@ -1,4 +1,4 @@
-#Chức năng:
+# Chức năng:
 
 Thay đỏi giao diện người dùng theo UI/UX mới, trên các màn hình giao diện
 - Tài khoản khách (chưa đăng nhập)
@@ -15,7 +15,7 @@ Thay đỏi giao diện người dùng theo UI/UX mới, trên các màn hình g
   * Màn hình quản lý thanh toán (với tài khoản kế toán)
   * Màn hình tiếp nhận hồ sơ (với tài khoản văn thư)
 
-#Bugfix:
+# Bugfix:
 
 Phiên bản 1.5 tập trung fix các bug ổn định hệ thống:
 - Các fix bug liên quan đến việc tạo hồ sơ và gửi hồ sơ

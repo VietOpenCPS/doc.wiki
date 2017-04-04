@@ -1,8 +1,8 @@
-#Chức năng:
+# Chức năng:
 
 - Không có chức năng mới
 
-#Bugfix:
+# Bugfix:
 
 Phiên bản này chỉnh sửa lai một số màn hình giao diện, fix các lỗi liên quan đến phân trang, fix các lỗi liên quan đễn form động, các lỗi về phần tích hợp qua service.
 

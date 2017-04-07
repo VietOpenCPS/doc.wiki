@@ -2,6 +2,8 @@
 
 `Thông tin đang được cập nhật`
 
+[Link tải tài liệu ](https://drive.fds.vn/index.php/s/TfWupnA8u2tWXmb)
+
 **27/07/2016**  Họp nhóm hạ tầng bảo mật ngày 27 07 2016
 
 Buổi họp thứ 14 của nhóm hạ tầng + bảo mật. Chủ đề buổi họp trao đổi, review việc thực hiện một số bài test về mô hình database master-slave, quy trình đóng gói và triển khai ứng dụng OpenCPS ... [Chi tiết nội dung buổi họp](https://github.com/VietOpenCPS/doc/wiki/H%E1%BB%8Dp-nh%C3%B3m-h%E1%BA%A1-t%E1%BA%A7ng-b%E1%BA%A3o-m%E1%BA%ADt-ng%C3%A0y-27-07-2016)

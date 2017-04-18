@@ -186,7 +186,7 @@ Giao diện mẫu mô đun quản lý đăng kí tài khoản công dân, doanh 
 <ul><li>Ủy quyền tài khoản khác theo nhóm thủ tục hành chính, thủ tục hành chính;</li></ul>
 <ul><li>Chọn “Ủy quyền” để lưu thông tin ủy quyền.</li></ul></ul></ul>
 <ul><li>Yêu cầu thêm quyền</li>
-[[/imgs/1648/25926170866_3d837f4e43_b.jpg]]
+[[/imgs/25926170866_3d837f4e43_b.jpg]]
 <ul>![Yêu cầu thêm quyền](https://farm2.staticflickr.com/1648/25926170866_3d837f4e43_b.jpg)</ul>
 <ul>Mô tả:
 <ul><li>Yêu cầu thêm quyền;</li></ul>

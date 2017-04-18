@@ -88,7 +88,7 @@ Giao diện mẫu mô đun quản lý đăng kí tài khoản công dân, doanh 
 <ul><li>Tài khoản sẽ là email đăng ký;</li></ul>
 <ul><li>Sau khi nhập xong các thông tin, chọn “Đăng ký” để gửi thông tin đăng ký.</li></ul></ul></ul>
 <ul><li>Doanh nghiệp, tổ chức đăng ký tài khoản</li>
-[[/imgs/25952092835_348821caf3_b.jpg]]
+[[imgs/25952092835_348821caf3_b.jpg]]
 <ul>![Doanh nghiệp, tổ chức đăng ký tài khoản](https://farm2.staticflickr.com/1538/25952092835_348821caf3_b.jpg)</ul>
 <ul>Mô tả:
 <ul><li>Người làm thủ tục nhập thông tin đăng ký tài khoản, các trường có * là bắt buộc nhập;</li></ul>

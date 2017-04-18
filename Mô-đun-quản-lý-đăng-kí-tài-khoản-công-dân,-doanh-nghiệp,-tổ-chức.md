@@ -81,7 +81,7 @@ Danh sách giao diện mẫu mô đun quản lý đăng kí tài khoản công d
 Giao diện mẫu mô đun quản lý đăng kí tài khoản công dân, doanh nghiệp, tổ chức:
 - Giao diện dành cho người làm thủ tục
 <ul><li>Công dân đăng ký tài khoản</li>
-/Users/khoavu/OpenCPS/wiki/25951697395_bcf79e1e7a_b.jpg
+
 <ul>![Công dân đăng ký tài khoản](https://farm2.staticflickr.com/1655/25951697395_bcf79e1e7a_b.jpg)</ul>
 <ul>Mô tả:
 <ul><li>Người làm thủ tục nhập thông tin đăng ký tài khoản, các trường có * là bắt buộc nhập;</li></ul>

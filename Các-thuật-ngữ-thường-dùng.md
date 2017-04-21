@@ -13,7 +13,7 @@ Dịch vụ công trực tuyến được phân theo 4 cấp độ
 * Dịch vụ công trực tuyến mức độ 3: là dịch vụ công trực tuyến mức độ 2 và cho phép người sử dụng điền và gửi trực tuyến các mẫu văn bản đến cơ quan, tổ chức cung cấp dịch vụ. Các giao dịch trong quá trình xử lý hồ sơ và cung cấp dịch vụ được thực hiện trên môi trường mạng. Việc thanh toán lệ phí (nếu có) và nhận kết quả được thực hiện trực tiếp tại cơ quan, tổ chức cung cấp dịch vụ.
 * Dịch vụ công trực tuyến mức độ 4: là dịch vụ công trực tuyến mức độ 3 và cho phép người sử dụng thanh toán lệ phí (nếu có) được thực hiện trực tuyến. Việc trả kết quả có thể được thực hiện trực tuyến, gửi trực tiếp hoặc qua đường bưu điện đến người sử dụng
 
-####Thủ tuc hành chính
+####Thủ tục hành chính
 Thủ tục hành chính là cách thức giải quyết công việc của các cơ quan hành chính nhà nước có thẩm quyền trong mối quan hệ các cá nhân và tổ chức. Nó giữ vai trò đảm bảo chức năng phục vụ và quản lý của nhà nước, do các cơ quan hành chính nhà nước thực hiện để phục vụ các quyền và nghĩa vụ cơ bản của các tổ chức và công dân. Cái khái niệm liên quan đến thủ tục hành chính bao gồm:
 
 1. **Hồ sơ thủ tục** là các giấy tờ do cá nhân và tổ chức chuẩn bị để yêu cầu cơ quan có thẩm quyền thực hiện giải quyết một thủ tục hành chính 

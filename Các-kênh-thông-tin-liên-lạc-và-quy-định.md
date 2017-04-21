@@ -30,7 +30,7 @@ http://lists.opencps.vn/mailman/listinfo
   * `/join #opencps`
 
 ### Các cuộc họp dự án
-OpenCPS sử dụng Gokien MeetBot phục vụ cho các cuộc họp trên kệnh IRC nhằm tự động khởi tạo và lưu biên bản cuộc họp. Xem hướng dẫn về Gokien MeetBot tại: http://wiki.gokien.org/dev:gokien_bot_tutorial
+OpenCPS sử dụng Gokien MeetBot phục vụ cho các cuộc họp trên kênh IRC nhằm tự động khởi tạo và lưu biên bản cuộc họp. Xem hướng dẫn về Gokien MeetBot tại: http://wiki.gokien.org/dev:gokien_bot_tutorial
 
 Bạn cần tôn trọng những người tham dự cuộc họp, không ngắt lời giữa chừng, hãy chờ cho người đang phát biểu kết thúc trước. Trong lúc đó, bạn có thể sử dụng một số ký tự sau để ra hiệu / xin quyền phát biểu và chờ cho người điều hành cho phép:
 * `?`: tôi muốn hỏi

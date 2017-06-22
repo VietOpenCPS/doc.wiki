@@ -43,6 +43,29 @@ Entity: dictgroupitem – quản lý quan hệ n-n giữa nhóm và mục dữ l
 - dictGroupId: tham chiếu nhóm mục dữ liệu
 - dictItemId: tham chiếu mục dữ liệu
 
+Entity: dictcollecitontype – quản lý nhóm danh mục (V1.9 )
+- dictCollectionId: tham chiếu bộ danh mục dữ liệu
+- dictCollectionLinkedId: tham chiếu bộ danh mục được liên kết tới
+- dictCollectionLinkedName: tham chiếu tên bộ danh mục được liên kết tới
+- sequenceNo: thứ tự sắp xếp
+
+Entity: dictitemtype – quản lý kiểu danh mục
+- dictItemId: tham chiếu danh mục dữ liệu
+- dictItemLinkedId: tham chiếu id danh mục được liên kết tới
+- dictItemLinkedCode: tham chiếu mã danh mục được liên kết tới
+- dictItemLinkedName: tham chiếu tên danh mục được liên kết tới
+- dictCollectionId: tham chiếu bộ danh mục
+- dictCollectionLinkedId: tham chiếu bộ danh mục của danh mục được liên kết tới
+- sequenceNo: thứ tự sắp xếp
+
+Entity: dictpermission - Cấu hình quyền tương tác với danh mục, nhóm danh mục. Một người dùng đựợc phép tương tác với một dictCollection thì cũng được phép tương tác với với toàn bộ dictItem thuộc dictCollection đó
+- userIdMap: Tham chiếu bảng user
+- dictCollecitonId: Tham chiếu bộ danh mục
+- view: quyền xem
+- add: quyền thêm
+- edit: quyền sửa
+- delete: quyền xóa
+
 API:
 - Tìm kiếm mục dữ liệu theo mã trong một bộ danh mục
 - Tìm kiếm tất cả mục dữ liệu trong một bộ danh mục

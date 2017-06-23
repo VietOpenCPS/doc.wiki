@@ -64,6 +64,7 @@ Nguyên tắc url là url?code=mã sự kiện&oid=mã hồ sơ&to=ds người n
 ####Kênh thông báo trong inbox (liferay)
 
 ####Các entity dữ liệu
+
 Entity - notificationstatusconfig Cấu hình trạng thái cần thông báo (V1.9)
 - dosierNextStatus: Trạng thái cần thông báo , tham chiếu danh mục     DOSSIER_STATUS.
 - status: 1-hoạt động, 0- không hoạt động.

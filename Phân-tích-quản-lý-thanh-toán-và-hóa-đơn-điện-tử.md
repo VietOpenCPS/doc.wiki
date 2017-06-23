@@ -32,10 +32,14 @@ Entity - paymentfile quản lý các thông tin thanh toán
 * invoiceIssueNo: ký hiệu hóa đơn
 * invoiceNo: số hóa đơn
 * syncStatus: trạng thái đồng bộ 0-đang đồng bộ, 1-đồng bộ thành công, 2-đồng bộ bị lỗi.
+* paymentConfig: Tham chiếu với trường paymentConfigId của bảng PaymentConfig
+* paymentGateStatusCode: Lưu trạng thái giao dịch với cổng thanh toán.
 
 _Tích hợp hóa đơn điện tử sẽ được thực hiện trên cơ sở hóa đơn có cấp mã xác thực của cơ quan thuế. Hệ thống sẽ phải có liên kết ngoài với hệ thống này và lưu trữ thông tin liên kết với paymentfile là đủ_
 
 _Keypay url được tạo ra trên hệ thống backoffice với các mã transaction id, good code, merchant code được sinh ra theo yêu cầu thanh toán. Riêng địa chỉ redirect url phải lấy từ thông tin hồ sơ. Nếu địa chỉ này null tức là cổng dvc không hỗ trợ việc xử lý thanh toán qua keypay_
+
+_Updated for V1.9: paymentConfig, paymentGateStatusCode_
 
 Entity - paymentconfig cấu hình thanh toán cho dịch vụ công cho dịch vụ công của một cơ quan
 * govAgencyOrganizationId: id cơ quan thực hiện thủ tục, id này được lấy từ danh sách cấu hình các dịch vụ công
@@ -51,6 +55,36 @@ Entity - paymentconfig cấu hình thanh toán cho dịch vụ công cho dịch 
 * keypayMerchantCode: mã đại lí
 * keypaySecureKey: mã khóa bảo mật băm dữ liệu 
 * reportTemplate: mã jasperreport dùng để sinh biên lai in
+
+Entity - paymentconfig Cấu hình thông báo
+* paymentGateType: Tham chiếu danh mục DM_PAYMENT_GATE.
+* returnUrl: redirect link sau khi cổng thanh toán trả về kết quả.
+* status: 1-hoạt động, 0- không hoạt động.
+
+Entity - postalconfig Cấu hình thông tin giao dịch với postal gate.
+* govAgencyOrganization: mã cơ quan thực hiện.    
+* postalDomain: domain cổng bưu chính.
+* postalCustomerCode: mã khách hàng do cổng bưu chính cấp
+* postalTokenCode: mã bảo mật do cổng bưu chính cấp
+* postalGateType: loại cổng bưu chính, tham chiếu danh mục DM_POSTAL_GATE
+* status: 1-hoạt động, 0- không hoạt động.
+
+Entity - postalorder Đơn yêu cầu chuyển phát tới cổng bưu chính.
+* postalConfigId: Tham chiếu cấu hình tại postalCònig    
+* postalOrderContent: Thông tin giao dịch.
+* postalOrderStatus: Trạng thái giao dịch
+* transactionCode:    
+* dossierId: Tham chiếu mã hồ sơ
+
+Entity - postalorderlog Lưu log mỗi lần gửi order
+* postalOrderId: Tham chiếu đơn chuyển phát tại postalOrder
+* postalOrderContent: Thông tin giao dịch.    
+* postalOrderStatus: Trạng thái giao dịch
+
+Entity - postofficemapping Mapping mã tỉnh thành vnpost cung cấp với mã tỉnh thành của opencps
+* postOfficeCode: Mã tỉnh thành     
+* postOfficeName: Tên tỉnh thành.
+* opencpsCityCode: Mã tỉnh thành của opencps
 
 ####Portlet ID 20 - Quản lý thanh toán cho cá nhân và tổ chức
 

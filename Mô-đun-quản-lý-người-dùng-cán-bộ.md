@@ -50,12 +50,12 @@ Entity - employee quản lý danh sách cán bộ công tác trong một cơ qua
 
 _Tất cả các user tạo ra mặc định có role "employee". Nếu lựa chon managerRole thì gắn thêm role "manager" cho cán bộ_
 
-* Entity - adminconfig Cấu hình tài khoản quản trị cấp dưới được quản trị các vùng dữ liệu được chỉ định, theo các thông tin cấu hình: cơ quan xử lý, lĩnh vực thủ tục, lĩnh vực đăng ký kinh doanh (V1.9)
+Entity - adminconfig Cấu hình tài khoản quản trị cấp dưới được quản trị các vùng dữ liệu được chỉ định, theo các thông tin cấu hình: cơ quan xử lý, lĩnh vực thủ tục, lĩnh vực đăng ký kinh doanh (V1.9)
 * employerId: id của tài khoản quản trị được cấu hình
 * typeConfig: loại cấu hình 1. agency: cơ quan xử lý thủ tục, 2. Business: Lĩnh vực hoạt động doanh nghiệp, 3. service: lĩnh vực thủ tục hành chính
 * status: Trạng thái
 
-Entity - adminconfig_detail Chi tiết cấu hình thông tin tài khoản
+Entity - adminconfig_detail Chi tiết cấu hình thông tin tài khoản (V1.9)
 * referenceId: Tương ứng với mã configId của bảng opencps_adminconfig
 * configCode: Mã cấu hình
 

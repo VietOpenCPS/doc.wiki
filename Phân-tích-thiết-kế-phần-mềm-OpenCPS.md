@@ -51,4 +51,6 @@
 * [[Mô tả SRS|Phân tích API tích hợp ứng dụng]]
 * [[Mô tả SDD|Thiết kế API tích hợp ứng dụng]]
 
+### Mô đun quản lý menu 
+* [[Mô tả SRS|Phân tích quản lý menu]]
 

@@ -117,6 +117,8 @@ Entity - dossier quản lý thông tin hồ sơ thực hiện thủ tục
 * dossierSource: Cờ đánh dấu nguồn tạo hồ sơ, 0- nguồn tiếp nhận trực tuyến, 1- nguồn tiếp nhận mốt cửa. Khi hồ sơ được tạo ra trên hệ thống trực tuyến thì việc đồng bộ dữ liệu hồ sơ là bắt buộc. Nếu việc đồng bộ không thành công thì hệ thống phải báo lỗi.
 * keypayRedirectUrl: địa chỉ url dùng để báo kết quả thanh toán trực tuyến. Nếu null thì hệ thống không hỗ trợ việc báo thanh toán trực tuyến. Địa chỉ này phải lấy từ tham số cấu hình dịch vụ của cổng.
 * delayStatus: xác lập tình trạng trễ hẹn của hồ sơ 0-còn hạn, 1-quá hạn, 2-đúng hạn, 3-trễ hạn. Khi thay đổi trường finishDatetime thì phải tính lại giá trị này. Nếu = 0 thì phải kiểm tra lại mỗi lần hiển thị.
+* dossierSubStatus: Trạng thái con của hồ sơ _(Updated for V1.9)_
+* folderId: Folder lưu trữ giấy tờ của mỗi hồ sơ _(Updated for V1.9)_
 
 _Thiết kế này cho phép quản lý trạng thái các hồ sơ được hình từ hệ thống bên ngoài. Ví dụ một cá nhân tổ chức đã cấp tài khoản trên OpenCPS có thể đăng nhập qua OAuth vào hệ thống khác để thực hiện làm thủ tục. Khi đó thông tin hồ sơ được tạo từ hệ thống ngoài sẽ được cập nhật vào hệ thống chứa tài khoản kèm theo thông tin về externalRefNo và externalRefUrl. Như vậy một hồ sơ có giá trị externalRefNo sẽ là hồ sơ được tạo từ hệ thống ngoài_
 
@@ -180,6 +182,23 @@ Entity dossierfile quản lý các giấy tờ trong một hồ sơ
 * syncStatus: trạng thái đồng bộ: 0-chưa cần đồng bộ, 1-yêu cầu đồng bộ, 2-đồng bộ thành công, 3-đồng bộ bị lỗi.
 * signCheck: kiểm tra chữ kí số: 0-không có kí số, 1-kí số hợp lệ, 2-kí số không hợp lệ
 * signInfo: chuỗi thông tin kí số kèm theo văn bản
+* signed: Cờ check đã ký số hay chưa _(Updated for v1.9)_
+* signInfo: Lưu thông tin ký số _(Updated for v1.9)_
+* formSchema: Lưu đồ hình form khai trực tuyến do api trả về _(Updated for v1.9)_
+* formType: Lưu loại form cho từng đối tượng cụ thể _(Updated for v1.9)_
+* formScript: Lưu script alpaca _(Updated for v1.9)_
+* formReport: Lưu template jasper report _(Updated for v1.9)_
+
+Entity - holidayconfig: Cấu hình nghỉ lễ
+* holiday: ngày nghỉ.    
+* description: Mô tả.    
+* status: 1-hoạt động, 0- không hoạt động.
+
+Entity - holidayconfigextend: Tham chiếu 2 ngày đặc biệt thứ 7 và chủ nhật. 
+* key: SATURDAY, SUNDAY.
+* status: 1-hoạt động, 0- không hoạt động.
+
+_Updated for V1.9: add new entity holidayconfig, holidayconfigextend_
 
 Tham khảo yêu cầu SRS [tại đây](https://github.com/VietOpenCPS/doc/tree/master/SRS/dossiermgt)
 

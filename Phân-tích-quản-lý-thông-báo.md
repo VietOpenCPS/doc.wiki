@@ -62,3 +62,17 @@ Nguyên tắc url là url?code=mã sự kiện&oid=mã hồ sơ&to=ds người n
 ####Kênh thông báo qua sms
 
 ####Kênh thông báo trong inbox (liferay)
+
+####Các entity dữ liệu
+Entity - notificationstatusconfig Cấu hình trạng thái cần thông báo (V1.9)
+- dosierNextStatus: Trạng thái cần thông báo , tham chiếu danh mục     DOSSIER_STATUS.
+- status: 1-hoạt động, 0- không hoạt động.
+
+Entity - notificationstatusevent Cấu hình loại thông báo. (V1.9)
+- notiStatusConfigId: Tham chiếu bảng NotificationStatusConfig .
+- eventName: Tên sự kiện     
+- descripton: mô tả
+- pattern: EMPLOYEE|CITIZEN|EMAIL|INBOX|SMS|USE_EVENT_DESCRIPTION, mã cấu hình thông báo. EMPLOYEE|CITIZEN dùng 1 trong 2, phân biệt thông báo cho cán bộ hay doanh nghiệp. EMAIL|INBOX|SMS dùng 1 hoặc cả 3, thông báo sẽ được gửi vào email, trên website, điện thoại. USE_EVENT_DESCRIPTION dùng khi muốn thay nội dung thông báo mặc định, giá trị sẽ lấy ở trường description.
+- userException: email của các cán bộ không muốn nhận thông báo, mặc định sẽ gửi thông báo cho tất cả các cán bộ có liên quan.
+- plId: pageId redirect của thông báo tới hồ sơ, chỉ dùng cho thông báo inbox.     
+- status: 1-hoạt động, 0- không hoạt động.

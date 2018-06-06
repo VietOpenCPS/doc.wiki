@@ -9,6 +9,8 @@ OpenCPS là phần mềm lõi phục vụ cung cấp dịch vụ công trực tu
 * Trang phục vụ kiểm thử: [qa.opencps.vn](http://qa.opencps.vn)
 
 ## Thông tin phát hành
+1. [[OpenCPS-2.0-Release-Notes]]
+
 1. [[OpenCPS-1.8-Release-Notes]]
 1. [[OpenCPS-1.7-Release-Notes]]
 1. [[OpenCPS-1.6-Release-Notes]]

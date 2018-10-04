@@ -2,18 +2,17 @@
 
 **ĐƠN VỊ BẢO TRỢ:**
 
-1. Câu lạc bộ Phần mềm tự do nguồn mở Việt Nam (VFOSSA)
-  - Đại diện: ông Nguyễn Hồng Quang - Chủ tịch - nguyen.hong.quang@ifi.edu.vn
-2. RED HAT
-3. MARIADB
+1. Hội Tin học Việt Nam
+2. Câu lạc bộ Phần mềm tự do nguồn mở Việt Nam (VFOSSA)
+3. RED HAT
+4. MARIADB
+5. Quỹ Đổi mới sáng tạo Quốc gia NATIF
 
 **CỘNG ĐỒNG PHỐI HỢP**
  1. VietOpenStack. Đại diện: anh Lê Quang Hiếu
  2. Docker Hanoi. Đại diện: anh Nguyễn Đức Cường
 
 **THÀNH VIÊN LÀ DOANH NGHIỆP VÀ TỔ CHỨC:**
-
-
 1. Công ty Cổ phần Phát triển nguồn mở và dịch vụ FDS.
 2. Công ty Cổ phần Netnam.
 3. Công ty Cổ phần iWay.

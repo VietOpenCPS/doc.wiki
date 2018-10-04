@@ -37,6 +37,7 @@
 22. Công ty TNHH TCI Việt Nam.
 23. Công ty TNHH Tiền Phong TF.
 24. Công ty Cổ phần Giải pháp phần mềm GTO.
+25. Trung tâm Tin học và Công nghệ số - Cục Thương mại điện tử và Kinh tế số - Bộ Công Thương.
 
 **BAN ĐIỀU HÀNH**
  1. Tạ Tuấn Anh (FDS) 
@@ -72,4 +73,3 @@ Chức năng nhiệm vụ xem [[tại đây|Ban kĩ thuật]]
  9. Lê Thanh Tùng (Trung tâm CNTT - Bộ GTVT)
 
 Chức năng nhiệm vụ xem [[tại đây|Ban người dùng]]
-

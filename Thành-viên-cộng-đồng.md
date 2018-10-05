@@ -21,8 +21,8 @@
 6. Công ty Cổ phần Bitsco.
 7. Công ty Cổ phần Đầu tư và Phát triển Công nghệ Tâm Việt.
 8. Công ty TNHH Giải pháp Công nghệ Đại Nam.
-9. Trung tâm Phát triển thương mại điện tử EcomViet (thuộc Bộ Công thương).
-10. Trung tâm Nghiên cứu và Phát triển Quốc gia về công nghệ mở RDOT (thuộc Bộ KHCN).
+9. Trung tâm Phát triển thương mại điện tử EcomViet - Cục Thương mại điện tử và Kinh tế số - Bộ Công Thương.
+10. Trung tâm Nghiên cứu và Phát triển Quốc gia về công nghệ mở RDOT - Bộ KHCN.
 11. Trung tâm Mạng – Đại học Bách khoa Hà Nội.
 12. Viện Công nghệ thông tin – Đại học Quốc gia Hà Nội.
 13. Công ty Cổ phần BPECH.

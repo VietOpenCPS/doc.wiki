@@ -4,9 +4,9 @@
 
 1. Hội Tin học Việt Nam
 2. Câu lạc bộ Phần mềm tự do nguồn mở Việt Nam (VFOSSA)
-3. RED HAT
-4. MARIADB
-5. Quỹ Đổi mới sáng tạo Quốc gia NATIF
+3. Quỹ Đổi mới sáng tạo Quốc gia NATIF
+4. RED HAT
+5. MARIADB
 
 **CỘNG ĐỒNG PHỐI HỢP**
  1. VietOpenStack. Đại diện: anh Lê Quang Hiếu

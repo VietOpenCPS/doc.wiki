@@ -59,18 +59,18 @@ Chức năng nhiệm vụ xem [[tại đây|Ban điều hành]]
  7. Vũ Thảo (Vinades) 
  8. Lê Anh Tuấn (NetNam)
  9. Trương Anh Tuấn (iWay) 
+10. Cao Xuân Tuấn (Viettel Telecom)
+11. Lê Tài Đại (Viettel Telecom)
 
 Chức năng nhiệm vụ xem [[tại đây|Ban kĩ thuật]]
 
 **BAN NGƯỜI DÙNG**
  1. Lê Phú Cường (FDS) 
- 2. Ngô Thế Hiên (Trung tâm TH và TK - Bộ NN) 
- 3. Nguyễn Lưu Hoàng (NetNam)
- 4. Nguyễn Thế Hùng (Vinades) 
- 5. Lê Văn Lợi (Viện THDN - VCCI) 
- 6. Nguyễn Hồng Phương (VidaGIS) 
- 7. Vũ Hồng Sơn (FDS)
- 8. Hà Quốc Trung (Trung tâm Tin học - Bộ KHCN)
- 9. Lê Thanh Tùng (Trung tâm CNTT - Bộ GTVT)
+ 2. Nguyễn Thế Hùng (Vinades) 
+ 3. Lê Văn Lợi (Viện THDN - VCCI) 
+ 4. Vũ Hồng Sơn (FDS)
+ 5. Lê Thanh Tùng (Trung tâm CNTT - Bộ GTVT)
+ 6. Đào Đức Thăng (Viettel Telecom)
+ 7. Hà Hữu Cường (Viettel Telecom)
 
 Chức năng nhiệm vụ xem [[tại đây|Ban người dùng]]

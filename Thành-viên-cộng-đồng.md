@@ -38,7 +38,8 @@
 23. Công ty TNHH Tiền Phong TF.
 24. Công ty Cổ phần Giải pháp phần mềm GTO.
 25. Trung tâm Tin học và Công nghệ số - Cục Thương mại điện tử và Kinh tế số - Bộ Công Thương.
-26. Viettel Telecom - Tập đoàn Công nghiệp - Viễn thông Quân đội.
+26. Tổng công ty Giải pháp Doanh nghiệp - Tập đoàn Công nghiệp - Viễn thông Quân đội.
+27. Công ty TNHH Phần mềm Kế toán thông minh (SmartBooks)
 
 **BAN ĐIỀU HÀNH**
  1. Tạ Tuấn Anh (FDS) 

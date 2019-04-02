@@ -40,6 +40,8 @@
 25. Trung tâm Tin học và Công nghệ số - Cục Thương mại điện tử và Kinh tế số - Bộ Công Thương.
 26. Tổng công ty Giải pháp Doanh nghiệp - Tập đoàn Công nghiệp - Viễn thông Quân đội.
 27. Công ty TNHH Phần mềm Kế toán thông minh (SmartBooks)
+28. Công ty TNHH Tư vấn và Giải pháp Agile Việt Nam
+29. Công ty Cổ phần Kỹ thuật Công nghệ Bình An
 
 **BAN ĐIỀU HÀNH**
  1. Tạ Tuấn Anh (FDS) 

@@ -113,4 +113,4 @@ Giao diện mẫu mô đun quản lý đăng kí tài khoản công dân, doanh 
 <ul><li>Yêu cầu thêm quyền;</li></ul>
 <ul><li>Chọn “Gửi yêu cầu” để gửi yêu cầu thêm quyền.</li></ul></ul></ul>
 
-[Xem chi tiết tại đây](https://github.com/VietOpenCPS/doc/blob/master/URS/OpenCPS_URS_%C4%90%C4%83ng%20k%C3%BD%20v%C3%A0%20qu%E1%BA%A3n%20l%C3%BD%20t%C3%A0i%20kho%E1%BA%A3n.20160311.odt)
+[Xem chi tiết tại đây](https://github.com/VietOpenCPS/doc/blob/master/URS/OpenCPS_URS_%C4%90%C4%83ng%20k%C3%BD%20v%C3%A0%20qu%E1%BA%A3n%20l%C3%BD%20t%C3%A0i%20kho%E1%BA%A3n.20160311.odt)sss

@@ -1,1 +1,0 @@
-Sản phẩm được phát triển bởi cộng đồng [OpenCPS](http://opencps.vn), theo đúng mô hình phát triển phần mềm tự do nguồn mở, phát hành theo giấy phép là [AGPL v3+](https://github.com/VietOpenCPS/opencps/blob/master/LICENSE).

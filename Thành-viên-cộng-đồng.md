@@ -42,6 +42,7 @@
 27. Công ty TNHH Phần mềm Kế toán thông minh (SmartBooks)
 28. Công ty TNHH Tư vấn và Giải pháp Agile Việt Nam
 29. Công ty Cổ phần Kỹ thuật Công nghệ Bình An
+30. Trung tâm CNTT&TT thành phố Cần Thơ (Sở TTTT Cần Thơ)
 
 **BAN ĐIỀU HÀNH**
  1. Tạ Tuấn Anh (FDS) 
